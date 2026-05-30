@@ -1,0 +1,853 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21563958804742,
+          22.311941400513714
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "A block 1",
+        "latitude": 22.311941400513714,
+        "longitude": 73.21563958804742
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2152706606956,
+          22.311983733032847
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "A Block 2",
+        "latitude": 22.311983733032847,
+        "longitude": 73.2152706606956
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21447902607396,
+          22.31142198884507
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "T Block",
+        "latitude": 22.31142198884507,
+        "longitude": 73.21447902607396
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21447330626994,
+          22.311158732220438
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "T Block",
+        "latitude": 22.311158732220438,
+        "longitude": 73.21447330626994
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21851876612308,
+          22.312230655485788
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "jeevan dhara society",
+        "latitude": 22.312230655485788,
+        "longitude": 73.21851876612308
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21700617480819,
+          22.312227476969838
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Mahadev society 1",
+        "latitude": 22.312227476969838,
+        "longitude": 73.21700617480819
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.217373800636,
+          22.312408652263585
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Mahadev society 2",
+        "latitude": 22.312408652263585,
+        "longitude": 73.217373800636
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2176349180464,
+          22.312421366310456
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Mahadev society 3",
+        "latitude": 22.312421366310456,
+        "longitude": 73.2176349180464
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21822930373064,
+          22.31230058281842
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Mahadev society 4",
+        "latitude": 22.31230058281842,
+        "longitude": 73.21822930373064
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21750092358582,
+          22.310752637762075
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Sandu Park",
+        "latitude": 22.310752637762075,
+        "longitude": 73.21750092358582
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21947157446635,
+          22.313940111056226
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Inderlok township",
+        "latitude": 22.313940111056226,
+        "longitude": 73.21947157446635
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21805150338862,
+          22.313724947283674
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Warasiya sanjay nagar slums",
+        "latitude": 22.313724947283674,
+        "longitude": 73.21805150338862
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22085589176083,
+          22.31466308361643
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Radhe shayam apartment",
+        "latitude": 22.31466308361643,
+        "longitude": 73.22085589176083
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22143567548463,
+          22.314241142342663
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Rupal park",
+        "latitude": 22.314241142342663,
+        "longitude": 73.22143567548463
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22363554045032,
+          22.310867233262996
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Shardha society",
+        "latitude": 22.310867233262996,
+        "longitude": 73.22363554045032
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22181819024884,
+          22.312546259556374
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Premdas nagar 1",
+        "latitude": 22.312546259556374,
+        "longitude": 73.22181819024884
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22232205854158,
+          22.31312101593959
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Premdas nagar 2",
+        "latitude": 22.31312101593959,
+        "longitude": 73.22232205854158
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22288952186156,
+          22.313175323506993
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Premdas nagar 3",
+        "latitude": 22.313175323506993,
+        "longitude": 73.22288952186156
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22163718901744,
+          22.312319976866586
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Ravi park 1",
+        "latitude": 22.312319976866586,
+        "longitude": 73.22163718901744
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22143172816021,
+          22.31206201415287
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Ravi park 2",
+        "latitude": 22.31206201415287,
+        "longitude": 73.22143172816021
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22105504992194,
+          22.311758794213326
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Ravi park 3",
+        "latitude": 22.311758794213326,
+        "longitude": 73.22105504992194
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22043377542506,
+          22.31154156161295
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "laxmi park 1",
+        "latitude": 22.31154156161295,
+        "longitude": 73.22043377542506
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22009623258819,
+          22.31131527729482
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "laxmi park 2",
+        "latitude": 22.31131527729482,
+        "longitude": 73.22009623258819
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22007177296231,
+          22.310898913191263
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Hari om society",
+        "latitude": 22.310898913191263,
+        "longitude": 73.22007177296231
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22173747348347,
+          22.310267576122108
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Shardha society",
+        "latitude": 22.310267576122108,
+        "longitude": 73.22173747348347
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22348389076998,
+          22.310652262131264
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Dajiba nagar",
+        "latitude": 22.310652262131264,
+        "longitude": 73.22348389076998
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2235523777224,
+          22.310507439287502
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Dayal nagar",
+        "latitude": 22.310507439287502,
+        "longitude": 73.2235523777224
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22004030030324,
+          22.309002502366557
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "shree ram nagar",
+        "latitude": 22.309002502366557,
+        "longitude": 73.22004030030324
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22080099466754,
+          22.3096247936663
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "ganesh nagar",
+        "latitude": 22.3096247936663,
+        "longitude": 73.22080099466754
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22014792265703,
+          22.308785265477983
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "vrundavan park",
+        "latitude": 22.308785265477983,
+        "longitude": 73.22014792265703
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2210529288139,
+          22.309418872125033
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "sarvoday society",
+        "latitude": 22.309418872125033,
+        "longitude": 73.2210529288139
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22021640960946,
+          22.308522770453393
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "jagdish park",
+        "latitude": 22.308522770453393,
+        "longitude": 73.22021640960946
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22090864250019,
+          22.307582772100247
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "gayatri krupa society",
+        "latitude": 22.307582772100247,
+        "longitude": 73.22090864250019
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22151338127078,
+          22.307510689112625
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Jagdish apartment",
+        "latitude": 22.307510689112625,
+        "longitude": 73.22151338127078
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22201065056032,
+          22.30855845811415
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Paras society 1",
+        "latitude": 22.30855845811415,
+        "longitude": 73.22201065056032
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22236286917273,
+          22.308111913834363
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Paras society 2",
+        "latitude": 22.308111913834363,
+        "longitude": 73.22236286917273
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22264986211617,
+          22.30761709282949
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Paras society 3",
+        "latitude": 22.30761709282949,
+        "longitude": 73.22264986211617
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22005260655261,
+          22.306598369379362
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "anjali park",
+        "latitude": 22.306598369379362,
+        "longitude": 73.22005260655261
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21954629229727,
+          22.307270455433805
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Kailashdham",
+        "latitude": 22.307270455433805,
+        "longitude": 73.21954629229727
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21937018299107,
+          22.30800363653157
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "kidvai nagar",
+        "latitude": 22.30800363653157,
+        "longitude": 73.21937018299107
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21645887602291,
+          22.30835749686468
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "sita mata mohalla",
+        "latitude": 22.30835749686468,
+        "longitude": 73.21645887602291
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21629102184042,
+          22.308248029375406
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "sita mata mohalla",
+        "latitude": 22.308248029375406,
+        "longitude": 73.21629102184042
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21703673468389,
+          22.308344768091267
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "patel park",
+        "latitude": 22.308344768091267,
+        "longitude": 73.21703673468389
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21371295816556,
+          22.310341556662998
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "court vistar",
+        "latitude": 22.310341556662998,
+        "longitude": 73.21371295816556
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2118477014937,
+          22.308562830676994
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Lok Manya society",
+        "latitude": 22.308562830676994,
+        "longitude": 73.2118477014937
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21231262547587,
+          22.306891110963505
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Bhavsandhya Society",
+        "latitude": 22.306891110963505,
+        "longitude": 73.21231262547587
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2120259892353,
+          22.30657925240622
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "maheshwari society",
+        "latitude": 22.30657925240622,
+        "longitude": 73.2120259892353
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21100556421891,
+          22.30682746641654
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Fatepura post office wali gali",
+        "latitude": 22.30682746641654,
+        "longitude": 73.21100556421891
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21095809548241,
+          22.310094515446053
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "mangaleshwar",
+        "latitude": 22.310094515446053,
+        "longitude": 73.21095809548241
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21108250740606,
+          22.309325698032794
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "fatepura kumbarwada",
+        "latitude": 22.309325698032794,
+        "longitude": 73.21108250740606
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21118118266065,
+          22.307872285772103
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Dhad dodiya Vaas",
+        "latitude": 22.307872285772103,
+        "longitude": 73.21118118266065
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21893208446816,
+          22.309715729525166
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Satyam flats",
+        "latitude": 22.309715729525166,
+        "longitude": 73.21893208446816
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21388280337744,
+          22.312436609945138
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "Tiwari ki chaal",
+        "latitude": 22.312436609945138,
+        "longitude": 73.21388280337744
+      }
+    }
+  ]
+}

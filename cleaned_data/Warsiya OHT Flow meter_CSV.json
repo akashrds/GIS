@@ -1,0 +1,1834 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.216,
+          22.31144444
+        ]
+      },
+      "properties": {
+        "SrNo": 1,
+        "Location": " Toward Hari Sewa Marg",
+        "FM_SrNo": "i21412138",
+        "FM_Size": "150mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'41.2N",
+        "longitude_dms": "73°12'57.6E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4631,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 2015,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31144444,
+        "longitude": 73.216
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22038889,
+          22.30927778
+        ]
+      },
+      "properties": {
+        "SrNo": 2,
+        "Location": "Ambika Niketan Society",
+        "FM_SrNo": "i21409942",
+        "FM_Size": "150mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'33.4N",
+        "longitude_dms": "73°13'13.4E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4756,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1398,
+        "RTU/DLP_Id": "",
+        "latitude": 22.30927778,
+        "longitude": 73.22038889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22069444,
+          22.30911111
+        ]
+      },
+      "properties": {
+        "SrNo": 3,
+        "Location": "Ambika Niketan Society-2 Behind Rahul Rash ",
+        "FM_SrNo": "i21412085",
+        "FM_Size": "100mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'32.8N",
+        "longitude_dms": "73°13'14.5E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4756,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1962,
+        "RTU/DLP_Id": "",
+        "latitude": 22.30911111,
+        "longitude": 73.22069444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22061111,
+          22.3105
+        ]
+      },
+      "properties": {
+        "SrNo": 4,
+        "Location": "Hari Om Nagar & Laxmi Society",
+        "FM_SrNo": "i21412102",
+        "FM_Size": "150mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'37.8N",
+        "longitude_dms": "73°13'14.2E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4394,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1979,
+        "RTU/DLP_Id": "",
+        "latitude": 22.3105,
+        "longitude": 73.22061111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22008333,
+          22.31002778
+        ]
+      },
+      "properties": {
+        "SrNo": 5,
+        "Location": "Hari Om Park",
+        "FM_SrNo": "i21407393",
+        "FM_Size": "100mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'36.1N",
+        "longitude_dms": "73°13'12.3E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4748,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1131,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31002778,
+        "longitude": 73.22008333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22030556,
+          22.31013889
+        ]
+      },
+      "properties": {
+        "SrNo": 6,
+        "Location": "Hariom Nagar",
+        "FM_SrNo": "i21409943",
+        "FM_Size": "150mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'36.5N",
+        "longitude_dms": "73°13'13.1E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4748,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1399,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31013889,
+        "longitude": 73.22030556
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22175,
+          22.30830556
+        ]
+      },
+      "properties": {
+        "SrNo": 7,
+        "Location": "Jagdish Park Behind Mahakali Bhavana",
+        "FM_SrNo": "i21409941",
+        "FM_Size": "150mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'29.9N",
+        "longitude_dms": "73°13'18.3E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4770,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1337,
+        "RTU/DLP_Id": "",
+        "latitude": 22.30830556,
+        "longitude": 73.22175
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22155556,
+          22.30827778
+        ]
+      },
+      "properties": {
+        "SrNo": 8,
+        "Location": "Jagdish Park Opp, Mahakali Bhavan",
+        "FM_SrNo": "i21409821",
+        "FM_Size": "150mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'29.8N",
+        "longitude_dms": "73°13'17.6E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4755,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1277,
+        "RTU/DLP_Id": "",
+        "latitude": 22.30827778,
+        "longitude": 73.22155556
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21866667,
+          22.31211111
+        ]
+      },
+      "properties": {
+        "SrNo": 9,
+        "Location": "Jeevan Dhara Society",
+        "FM_SrNo": "i21412556",
+        "FM_Size": "100mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'43.6N",
+        "longitude_dms": "73°13'7.2E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4648,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1845,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31211111,
+        "longitude": 73.21866667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22111111,
+          22.31086111
+        ]
+      },
+      "properties": {
+        "SrNo": 10,
+        "Location": "Laxmi Park Co Op Housing Society (House No A-1)",
+        "FM_SrNo": "i21412323",
+        "FM_Size": "150mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'39.1N",
+        "longitude_dms": "73°13'16.0E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4416,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 2200,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31086111,
+        "longitude": 73.22111111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21238889,
+          22.30769444
+        ]
+      },
+      "properties": {
+        "SrNo": 11,
+        "Location": "Lok Manya Society",
+        "FM_SrNo": "i21412322",
+        "FM_Size": "150mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'27.7N",
+        "longitude_dms": "73°12'44.6E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4409,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 2199,
+        "RTU/DLP_Id": "",
+        "latitude": 22.30769444,
+        "longitude": 73.21238889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21272222,
+          22.30808333
+        ]
+      },
+      "properties": {
+        "SrNo": 12,
+        "Location": "Imampura",
+        "FM_SrNo": "i21412381",
+        "FM_Size": "100mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'29.1N",
+        "longitude_dms": "73°12'45.8E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4409,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1660,
+        "RTU/DLP_Id": "",
+        "latitude": 22.30808333,
+        "longitude": 73.21272222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21761111,
+          22.31177778
+        ]
+      },
+      "properties": {
+        "SrNo": 13,
+        "Location": "Mahadev Society (Near Dilip Farsan)",
+        "FM_SrNo": "i21412086",
+        "FM_Size": "100mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'42.4N",
+        "longitude_dms": "73°13'3.4E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4682,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1963,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31177778,
+        "longitude": 73.21761111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21691667,
+          22.31186111
+        ]
+      },
+      "properties": {
+        "SrNo": 14,
+        "Location": "Mahadev Society Opposite Dev Store 100Mm",
+        "FM_SrNo": "i21412257",
+        "FM_Size": "100mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'42.7N",
+        "longitude_dms": "73°13'0.9E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4733,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 2134,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31186111,
+        "longitude": 73.21691667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21691667,
+          22.31175
+        ]
+      },
+      "properties": {
+        "SrNo": 15,
+        "Location": "Mahadev Society Opposite Dev Store 200Mm",
+        "FM_SrNo": "i21409949",
+        "FM_Size": "200mm",
+        "BFV_SrNo": "21HC308115",
+        "BFV_Size": "200mm",
+        "latitude_dms": "22°18'42.3N",
+        "longitude_dms": "73°13'0.9E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4733,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1405,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31175,
+        "longitude": 73.21691667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21197222,
+          22.30705556
+        ]
+      },
+      "properties": {
+        "SrNo": 16,
+        "Location": "Maheshwari Society",
+        "FM_SrNo": "i21412294",
+        "FM_Size": "150mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'25.4N",
+        "longitude_dms": "73°12'43.1E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4344,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 2171,
+        "RTU/DLP_Id": "",
+        "latitude": 22.30705556,
+        "longitude": 73.21197222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2205,
+          22.31275
+        ]
+      },
+      "properties": {
+        "SrNo": 17,
+        "Location": "Main Line Near Lilashah Ghat Opposite Signature Punjabi Khana",
+        "FM_SrNo": "i21409850",
+        "FM_Size": "200mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'45.9N",
+        "longitude_dms": "73°13'13.8E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4959,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1306,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31275,
+        "longitude": 73.2205
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22047222,
+          22.31277778
+        ]
+      },
+      "properties": {
+        "SrNo": 18,
+        "Location": "Toward Inderlok Township Behind Lilashah Ghat",
+        "FM_SrNo": "i21412321",
+        "FM_Size": "150mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'46.0N",
+        "longitude_dms": "73°13'13.7E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4959,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 2198,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31277778,
+        "longitude": 73.22047222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21961111,
+          22.30902778
+        ]
+      },
+      "properties": {
+        "SrNo": 19,
+        "Location": "Main Line Toward Kailash Dham & Anjali Park",
+        "FM_SrNo": "",
+        "FM_Size": "",
+        "BFV_SrNo": "21HC308104",
+        "BFV_Size": "200mm",
+        "latitude_dms": "22°18'32.5N",
+        "longitude_dms": "73°13'10.6E",
+        "DLP_Type": "",
+        "DLP_SrNo": null,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": null,
+        "RTU/DLP_Id": "",
+        "latitude": 22.30902778,
+        "longitude": 73.21961111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22022222,
+          22.30969444
+        ]
+      },
+      "properties": {
+        "SrNo": 20,
+        "Location": "Main Line Toward Paras Nagar. Near Govind Travel",
+        "FM_SrNo": "i21407631",
+        "FM_Size": "300mm",
+        "BFV_SrNo": "21HC312134",
+        "BFV_Size": "300mm",
+        "latitude_dms": "22°18'34.9N",
+        "longitude_dms": "73°13'12.8E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4753,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 857,
+        "RTU/DLP_Id": "",
+        "latitude": 22.30969444,
+        "longitude": 73.22022222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22047222,
+          22.30944444
+        ]
+      },
+      "properties": {
+        "SrNo": 21,
+        "Location": "Sai Baba Nagar Society",
+        "FM_SrNo": "i21409934",
+        "FM_Size": "150mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'34.0N",
+        "longitude_dms": "73°13'13.7E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4753,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1390,
+        "RTU/DLP_Id": "",
+        "latitude": 22.30944444,
+        "longitude": 73.22047222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21672222,
+          22.31172222
+        ]
+      },
+      "properties": {
+        "SrNo": 22,
+        "Location": "Near Warasiya Grounda",
+        "FM_SrNo": "I21401436",
+        "FM_Size": "300mm",
+        "BFV_SrNo": "21HC312133",
+        "BFV_Size": "300mm",
+        "latitude_dms": "22°18'42.2N",
+        "longitude_dms": "73°13'0.2E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4679,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1086,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31172222,
+        "longitude": 73.21672222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21683333,
+          22.31169444
+        ]
+      },
+      "properties": {
+        "SrNo": 23,
+        "Location": "Opposite Dev Store, Mahadev Nagar",
+        "FM_SrNo": "i21401432",
+        "FM_Size": "300mm",
+        "BFV_SrNo": "21HC312128",
+        "BFV_Size": "300mm",
+        "latitude_dms": "22°18'42.1N",
+        "longitude_dms": "73°13'0.6E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4679,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1056,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31169444,
+        "longitude": 73.21683333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22202778,
+          22.30733333
+        ]
+      },
+      "properties": {
+        "SrNo": 24,
+        "Location": "Paras Co Op Housing Society",
+        "FM_SrNo": "i21412083",
+        "FM_Size": "100mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'26.4N",
+        "longitude_dms": "73°13'19.3E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4629,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1960,
+        "RTU/DLP_Id": "",
+        "latitude": 22.30733333,
+        "longitude": 73.22202778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22236111,
+          22.30733333
+        ]
+      },
+      "properties": {
+        "SrNo": 25,
+        "Location": "Paras Co Op Housing Society Opposite Jamana Kirana. Store",
+        "FM_SrNo": "i21412258",
+        "FM_Size": "100mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'26.4N",
+        "longitude_dms": "73°13'20.5E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4764,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 2135,
+        "RTU/DLP_Id": "",
+        "latitude": 22.30733333,
+        "longitude": 73.22236111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22316667,
+          22.31233333
+        ]
+      },
+      "properties": {
+        "SrNo": 26,
+        "Location": "Prem Das Nagar Behind Govindam ",
+        "FM_SrNo": "i21412589",
+        "FM_Size": "150mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'44.4N",
+        "longitude_dms": "73°13'23.4E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4354,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1868,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31233333,
+        "longitude": 73.22316667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22161111,
+          22.31113889
+        ]
+      },
+      "properties": {
+        "SrNo": 27,
+        "Location": "Ravi Park Society",
+        "FM_SrNo": "i21412420",
+        "FM_Size": "150mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'40.1N",
+        "longitude_dms": "73°13'17.8E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4334,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1699,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31113889,
+        "longitude": 73.22161111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22058333,
+          22.31244444
+        ]
+      },
+      "properties": {
+        "SrNo": 28,
+        "Location": "Ravi Park, (Near House C-3) Opposite Lilashah Ghat",
+        "FM_SrNo": "i21412090",
+        "FM_Size": "150mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'44.8N",
+        "longitude_dms": "73°13'14.1E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4688,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1973,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31244444,
+        "longitude": 73.22058333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22202778,
+          22.31144444
+        ]
+      },
+      "properties": {
+        "SrNo": 29,
+        "Location": "Ravi Park, Near Glory Spot School",
+        "FM_SrNo": "i21412075",
+        "FM_Size": "100mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'41.2N",
+        "longitude_dms": "73°13'19.3E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4752,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1952,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31144444,
+        "longitude": 73.22202778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22227778,
+          22.31166667
+        ]
+      },
+      "properties": {
+        "SrNo": 30,
+        "Location": "Prem Das Nagar & Guru Ashirvaad Society",
+        "FM_SrNo": "i21412157",
+        "FM_Size": "150mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'42.0N",
+        "longitude_dms": "73°13'20.2E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4752,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 2034,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31166667,
+        "longitude": 73.22227778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21469444,
+          22.31113889
+        ]
+      },
+      "properties": {
+        "SrNo": 31,
+        "Location": "Sant Conver Colony",
+        "FM_SrNo": "i21412554",
+        "FM_Size": "100mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'40.1N",
+        "longitude_dms": "73°12'52.9E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4975,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1833,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31113889,
+        "longitude": 73.21469444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21466667,
+          22.31122222
+        ]
+      },
+      "properties": {
+        "SrNo": 32,
+        "Location": "Baba Paramnand Dham",
+        "FM_SrNo": "i21409958",
+        "FM_Size": "200mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'40.4N",
+        "longitude_dms": "73°12'52.8E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4975,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1414,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31122222,
+        "longitude": 73.21466667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21469444,
+          22.31019444
+        ]
+      },
+      "properties": {
+        "SrNo": 33,
+        "Location": "Sant Kanver Colony Behind Naresh Provision Store",
+        "FM_SrNo": "i21412558",
+        "FM_Size": "100mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'36.7N",
+        "longitude_dms": "73°12'52.9E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4747,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1837,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31019444,
+        "longitude": 73.21469444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21463889,
+          22.3095
+        ]
+      },
+      "properties": {
+        "SrNo": 35,
+        "Location": "Sant Kanver Colony Behind Premdas Vridhaashram",
+        "FM_SrNo": "i21412559",
+        "FM_Size": "100mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'34.2N",
+        "longitude_dms": "73°12'52.7E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5002,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1838,
+        "RTU/DLP_Id": "",
+        "latitude": 22.3095,
+        "longitude": 73.21463889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21472222,
+          22.31069444
+        ]
+      },
+      "properties": {
+        "SrNo": 36,
+        "Location": "Sant Kanver Colony Near Aradhya Traders",
+        "FM_SrNo": "i21412555",
+        "FM_Size": "100mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'38.5N",
+        "longitude_dms": "73°12'53.0E",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 4787,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1834,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31069444,
+        "longitude": 73.21472222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21469444,
+          22.31019444
+        ]
+      },
+      "properties": {
+        "SrNo": 37,
+        "Location": "Sant Kanver Colony Near Shakti Krupa Provision Store",
+        "FM_SrNo": "i21412621",
+        "FM_Size": "150mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'36.7N",
+        "longitude_dms": "73°12'52.9E",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 4787,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1900,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31019444,
+        "longitude": 73.21469444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21458333,
+          22.31083333
+        ]
+      },
+      "properties": {
+        "SrNo": 38,
+        "Location": "Sant Kanver Colony T-6 Near Sanjay Traders",
+        "FM_SrNo": "i21412385",
+        "FM_Size": "100mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'39.0N",
+        "longitude_dms": "73°12'52.5E",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 4787,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1664,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31083333,
+        "longitude": 73.21458333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22075,
+          22.30908333
+        ]
+      },
+      "properties": {
+        "SrNo": 39,
+        "Location": "Sarvoday Nagar",
+        "FM_SrNo": "i21412077",
+        "FM_Size": "100mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'32.7N",
+        "longitude_dms": "73°13'14.7E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4772,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1954,
+        "RTU/DLP_Id": "",
+        "latitude": 22.30908333,
+        "longitude": 73.22075
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22211111,
+          22.31136111
+        ]
+      },
+      "properties": {
+        "SrNo": 40,
+        "Location": "Sharada Co Op Society, Near House No A-1 150Mm",
+        "FM_SrNo": "i21412149",
+        "FM_Size": "150mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'40.9N",
+        "longitude_dms": "73°13'19.6E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4442,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 2026,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31136111,
+        "longitude": 73.22211111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22211111,
+          22.31130556
+        ]
+      },
+      "properties": {
+        "SrNo": 41,
+        "Location": "Sharada Co Op Society, Near House No A-1 250Mm",
+        "FM_SrNo": "i21409872",
+        "FM_Size": "250mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'40.7N",
+        "longitude_dms": "73°13'19.6E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4442,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1328,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31130556,
+        "longitude": 73.22211111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22119444,
+          22.31061111
+        ]
+      },
+      "properties": {
+        "SrNo": 42,
+        "Location": "Sharadha Society Near Shree Sainath Mandir",
+        "FM_SrNo": "i21412324",
+        "FM_Size": "150mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'38.2N",
+        "longitude_dms": "73°13'16.3E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4395,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 2201,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31061111,
+        "longitude": 73.22119444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21761111,
+          22.31161111
+        ]
+      },
+      "properties": {
+        "SrNo": 43,
+        "Location": "Sindhu Park Opposite House No -24",
+        "FM_SrNo": "i21412084",
+        "FM_Size": "100mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'41.8N",
+        "longitude_dms": "73°13'3.4E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4634,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1961,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31161111,
+        "longitude": 73.21761111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21533333,
+          22.31175
+        ]
+      },
+      "properties": {
+        "SrNo": 44,
+        "Location": "Sk Colony, Behind Bhavesh Agency",
+        "FM_SrNo": "i21412557",
+        "FM_Size": "100mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'42.3N",
+        "longitude_dms": "73°12'55.2E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4708,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1836,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31175,
+        "longitude": 73.21533333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21569444,
+          22.31172222
+        ]
+      },
+      "properties": {
+        "SrNo": 45,
+        "Location": "Sk Colony, Behind Sai Ice-Cream Parlour",
+        "FM_SrNo": "i21412272",
+        "FM_Size": "150mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'42.2N",
+        "longitude_dms": "73°12'56.5E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4649,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 2149,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31172222,
+        "longitude": 73.21569444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22177778,
+          22.30786111
+        ]
+      },
+      "properties": {
+        "SrNo": 46,
+        "Location": "Sukhamani Society",
+        "FM_SrNo": "i21409816",
+        "FM_Size": "150mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'28.3N",
+        "longitude_dms": "73°13'18.4E",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 4806,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1272,
+        "RTU/DLP_Id": "",
+        "latitude": 22.30786111,
+        "longitude": 73.22177778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22197222,
+          22.30755556
+        ]
+      },
+      "properties": {
+        "SrNo": 47,
+        "Location": "Sukhmani Society B-5 To B-17",
+        "FM_SrNo": "i21412261",
+        "FM_Size": "100mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'27.2N",
+        "longitude_dms": "73°13'19.1E",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 4806,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 2138,
+        "RTU/DLP_Id": "",
+        "latitude": 22.30755556,
+        "longitude": 73.22197222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22216667,
+          22.30733333
+        ]
+      },
+      "properties": {
+        "SrNo": 48,
+        "Location": "Bilipatra Society & Sukhmani Society, Behind Jamana Kirana ",
+        "FM_SrNo": "i21412082",
+        "FM_Size": "100mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'26.4N",
+        "longitude_dms": "73°13'19.8E",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 4806,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1959,
+        "RTU/DLP_Id": "",
+        "latitude": 22.30733333,
+        "longitude": 73.22216667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22277778,
+          22.31197222
+        ]
+      },
+      "properties": {
+        "SrNo": 49,
+        "Location": "Swami Prem Das Nagar ",
+        "FM_SrNo": "i21412387",
+        "FM_Size": "150mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'43.1N",
+        "longitude_dms": "73°13'22.0E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4377,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1666,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31197222,
+        "longitude": 73.22277778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21813889,
+          22.31166667
+        ]
+      },
+      "properties": {
+        "SrNo": 50,
+        "Location": "Toward Dharam Dwar",
+        "FM_SrNo": "i21409964",
+        "FM_Size": "250mm",
+        "BFV_SrNo": "21LC310444",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°18'42.0N",
+        "longitude_dms": "73°13'5.3E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4754,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1420,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31166667,
+        "longitude": 73.21813889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21813889,
+          22.31186111
+        ]
+      },
+      "properties": {
+        "SrNo": 51,
+        "Location": "Toward Sanjay Nagar Slum Swami Dharamprakash Road",
+        "FM_SrNo": "i21412098",
+        "FM_Size": "150mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'42.7N",
+        "longitude_dms": "73°13'5.3E",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 4283,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 975,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31186111,
+        "longitude": 73.21813889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21825,
+          22.31169444
+        ]
+      },
+      "properties": {
+        "SrNo": 52,
+        "Location": "Toward Sindhu Sagar Near Sai Ram Ice-Cream Parlour ",
+        "FM_SrNo": "i21412167",
+        "FM_Size": "150mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'42.1N",
+        "longitude_dms": "73°13'5.7E",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 4283,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 2044,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31169444,
+        "longitude": 73.21825
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21827778,
+          22.31163889
+        ]
+      },
+      "properties": {
+        "SrNo": 54,
+        "Location": "Toward Sindhu Sagar Near Swami Teu Ram Ghat",
+        "FM_SrNo": "i21412645",
+        "FM_Size": "250mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'41.9N",
+        "longitude_dms": "73°13'5.8E",
+        "DLP_Type": "",
+        "DLP_SrNo": null,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1924,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31163889,
+        "longitude": 73.21827778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21841667,
+          22.30922222
+        ]
+      },
+      "properties": {
+        "SrNo": 55,
+        "Location": "Toward Swami Dharam Prakash Road Behind Satram Dharamshala",
+        "FM_SrNo": "i21409873",
+        "FM_Size": "250mm",
+        "BFV_SrNo": "21LC310458",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°18'33.2N",
+        "longitude_dms": "73°13'6.3E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4982,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1329,
+        "RTU/DLP_Id": "",
+        "latitude": 22.30922222,
+        "longitude": 73.21841667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22083333,
+          22.30666667
+        ]
+      },
+      "properties": {
+        "SrNo": 56,
+        "Location": "Towards Anjali Park ",
+        "FM_SrNo": "i21412133",
+        "FM_Size": "150mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'24.0N",
+        "longitude_dms": "73°13'15.0E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4248,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 2010,
+        "RTU/DLP_Id": "",
+        "latitude": 22.30666667,
+        "longitude": 73.22083333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22083333,
+          22.30902778
+        ]
+      },
+      "properties": {
+        "SrNo": 57,
+        "Location": "Vrundavan Duplex",
+        "FM_SrNo": "i21409801",
+        "FM_Size": "150mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'32.5N",
+        "longitude_dms": "73°13'15.0E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4628,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1257,
+        "RTU/DLP_Id": "",
+        "latitude": 22.30902778,
+        "longitude": 73.22083333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22091667,
+          22.30880556
+        ]
+      },
+      "properties": {
+        "SrNo": 58,
+        "Location": "Vrundavan Duplex-2,8To 14",
+        "FM_SrNo": "i21412262",
+        "FM_Size": "100mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'31.7N",
+        "longitude_dms": "73°13'15.3E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4771,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 2139,
+        "RTU/DLP_Id": "",
+        "latitude": 22.30880556,
+        "longitude": 73.22091667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22102778,
+          22.30858333
+        ]
+      },
+      "properties": {
+        "SrNo": 59,
+        "Location": "Vrundavan Duplex-3,1To 7",
+        "FM_SrNo": "i21409802",
+        "FM_Size": "150mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'30.9N",
+        "longitude_dms": "73°13'15.7E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4771,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1258,
+        "RTU/DLP_Id": "",
+        "latitude": 22.30858333,
+        "longitude": 73.22102778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21511111,
+          22.31172222
+        ]
+      },
+      "properties": {
+        "SrNo": 60,
+        "Location": "Warasiya Colony T&A Block",
+        "FM_SrNo": "i21412402",
+        "FM_Size": "150mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'42.2N",
+        "longitude_dms": "73°12'54.4E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4994,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 1681,
+        "RTU/DLP_Id": "",
+        "latitude": 22.31172222,
+        "longitude": 73.21511111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21269444,
+          22.30761111
+        ]
+      },
+      "properties": {
+        "SrNo": 61,
+        "Location": "Warasiya Ramji Mandir",
+        "FM_SrNo": "i21412274",
+        "FM_Size": "150mm",
+        "BFV_SrNo": "",
+        "BFV_Size": "",
+        "latitude_dms": "22°18'27.4N",
+        "longitude_dms": "73°12'45.7E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4983,
+        "Depth_Mtr": "",
+        "Model": "OPTIFLUX_2000F",
+        "Make": "Krone_Marshall",
+        "Utilities": "NA",
+        "Product": "Flowmeter",
+        "Tag_No": 2151,
+        "RTU/DLP_Id": "",
+        "latitude": 22.30761111,
+        "longitude": 73.21269444
+      }
+    }
+  ]
+}

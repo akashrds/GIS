@@ -1,0 +1,290 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.216847475,
+          22.31180910277778
+        ]
+      },
+      "properties": {
+        "BFV_Size": "200mm",
+        "BFV_Sr_No": "21HC308115",
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?42.51277?N+073�13?00.65091?E\r",
+        "latitude": 22.31180910277778,
+        "longitude": 73.216847475
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21967260277778,
+          22.308940058333334
+        ]
+      },
+      "properties": {
+        "BFV_Size": "200mm",
+        "BFV_Sr_No": "21HC308104",
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?32.18421?N+073�13?10.82137?E\r",
+        "latitude": 22.308940058333334,
+        "longitude": 73.21967260277778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22027290555556,
+          22.309662661111112
+        ]
+      },
+      "properties": {
+        "BFV_Size": "300mm",
+        "BFV_Sr_No": "21HC312134",
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?34.78558?N+073�13?12.98246?E\r",
+        "latitude": 22.309662661111112,
+        "longitude": 73.22027290555556
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21657376666667,
+          22.31167773888889
+        ]
+      },
+      "properties": {
+        "BFV_Size": "300mm",
+        "BFV_Sr_No": "21HC312133",
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?42.03986?N+073�12?59.66556?E\r",
+        "latitude": 22.31167773888889,
+        "longitude": 73.21657376666667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21680882222222,
+          22.311678238888888
+        ]
+      },
+      "properties": {
+        "BFV_Size": "300mm",
+        "BFV_Sr_No": "21HC312128",
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?42.04166?N+073�13?00.51176?E\r",
+        "latitude": 22.311678238888888,
+        "longitude": 73.21680882222222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21813678888888,
+          22.311584955555556
+        ]
+      },
+      "properties": {
+        "BFV_Size": "250mm",
+        "BFV_Sr_No": "21LC310444",
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?41.70584?N+073�13?05.29244?E\r",
+        "latitude": 22.311584955555556,
+        "longitude": 73.21813678888888
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21846271388888,
+          22.30925506111111
+        ]
+      },
+      "properties": {
+        "BFV_Size": "250mm",
+        "BFV_Sr_No": "21LC310458",
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?33.31822?N+073�13?06.46577?E\r",
+        "latitude": 22.30925506111111,
+        "longitude": 73.21846271388888
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21777918333333,
+          22.308745477777777
+        ]
+      },
+      "properties": {
+        "BFV_Size": "200mm",
+        "BFV_Sr_No": "21MC308334",
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?31.48372?N+073�13?04.00506?E\r",
+        "latitude": 22.308745477777777,
+        "longitude": 73.21777918333333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2168162,
+          22.308859708333333
+        ]
+      },
+      "properties": {
+        "BFV_Size": "400mm",
+        "BFV_Sr_No": "22DC316907",
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?31.89495?N+073�13?00.53832?E\r",
+        "latitude": 22.308859708333333,
+        "longitude": 73.2168162
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21686165277778,
+          22.308836163888888
+        ]
+      },
+      "properties": {
+        "BFV_Size": "400mm",
+        "BFV_Sr_No": "22DC316905",
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?31.81019?N+073�13?00.70195?E\r",
+        "latitude": 22.308836163888888,
+        "longitude": 73.21686165277778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2168514388889,
+          22.30992365
+        ]
+      },
+      "properties": {
+        "BFV_Size": "400mm",
+        "BFV_Sr_No": "22DC316904",
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?35.72514?N+073�13?00.66518?E\r",
+        "latitude": 22.30992365,
+        "longitude": 73.2168514388889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21777918333333,
+          22.308745477777777
+        ]
+      },
+      "properties": {
+        "BFV_Size": "200mm",
+        "BFV_Sr_No": "21MC308329",
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?31.48372?N+073�13?04.00506?E\r",
+        "latitude": 22.308745477777777,
+        "longitude": 73.21777918333333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21723663888889,
+          22.308786188888888
+        ]
+      },
+      "properties": {
+        "BFV_Size": "400mm",
+        "BFV_Sr_No": "22EC316612",
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?31.63028?N+073�13?02.05190?E\r",
+        "latitude": 22.308786188888888,
+        "longitude": 73.21723663888889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2172337,
+          22.30879718611111
+        ]
+      },
+      "properties": {
+        "BFV_Size": "250mm",
+        "BFV_Sr_No": "21MC310306",
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?31.66987?N+073�13?02.04132?E\r",
+        "latitude": 22.30879718611111,
+        "longitude": 73.2172337
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2147239611111,
+          22.308858558333334
+        ]
+      },
+      "properties": {
+        "BFV_Size": "300mm",
+        "BFV_Sr_No": "21MC312305",
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?31.89081?N+073�12?53.00626?E\r",
+        "latitude": 22.308858558333334,
+        "longitude": 73.2147239611111
+      }
+    }
+  ]
+}

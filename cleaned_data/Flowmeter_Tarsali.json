@@ -1,0 +1,3619 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19508333333333,
+          22.245416666666667
+        ]
+      },
+      "properties": {
+        "SrNo": 1,
+        "Location": "113.Amrapali Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "I21412123",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5041,
+        "FM__tag_No": 2000,
+        "latitude_dms": "22°14'43.5N",
+        "longitude_dms": "73°11'42.3E",
+        "Size_Loc": "150mm\n113.Amrapali Society",
+        "latitude": 22.245416666666667,
+        "longitude": 73.19508333333333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1986111111111,
+          22.25761111111111
+        ]
+      },
+      "properties": {
+        "SrNo": 2,
+        "Location": "133. Near Bhagat Colony",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "I21412356",
+        "FM_Size": "250mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5279,
+        "FM__tag_No": 2233,
+        "latitude_dms": "22°15'27.4N",
+        "longitude_dms": "73°11'55.0E",
+        "Size_Loc": "250mm\n133. Near Bhagat Colony",
+        "latitude": 22.25761111111111,
+        "longitude": 73.1986111111111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21797222222222,
+          22.269833333333334
+        ]
+      },
+      "properties": {
+        "SrNo": 3,
+        "Location": "Anu Co. Op. Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i22400512",
+        "FM_Size": "200mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5219,
+        "FM__tag_No": 2124,
+        "latitude_dms": "22°16'11.4N",
+        "longitude_dms": "73°13'4.7E",
+        "Size_Loc": "200mm\nAnu Co. Op. Society",
+        "latitude": 22.269833333333334,
+        "longitude": 73.21797222222222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19938888888889,
+          22.25786111111111
+        ]
+      },
+      "properties": {
+        "SrNo": 5,
+        "Location": "At Susen Circle Near Brahmani Vada Pav",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "I21409676",
+        "FM_Size": "300mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5147,
+        "FM__tag_No": 1543,
+        "latitude_dms": "22°15'28.3N",
+        "longitude_dms": "73°11'57.8E",
+        "Size_Loc": "300mm\nAt Susen Circle Near Brahmani Vada Pav",
+        "latitude": 22.25786111111111,
+        "longitude": 73.19938888888889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.212,
+          22.259666666666668
+        ]
+      },
+      "properties": {
+        "SrNo": 6,
+        "Location": "Behind Mgvcl Office",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409764",
+        "FM_Size": "250mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5111,
+        "FM__tag_No": 1631,
+        "latitude_dms": "22°15'34.8N",
+        "longitude_dms": "73°12'43.2E",
+        "Size_Loc": "250mm\nBehind Mgvcl Office",
+        "latitude": 22.259666666666668,
+        "longitude": 73.212
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20675,
+          22.25625
+        ]
+      },
+      "properties": {
+        "SrNo": 7,
+        "Location": "Behind Shree Shanidev Mandir",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412345",
+        "FM_Size": "250mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5061,
+        "FM__tag_No": 2222,
+        "latitude_dms": "22°15'22.5N",
+        "longitude_dms": "73°12'24.3E",
+        "Size_Loc": "250mm\nBehind Shree Shanidev Mandir",
+        "latitude": 22.25625,
+        "longitude": 73.20675
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21427777777778,
+          22.256027777777778
+        ]
+      },
+      "properties": {
+        "SrNo": 8,
+        "Location": "Beside Rajdeep Complex",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412222",
+        "FM_Size": "250mm",
+        "DLP_Type": "",
+        "DLP_SrNo": null,
+        "FM__tag_No": 2099,
+        "latitude_dms": "22°15'21.7N",
+        "longitude_dms": "73°12'51.4E",
+        "Size_Loc": "250mm\nBeside Rajdeep Complex",
+        "latitude": 22.256027777777778,
+        "longitude": 73.21427777777778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21708333333333,
+          22.255583333333334
+        ]
+      },
+      "properties": {
+        "SrNo": 9,
+        "Location": "Beside Swaminarayan Mandir",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412298",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4988,
+        "FM__tag_No": 2175,
+        "latitude_dms": "22°15'20.1N",
+        "longitude_dms": "73°13'1.5E",
+        "Size_Loc": "150mm\nBeside Swaminarayan Mandir",
+        "latitude": 22.255583333333334,
+        "longitude": 73.21708333333333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20580555555556,
+          22.256805555555555
+        ]
+      },
+      "properties": {
+        "SrNo": 10,
+        "Location": "Bhaial Park Near Omega Enter",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21407482",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4476,
+        "FM__tag_No": 1193,
+        "latitude_dms": "22°15'24.5N",
+        "longitude_dms": "73°12'20.9E",
+        "Size_Loc": "150mm\nBhaial Park Near Omega Enter",
+        "latitude": 22.256805555555555,
+        "longitude": 73.20580555555556
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21694444444445,
+          22.253944444444443
+        ]
+      },
+      "properties": {
+        "SrNo": 11,
+        "Location": "Desai Nagar Society-2",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412433",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5132,
+        "FM__tag_No": 1712,
+        "latitude_dms": "22°15'14.2N",
+        "longitude_dms": "73°13'1.0E",
+        "Size_Loc": "150mm\nDesai Nagar Society-2",
+        "latitude": 22.253944444444443,
+        "longitude": 73.21694444444445
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21113888888888,
+          22.254944444444444
+        ]
+      },
+      "properties": {
+        "SrNo": 12,
+        "Location": "Ganga Sagar Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412100",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5281,
+        "FM__tag_No": 1977,
+        "latitude_dms": "22°15'17.8N",
+        "longitude_dms": "73°12'40.1E",
+        "Size_Loc": "150mm\nGanga Sagar Society",
+        "latitude": 22.254944444444444,
+        "longitude": 73.21113888888888
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20202777777777,
+          22.25711111111111
+        ]
+      },
+      "properties": {
+        "SrNo": 13,
+        "Location": "Green Park Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21407487",
+        "FM_Size": "150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4637,
+        "FM__tag_No": 1198,
+        "latitude_dms": "22°15'25.6N",
+        "longitude_dms": "73°12'7.3E",
+        "Size_Loc": "150mm\nGreen Park Society",
+        "latitude": 22.25711111111111,
+        "longitude": 73.20202777777777
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20288888888889,
+          22.257166666666667
+        ]
+      },
+      "properties": {
+        "SrNo": 14,
+        "Location": "Shanti Van",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21401448",
+        "FM_Size": "100mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4637,
+        "FM__tag_No": 609,
+        "latitude_dms": "22°15'25.8N",
+        "longitude_dms": "73°12'10.4E",
+        "Size_Loc": "100mm\nShanti Van",
+        "latitude": 22.257166666666667,
+        "longitude": 73.20288888888889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20816666666667,
+          22.2565
+        ]
+      },
+      "properties": {
+        "SrNo": 15,
+        "Location": "Hari Bagh Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409711",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4620,
+        "FM__tag_No": 1578,
+        "latitude_dms": "22°15'23.4N",
+        "longitude_dms": "73°12'29.4E",
+        "Size_Loc": "150mm\nHari Bagh Society",
+        "latitude": 22.2565,
+        "longitude": 73.20816666666667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21583333333334,
+          22.262333333333334
+        ]
+      },
+      "properties": {
+        "SrNo": 16,
+        "Location": "Main Line Near Maatrading.( Milk Center)",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409758",
+        "FM_Size": "250mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5092,
+        "FM__tag_No": 1625,
+        "latitude_dms": "22°15'44.4N",
+        "longitude_dms": "73°12'57.0E",
+        "Size_Loc": "250mm\nMain Line Near Maatrading.( Milk Center)",
+        "latitude": 22.262333333333334,
+        "longitude": 73.21583333333334
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21736111111112,
+          22.258277777777778
+        ]
+      },
+      "properties": {
+        "SrNo": 17,
+        "Location": "Main Line Tarsali Oht Outlet",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409950",
+        "FM_Size": "200mm",
+        "DLP_Type": "",
+        "DLP_SrNo": null,
+        "FM__tag_No": 1406,
+        "latitude_dms": "22°15'29.8N",
+        "longitude_dms": "73°13'2.5E",
+        "Size_Loc": "200mm\nMain Line Tarsali Oht Outlet",
+        "latitude": 22.258277777777778,
+        "longitude": 73.21736111111112
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2175,
+          22.258277777777778
+        ]
+      },
+      "properties": {
+        "SrNo": 18,
+        "Location": "Main Line Tarsali Oht Outlet  Army",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412310",
+        "FM_Size": "150mm",
+        "DLP_Type": "",
+        "DLP_SrNo": null,
+        "FM__tag_No": 2187,
+        "latitude_dms": "22°15'29.8N",
+        "longitude_dms": "73°13'3.0E",
+        "Size_Loc": "150mm\nMain Line Tarsali Oht Outlet  Army",
+        "latitude": 22.258277777777778,
+        "longitude": 73.2175
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21719444444444,
+          22.258222222222223
+        ]
+      },
+      "properties": {
+        "SrNo": 19,
+        "Location": "Main Line Tarsali Oht Outlet  Line-1",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412351",
+        "FM_Size": "250mm",
+        "DLP_Type": "",
+        "DLP_SrNo": null,
+        "FM__tag_No": 2228,
+        "latitude_dms": "22°15'29.6N",
+        "longitude_dms": "73°13'1.9E",
+        "Size_Loc": "250mm\nMain Line Tarsali Oht Outlet  Line-1",
+        "latitude": 22.258222222222223,
+        "longitude": 73.21719444444444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21736111111112,
+          22.258277777777778
+        ]
+      },
+      "properties": {
+        "SrNo": 20,
+        "Location": "Main Line Tarsali Oht Outlet  Line-2",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21401951",
+        "FM_Size": "450mm",
+        "DLP_Type": "",
+        "DLP_SrNo": null,
+        "FM__tag_No": 791,
+        "latitude_dms": "22°15'29.8N",
+        "longitude_dms": "73°13'2.5E",
+        "Size_Loc": "450mm\nMain Line Tarsali Oht Outlet  Line-2",
+        "latitude": 22.258277777777778,
+        "longitude": 73.21736111111112
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21747222222223,
+          22.25825
+        ]
+      },
+      "properties": {
+        "SrNo": 21,
+        "Location": "Main Line Tarsali Outlet Line Size(actual line size 500 mm)",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409697",
+        "FM_Size": "450mm",
+        "DLP_Type": "",
+        "DLP_SrNo": null,
+        "FM__tag_No": 1564,
+        "latitude_dms": "22°15'29.7N",
+        "longitude_dms": "73°13'2.9E",
+        "Size_Loc": "450mm\nMain Line Tarsali Outlet Line Size(actual line size 500 mm)",
+        "latitude": 22.25825,
+        "longitude": 73.21747222222223
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21575,
+          22.260361111111113
+        ]
+      },
+      "properties": {
+        "SrNo": 24,
+        "Location": "Mainline Opposite Jai Ambe Fabrication",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21407455",
+        "FM_Size": "300mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4939,
+        "FM__tag_No": 906,
+        "latitude_dms": "22°15'37.3N",
+        "longitude_dms": "73°12'56.7E",
+        "Size_Loc": "300mm\nMainline Opposite Jai Ambe Fabrication",
+        "latitude": 22.260361111111113,
+        "longitude": 73.21575
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21744444444444,
+          22.258194444444445
+        ]
+      },
+      "properties": {
+        "SrNo": 25,
+        "Location": "Mainline Tarsali Oht Outlet Line-2",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21407495",
+        "FM_Size": "450mm",
+        "DLP_Type": "",
+        "DLP_SrNo": null,
+        "FM__tag_No": 936,
+        "latitude_dms": "22°15'29.5N",
+        "longitude_dms": "73°13'2.8E",
+        "Size_Loc": "450mm\nMainline Tarsali Oht Outlet Line-2",
+        "latitude": 22.258194444444445,
+        "longitude": 73.21744444444444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2165,
+          22.257277777777777
+        ]
+      },
+      "properties": {
+        "SrNo": 26,
+        "Location": "Mainline Towards Vishal Nagar 200Mm",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21409848",
+        "FM_Size": "200mm",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 5876,
+        "FM__tag_No": 1304,
+        "latitude_dms": "22°15'26.2N",
+        "longitude_dms": "73°12'59.4E",
+        "Size_Loc": "200mm\nMainline Towards Vishal Nagar 200Mm",
+        "latitude": 22.257277777777777,
+        "longitude": 73.2165
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21658333333333,
+          22.25686111111111
+        ]
+      },
+      "properties": {
+        "SrNo": 23,
+        "Location": "Main Line Towards Vishal Nagar Line-2",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21407603",
+        "FM_Size": "400mm",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 5876,
+        "FM__tag_No": 856,
+        "latitude_dms": "22°15'24.7N",
+        "longitude_dms": "73°12'59.7E",
+        "Size_Loc": "400mm\nMain Line Towards Vishal Nagar Line-2",
+        "latitude": 22.25686111111111,
+        "longitude": 73.21658333333333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2165,
+          22.256944444444443
+        ]
+      },
+      "properties": {
+        "SrNo": 27,
+        "Location": "Mainline Towards Vishal Nagar 300Mm",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21407490",
+        "FM_Size": "300mm",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 5876,
+        "FM__tag_No": 928,
+        "latitude_dms": "22°15'25.0N",
+        "longitude_dms": "73°12'59.4E",
+        "Size_Loc": "300mm\nMainline Towards Vishal Nagar 300Mm",
+        "latitude": 22.256944444444443,
+        "longitude": 73.2165
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21208333333334,
+          22.256166666666665
+        ]
+      },
+      "properties": {
+        "SrNo": 28,
+        "Location": "Mani Nagar",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409608",
+        "FM_Size": "150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4661,
+        "FM__tag_No": 1475,
+        "latitude_dms": "22°15'22.2N",
+        "longitude_dms": "73°12'43.5E",
+        "Size_Loc": "150mm\nMani Nagar",
+        "latitude": 22.256166666666665,
+        "longitude": 73.21208333333334
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21208333333334,
+          22.256166666666665
+        ]
+      },
+      "properties": {
+        "SrNo": 29,
+        "Location": "Mani Nagar  2",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21407616",
+        "FM_Size": "150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4661,
+        "FM__tag_No": 1230,
+        "latitude_dms": "22°15'22.2N",
+        "longitude_dms": "73°12'43.5E",
+        "Size_Loc": "150mm\nMani Nagar  2",
+        "latitude": 22.256166666666665,
+        "longitude": 73.21208333333334
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20641666666667,
+          22.25663888888889
+        ]
+      },
+      "properties": {
+        "SrNo": 30,
+        "Location": "Manima Park Society Near Alpana Hospital",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21407473",
+        "FM_Size": "150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4635,
+        "FM__tag_No": 1184,
+        "latitude_dms": "22°15'23.9N",
+        "longitude_dms": "73°12'23.1E",
+        "Size_Loc": "150mm\nManima Park Society Near Alpana Hospital",
+        "latitude": 22.25663888888889,
+        "longitude": 73.20641666666667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20688888888888,
+          22.256777777777778
+        ]
+      },
+      "properties": {
+        "SrNo": 31,
+        "Location": "Ram Nagar  Near  Essar Petrol Pump",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409865",
+        "FM_Size": "250mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4635,
+        "FM__tag_No": 1321,
+        "latitude_dms": "22°15'24.4N",
+        "longitude_dms": "73°12'24.8E",
+        "Size_Loc": "250mm\nRam Nagar  Near  Essar Petrol Pump",
+        "latitude": 22.256777777777778,
+        "longitude": 73.20688888888888
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21069444444444,
+          22.256222222222224
+        ]
+      },
+      "properties": {
+        "SrNo": 32,
+        "Location": "Nandanvan Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409585",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4435,
+        "FM__tag_No": 1452,
+        "latitude_dms": "22°15'22.4N",
+        "longitude_dms": "73°12'38.5E",
+        "Size_Loc": "150mm\nNandanvan Society",
+        "latitude": 22.256222222222224,
+        "longitude": 73.21069444444444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.211,
+          22.25797222222222
+        ]
+      },
+      "properties": {
+        "SrNo": 33,
+        "Location": "Navnath Co.Op. Housing Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21409960",
+        "FM_Size": "200mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4987,
+        "FM__tag_No": 1416,
+        "latitude_dms": "22°15'28.7N",
+        "longitude_dms": "73°12'39.6E",
+        "Size_Loc": "200mm\nNavnath Co.Op. Housing Society",
+        "latitude": 22.25797222222222,
+        "longitude": 73.211
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21352777777778,
+          22.257638888888888
+        ]
+      },
+      "properties": {
+        "SrNo": 34,
+        "Location": "Near Akshar Clinic",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412269",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5096,
+        "FM__tag_No": 2146,
+        "latitude_dms": "22°15'27.5N",
+        "longitude_dms": "73°12'48.7E",
+        "Size_Loc": "150mm\nNear Akshar Clinic",
+        "latitude": 22.257638888888888,
+        "longitude": 73.21352777777778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20005555555555,
+          22.251277777777776
+        ]
+      },
+      "properties": {
+        "SrNo": 35,
+        "Location": "Near Atul Bakery",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412613",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5196,
+        "FM__tag_No": 1892,
+        "latitude_dms": "22°15'4.6N",
+        "longitude_dms": "73°12'0.2E",
+        "Size_Loc": "150mm\nNear Atul Bakery",
+        "latitude": 22.251277777777776,
+        "longitude": 73.20005555555555
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2166388888889,
+          22.250888888888888
+        ]
+      },
+      "properties": {
+        "SrNo": 36,
+        "Location": "Near Goverment School",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412343",
+        "FM_Size": "200mm",
+        "DLP_Type": "",
+        "DLP_SrNo": null,
+        "FM__tag_No": 2220,
+        "latitude_dms": "22°15'3.2N",
+        "longitude_dms": "73°12'59.9E",
+        "Size_Loc": "200mm\nNear Goverment School",
+        "latitude": 22.250888888888888,
+        "longitude": 73.2166388888889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21072222222222,
+          22.25825
+        ]
+      },
+      "properties": {
+        "SrNo": 37,
+        "Location": "Near Jai Jalaram Faraskhana",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409878",
+        "FM_Size": "250mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4972,
+        "FM__tag_No": 1334,
+        "latitude_dms": "22°15'29.7N",
+        "longitude_dms": "73°12'38.6E",
+        "Size_Loc": "250mm\nNear Jai Jalaram Faraskhana",
+        "latitude": 22.25825,
+        "longitude": 73.21072222222222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21069444444444,
+          22.258277777777778
+        ]
+      },
+      "properties": {
+        "SrNo": 4,
+        "Location": "Army Camp Opposite Jay Jalaram Faraskhan",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412567",
+        "FM_Size": "150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4972,
+        "FM__tag_No": 1846,
+        "latitude_dms": "22°15'29.8N",
+        "longitude_dms": "73°12'38.5E",
+        "Size_Loc": "150mm\nArmy Camp Opposite Jay Jalaram Faraskhan",
+        "latitude": 22.258277777777778,
+        "longitude": 73.21069444444444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22519444444444,
+          22.273222222222223
+        ]
+      },
+      "properties": {
+        "SrNo": 38,
+        "Location": "Near Jail Gaushala",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412391",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5125,
+        "FM__tag_No": 1670,
+        "latitude_dms": "22°16'23.6N",
+        "longitude_dms": "73°13'30.7E",
+        "Size_Loc": "150mm\nNear Jail Gaushala",
+        "latitude": 22.273222222222223,
+        "longitude": 73.22519444444444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19841666666666,
+          22.247805555555555
+        ]
+      },
+      "properties": {
+        "SrNo": 39,
+        "Location": "Near Khodal Dham Mandir",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409889",
+        "FM_Size": "300mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5227,
+        "FM__tag_No": 1345,
+        "latitude_dms": "22°14'52.1N",
+        "longitude_dms": "73°11'54.3E",
+        "Size_Loc": "300mm\nNear Khodal Dham Mandir",
+        "latitude": 22.247805555555555,
+        "longitude": 73.19841666666666
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19833333333334,
+          22.247416666666666
+        ]
+      },
+      "properties": {
+        "SrNo": 40,
+        "Location": "Near Khodal Dham Mandir 350Mm",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409890",
+        "FM_Size": "300mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5169,
+        "FM__tag_No": 1346,
+        "latitude_dms": "22°14'50.7N",
+        "longitude_dms": "73°11'54.0E",
+        "Size_Loc": "300mm\nNear Khodal Dham Mandir 350Mm",
+        "latitude": 22.247416666666666,
+        "longitude": 73.19833333333334
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20383333333334,
+          22.25663888888889
+        ]
+      },
+      "properties": {
+        "SrNo": 41,
+        "Location": "Near Manisha Hospital",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412495",
+        "FM_Size": "200mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5000,
+        "FM__tag_No": 1774,
+        "latitude_dms": "22°15'23.9N",
+        "longitude_dms": "73°12'13.8E",
+        "Size_Loc": "200mm\nNear Manisha Hospital",
+        "latitude": 22.25663888888889,
+        "longitude": 73.20383333333334
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20386111111111,
+          22.25663888888889
+        ]
+      },
+      "properties": {
+        "SrNo": 42,
+        "Location": "Near Manisha Hospitala",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412561",
+        "FM_Size": "150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5000,
+        "FM__tag_No": 1840,
+        "latitude_dms": "22°15'23.9N",
+        "longitude_dms": "73°12'13.9E",
+        "Size_Loc": "150mm\nNear Manisha Hospitala",
+        "latitude": 22.25663888888889,
+        "longitude": 73.20386111111111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20047222222222,
+          22.254361111111113
+        ]
+      },
+      "properties": {
+        "SrNo": 43,
+        "Location": "Near Matrutva Hospital",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412443",
+        "FM_Size": "150mm",
+        "DLP_Type": "",
+        "DLP_SrNo": null,
+        "FM__tag_No": 1722,
+        "latitude_dms": "22°15'15.7N",
+        "longitude_dms": "73°12'1.7E",
+        "Size_Loc": "150mm\nNear Matrutva Hospital",
+        "latitude": 22.254361111111113,
+        "longitude": 73.20047222222222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20669444444444,
+          22.25636111111111
+        ]
+      },
+      "properties": {
+        "SrNo": 44,
+        "Location": "Near Parmeshwar 2B Complex",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412162",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5130,
+        "FM__tag_No": 2039,
+        "latitude_dms": "22°15'22.9N",
+        "longitude_dms": "73°12'24.1E",
+        "Size_Loc": "150mm\nNear Parmeshwar 2B Complex",
+        "latitude": 22.25636111111111,
+        "longitude": 73.20669444444444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19988888888889,
+          22.260916666666667
+        ]
+      },
+      "properties": {
+        "SrNo": 45,
+        "Location": "Near Phoenix School",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412438",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5108,
+        "FM__tag_No": 1717,
+        "latitude_dms": "22°15'39.3N",
+        "longitude_dms": "73°11'59.6E",
+        "Size_Loc": "150mm\nNear Phoenix School",
+        "latitude": 22.260916666666667,
+        "longitude": 73.19988888888889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20525,
+          22.249833333333335
+        ]
+      },
+      "properties": {
+        "SrNo": 46,
+        "Location": "Near Prithvi Sadan Bungalow Line 1",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412135",
+        "FM_Size": "150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5221,
+        "FM__tag_No": 2012,
+        "latitude_dms": "22°14'59.4N",
+        "longitude_dms": "73°12'18.9E",
+        "Size_Loc": "150mm\nNear Prithvi Sadan Bungalow Line 1",
+        "latitude": 22.249833333333335,
+        "longitude": 73.20525
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20527777777778,
+          22.249805555555554
+        ]
+      },
+      "properties": {
+        "SrNo": 47,
+        "Location": "Near Prithvi Sadan Bungalow Line 2",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412319",
+        "FM_Size": "150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5221,
+        "FM__tag_No": 2196,
+        "latitude_dms": "22°14'59.3N",
+        "longitude_dms": "73°12'19.0E",
+        "Size_Loc": "150mm\nNear Prithvi Sadan Bungalow Line 2",
+        "latitude": 22.249805555555554,
+        "longitude": 73.20527777777778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21088888888889,
+          22.253055555555555
+        ]
+      },
+      "properties": {
+        "SrNo": 48,
+        "Location": "Near Sakar Flat",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412636",
+        "FM_Size": "200mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5344,
+        "FM__tag_No": 1915,
+        "latitude_dms": "22°15'11.0N",
+        "longitude_dms": "73°12'39.2E",
+        "Size_Loc": "200mm\nNear Sakar Flat",
+        "latitude": 22.253055555555555,
+        "longitude": 73.21088888888889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21094444444445,
+          22.253083333333333
+        ]
+      },
+      "properties": {
+        "SrNo": 49,
+        "Location": "Near Sakar Flat",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412400",
+        "FM_Size": "150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5344,
+        "FM__tag_No": 1679,
+        "latitude_dms": "22°15'11.1N",
+        "longitude_dms": "73°12'39.4E",
+        "Size_Loc": "150mm\nNear Sakar Flat",
+        "latitude": 22.253083333333333,
+        "longitude": 73.21094444444445
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20563888888888,
+          22.245361111111112
+        ]
+      },
+      "properties": {
+        "SrNo": 50,
+        "Location": "Near Shivalay Residency",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412404",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5239,
+        "FM__tag_No": 1683,
+        "latitude_dms": "22°14'43.3N",
+        "longitude_dms": "73°12'20.3E",
+        "Size_Loc": "150mm\nNear Shivalay Residency",
+        "latitude": 22.245361111111112,
+        "longitude": 73.20563888888888
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19788888888888,
+          22.25422222222222
+        ]
+      },
+      "properties": {
+        "SrNo": 51,
+        "Location": "Near Shree Durga Lubricants",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412419",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5091,
+        "FM__tag_No": 1698,
+        "latitude_dms": "22°15'15.2N",
+        "longitude_dms": "73°11'52.4E",
+        "Size_Loc": "150mm\nNear Shree Durga Lubricants",
+        "latitude": 22.25422222222222,
+        "longitude": 73.19788888888888
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2095,
+          22.25611111111111
+        ]
+      },
+      "properties": {
+        "SrNo": 52,
+        "Location": "Near Shree Sai Mandir",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412641",
+        "FM_Size": "200mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5133,
+        "FM__tag_No": 1920,
+        "latitude_dms": "22°15'22.0N",
+        "longitude_dms": "73°12'34.2E",
+        "Size_Loc": "200mm\nNear Shree Sai Mandir",
+        "latitude": 22.25611111111111,
+        "longitude": 73.2095
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21330555555555,
+          22.25733333333333
+        ]
+      },
+      "properties": {
+        "SrNo": 53,
+        "Location": "Near Urban Health Tarsali Center Line -1",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21407454",
+        "FM_Size": "300mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4960,
+        "FM__tag_No": 817,
+        "latitude_dms": "22°15'26.4N",
+        "longitude_dms": "73°12'47.9E",
+        "Size_Loc": "300mm\nNear Urban Health Tarsali Center Line -1",
+        "latitude": 22.25733333333333,
+        "longitude": 73.21330555555555
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21327777777778,
+          22.257444444444445
+        ]
+      },
+      "properties": {
+        "SrNo": 54,
+        "Location": "Near Urban Health Tarsali Center Line -2",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21407491",
+        "FM_Size": "300mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4960,
+        "FM__tag_No": 895,
+        "latitude_dms": "22°15'26.8N",
+        "longitude_dms": "73°12'47.8E",
+        "Size_Loc": "300mm\nNear Urban Health Tarsali Center Line -2",
+        "latitude": 22.257444444444445,
+        "longitude": 73.21327777777778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21111111111111,
+          22.252972222222223
+        ]
+      },
+      "properties": {
+        "SrNo": 55,
+        "Location": "Opp Ravi Park Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i22400551",
+        "FM_Size": "100mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5464,
+        "FM__tag_No": 2396,
+        "latitude_dms": "22°15'10.7N",
+        "longitude_dms": "73°12'40.0E",
+        "Size_Loc": "100mm\nOpp Ravi Park Society",
+        "latitude": 22.252972222222223,
+        "longitude": 73.21111111111111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21091666666666,
+          22.252
+        ]
+      },
+      "properties": {
+        "SrNo": 56,
+        "Location": "Opp Ravi Park Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "I21412277",
+        "FM_Size": "150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5464,
+        "FM__tag_No": 2154,
+        "latitude_dms": "22°15'7.2N",
+        "longitude_dms": "73°12'39.3E",
+        "Size_Loc": "150mm\nOpp Ravi Park Society",
+        "latitude": 22.252,
+        "longitude": 73.21091666666666
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21113888888888,
+          22.252972222222223
+        ]
+      },
+      "properties": {
+        "SrNo": 57,
+        "Location": "Opp Ravi Park Society 150Mm",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412395",
+        "FM_Size": "150mm",
+        "DLP_Type": "",
+        "DLP_SrNo": null,
+        "FM__tag_No": 1674,
+        "latitude_dms": "22°15'10.7N",
+        "longitude_dms": "73°12'40.1E",
+        "Size_Loc": "150mm\nOpp Ravi Park Society 150Mm",
+        "latitude": 22.252972222222223,
+        "longitude": 73.21113888888888
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21447222222223,
+          22.256777777777778
+        ]
+      },
+      "properties": {
+        "SrNo": 58,
+        "Location": "Opp Tarsali Market Main Line (Near Bhavna Fashion)",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "I21409693",
+        "FM_Size": "400mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5270,
+        "FM__tag_No": 1560,
+        "latitude_dms": "22°15'24.4N",
+        "longitude_dms": "73°12'52.1E",
+        "Size_Loc": "400mm\nOpp Tarsali Market Main Line (Near Bhavna Fashion)",
+        "latitude": 22.256777777777778,
+        "longitude": 73.21447222222223
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21466666666667,
+          22.256888888888888
+        ]
+      },
+      "properties": {
+        "SrNo": 59,
+        "Location": "Near Shree Nilkanth Jewellers",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412626",
+        "FM_Size": "200mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5270,
+        "FM__tag_No": 1905,
+        "latitude_dms": "22°15'24.8N",
+        "longitude_dms": "73°12'52.8E",
+        "Size_Loc": "200mm\nNear Shree Nilkanth Jewellers",
+        "latitude": 22.256888888888888,
+        "longitude": 73.21466666666667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19491666666667,
+          22.245
+        ]
+      },
+      "properties": {
+        "SrNo": 60,
+        "Location": "Opposite Airforce Station Makkarpura",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21409681",
+        "FM_Size": "300mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5228,
+        "FM__tag_No": 1548,
+        "latitude_dms": "22°14'42.0N",
+        "longitude_dms": "73°11'41.7E",
+        "Size_Loc": "300mm\nOpposite Airforce Station Makkarpura",
+        "latitude": 22.245,
+        "longitude": 73.19491666666667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19505555555556,
+          22.24502777777778
+        ]
+      },
+      "properties": {
+        "SrNo": 61,
+        "Location": "Opposite Airforce Station Makkarpura",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409677",
+        "FM_Size": "300mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5228,
+        "FM__tag_No": 1544,
+        "latitude_dms": "22°14'42.1N",
+        "longitude_dms": "73°11'42.2E",
+        "Size_Loc": "300mm\nOpposite Airforce Station Makkarpura",
+        "latitude": 22.24502777777778,
+        "longitude": 73.19505555555556
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21636111111111,
+          22.25872222222222
+        ]
+      },
+      "properties": {
+        "SrNo": 62,
+        "Location": "Opposite Chanukah Activity Center",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412484",
+        "FM_Size": "200mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4966,
+        "FM__tag_No": 1763,
+        "latitude_dms": "22°15'31.4N",
+        "longitude_dms": "73°12'58.9E",
+        "Size_Loc": "200mm\nOpposite Chanukah Activity Center",
+        "latitude": 22.25872222222222,
+        "longitude": 73.21636111111111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21208333333334,
+          22.257833333333334
+        ]
+      },
+      "properties": {
+        "SrNo": 63,
+        "Location": "Opposite J.S.V Sci & Com. School",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409849",
+        "FM_Size": "200mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4952,
+        "FM__tag_No": 1305,
+        "latitude_dms": "22°15'28.2N",
+        "longitude_dms": "73°12'43.5E",
+        "Size_Loc": "200mm\nOpposite J.S.V Sci & Com. School",
+        "latitude": 22.257833333333334,
+        "longitude": 73.21208333333334
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22336111111112,
+          22.267944444444446
+        ]
+      },
+      "properties": {
+        "SrNo": 64,
+        "Location": "Opposite Sakar East Complex",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409898",
+        "FM_Size": "400mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5045,
+        "FM__tag_No": 1354,
+        "latitude_dms": "22°16'4.6N",
+        "longitude_dms": "73°13'24.1E",
+        "Size_Loc": "400mm\nOpposite Sakar East Complex",
+        "latitude": 22.267944444444446,
+        "longitude": 73.22336111111112
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22302777777777,
+          22.266472222222223
+        ]
+      },
+      "properties": {
+        "SrNo": 65,
+        "Location": "Opposite Sidharth Magnum Plus",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "I21412627",
+        "FM_Size": "200mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5042,
+        "FM__tag_No": 1906,
+        "latitude_dms": "22°15'59.3N",
+        "longitude_dms": "73°13'22.9E",
+        "Size_Loc": "200mm\nOpposite Sidharth Magnum Plus",
+        "latitude": 22.266472222222223,
+        "longitude": 73.22302777777777
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22277777777778,
+          22.266416666666668
+        ]
+      },
+      "properties": {
+        "SrNo": 66,
+        "Location": "Opposite Sidharth Magnum Plus",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409892",
+        "FM_Size": "300mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5042,
+        "FM__tag_No": 1348,
+        "latitude_dms": "22°15'59.1N",
+        "longitude_dms": "73°13'22.0E",
+        "Size_Loc": "300mm\nOpposite Sidharth Magnum Plus",
+        "latitude": 22.266416666666668,
+        "longitude": 73.22277777777778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21091666666666,
+          22.252222222222223
+        ]
+      },
+      "properties": {
+        "SrNo": 67,
+        "Location": "Outside Ravi Park Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412226",
+        "FM_Size": "250mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5185,
+        "FM__tag_No": 2103,
+        "latitude_dms": "22°15'8.0N",
+        "longitude_dms": "73°12'39.3E",
+        "Size_Loc": "250mm\nOutside Ravi Park Society",
+        "latitude": 22.252222222222223,
+        "longitude": 73.21091666666666
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22022222222222,
+          22.262333333333334
+        ]
+      },
+      "properties": {
+        "SrNo": 68,
+        "Location": "Outside The Eminence",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412619",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5024,
+        "FM__tag_No": 1899,
+        "latitude_dms": "22°15'44.4N",
+        "longitude_dms": "73°13'12.8E",
+        "Size_Loc": "150mm\nOutside The Eminence",
+        "latitude": 22.262333333333334,
+        "longitude": 73.22022222222222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22311111111111,
+          22.267583333333334
+        ]
+      },
+      "properties": {
+        "SrNo": 69,
+        "Location": "Outside Zillion Landmark",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409896",
+        "FM_Size": "350mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5086,
+        "FM__tag_No": 1352,
+        "latitude_dms": "22°16'3.3N",
+        "longitude_dms": "73°13'23.2E",
+        "Size_Loc": "350mm\nOutside Zillion Landmark",
+        "latitude": 22.267583333333334,
+        "longitude": 73.22311111111111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21138888888889,
+          22.26238888888889
+        ]
+      },
+      "properties": {
+        "SrNo": 70,
+        "Location": "Shanti Nagar Line-1",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409684",
+        "FM_Size": "300mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5109,
+        "FM__tag_No": 1551,
+        "latitude_dms": "22°15'44.6N",
+        "longitude_dms": "73°12'41.0E",
+        "Size_Loc": "300mm\nShanti Nagar Line-1",
+        "latitude": 22.26238888888889,
+        "longitude": 73.21138888888889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21136111111112,
+          22.26238888888889
+        ]
+      },
+      "properties": {
+        "SrNo": 71,
+        "Location": "Shanti Nagar Line-2",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412566",
+        "FM_Size": "150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5109,
+        "FM__tag_No": 1845,
+        "latitude_dms": "22°15'44.6N",
+        "longitude_dms": "73°12'40.9E",
+        "Size_Loc": "150mm\nShanti Nagar Line-2",
+        "latitude": 22.26238888888889,
+        "longitude": 73.21136111111112
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21372222222222,
+          22.258194444444445
+        ]
+      },
+      "properties": {
+        "SrNo": 73,
+        "Location": "Sharad Nagar Near House No.254",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409768",
+        "FM_Size": "300mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4971,
+        "FM__tag_No": 1635,
+        "latitude_dms": "22°15'29.5N",
+        "longitude_dms": "73°12'49.4E",
+        "Size_Loc": "300mm\nSharad Nagar Near House No.254",
+        "latitude": 22.258194444444445,
+        "longitude": 73.21372222222222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20591666666667,
+          22.252277777777778
+        ]
+      },
+      "properties": {
+        "SrNo": 74,
+        "Location": "Shree Gitanjali Duplex",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412156",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5233,
+        "FM__tag_No": 2033,
+        "latitude_dms": "22°15'8.2N",
+        "longitude_dms": "73°12'21.3E",
+        "Size_Loc": "150mm\nShree Gitanjali Duplex",
+        "latitude": 22.252277777777778,
+        "longitude": 73.20591666666667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21530555555556,
+          22.25663888888889
+        ]
+      },
+      "properties": {
+        "SrNo": 75,
+        "Location": "Shri Vidya Kunj Vidhyalaya",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412565",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5278,
+        "FM__tag_No": 1844,
+        "latitude_dms": "22°15'23.9N",
+        "longitude_dms": "73°12'55.1E",
+        "Size_Loc": "150mm\nShri Vidya Kunj Vidhyalaya",
+        "latitude": 22.25663888888889,
+        "longitude": 73.21530555555556
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20916666666666,
+          22.25647222222222
+        ]
+      },
+      "properties": {
+        "SrNo": 76,
+        "Location": "Sudarshan Park",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409601",
+        "FM_Size": "150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4741,
+        "FM__tag_No": 1468,
+        "latitude_dms": "22°15'23.3N",
+        "longitude_dms": "73°12'33.0E",
+        "Size_Loc": "150mm\nSudarshan Park",
+        "latitude": 22.25647222222222,
+        "longitude": 73.20916666666666
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20986111111111,
+          22.25627777777778
+        ]
+      },
+      "properties": {
+        "SrNo": 77,
+        "Location": "Kalyan Nagar",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21407486",
+        "FM_Size": "150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4741,
+        "FM__tag_No": 1197,
+        "latitude_dms": "22°15'22.6N",
+        "longitude_dms": "73°12'35.5E",
+        "Size_Loc": "150mm\nKalyan Nagar",
+        "latitude": 22.25627777777778,
+        "longitude": 73.20986111111111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21683333333333,
+          22.25627777777778
+        ]
+      },
+      "properties": {
+        "SrNo": 78,
+        "Location": "Tarsali Crossing",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i22400540",
+        "FM_Size": "200mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5079,
+        "FM__tag_No": 2385,
+        "latitude_dms": "22°15'22.6N",
+        "longitude_dms": "73°13'0.6E",
+        "Size_Loc": "200mm\nTarsali Crossing",
+        "latitude": 22.25627777777778,
+        "longitude": 73.21683333333333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20341666666667,
+          22.256666666666668
+        ]
+      },
+      "properties": {
+        "SrNo": 79,
+        "Location": "Toward Anand Baug Societ",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412313",
+        "FM_Size": "150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5289,
+        "FM__tag_No": 2190,
+        "latitude_dms": "22°15'24.0N",
+        "longitude_dms": "73°12'12.3E",
+        "Size_Loc": "150mm\nToward Anand Baug Societ",
+        "latitude": 22.256666666666668,
+        "longitude": 73.20341666666667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20283333333333,
+          22.256722222222223
+        ]
+      },
+      "properties": {
+        "SrNo": 80,
+        "Location": "Toward Anand Baug Society-2",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412628",
+        "FM_Size": "200mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5289,
+        "FM__tag_No": 1907,
+        "latitude_dms": "22°15'24.2N",
+        "longitude_dms": "73°12'10.2E",
+        "Size_Loc": "200mm\nToward Anand Baug Society-2",
+        "latitude": 22.256722222222223,
+        "longitude": 73.20283333333333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19613888888888,
+          22.247972222222224
+        ]
+      },
+      "properties": {
+        "SrNo": 81,
+        "Location": "Toward Rambag Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412426",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5080,
+        "FM__tag_No": 1705,
+        "latitude_dms": "22°14'52.7N",
+        "longitude_dms": "73°11'46.1E",
+        "Size_Loc": "150mm\nToward Rambag Society",
+        "latitude": 22.247972222222224,
+        "longitude": 73.19613888888888
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21383333333333,
+          22.259055555555555
+        ]
+      },
+      "properties": {
+        "SrNo": 82,
+        "Location": "Towards  Shared Nagar, Teachers  Colony",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412145",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5027,
+        "FM__tag_No": 2022,
+        "latitude_dms": "22°15'32.6N",
+        "longitude_dms": "73°12'49.8E",
+        "Size_Loc": "150mm\nTowards  Shared Nagar, Teachers  Colony",
+        "latitude": 22.259055555555555,
+        "longitude": 73.21383333333333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20091666666667,
+          22.263527777777778
+        ]
+      },
+      "properties": {
+        "SrNo": 83,
+        "Location": "Towards Aakashwani All India Radio",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i22400424",
+        "FM_Size": "100mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5025,
+        "FM__tag_No": 2114,
+        "latitude_dms": "22°15'48.7N",
+        "longitude_dms": "73°12'3.3E",
+        "Size_Loc": "100mm\nTowards Aakashwani All India Radio",
+        "latitude": 22.263527777777778,
+        "longitude": 73.20091666666667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20769444444444,
+          22.256222222222224
+        ]
+      },
+      "properties": {
+        "SrNo": 84,
+        "Location": "Towards Ashirwad Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412300",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4950,
+        "FM__tag_No": 2177,
+        "latitude_dms": "22°15'22.4N",
+        "longitude_dms": "73°12'27.7E",
+        "Size_Loc": "150mm\nTowards Ashirwad Society",
+        "latitude": 22.256222222222224,
+        "longitude": 73.20769444444444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20508333333333,
+          22.252305555555555
+        ]
+      },
+      "properties": {
+        "SrNo": 85,
+        "Location": "Towards Ashok Vatika Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i22400637",
+        "FM_Size": "200mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5243,
+        "FM__tag_No": 2482,
+        "latitude_dms": "22°15'8.3N",
+        "longitude_dms": "73°12'18.3E",
+        "Size_Loc": "200mm\nTowards Ashok Vatika Society",
+        "latitude": 22.252305555555555,
+        "longitude": 73.20508333333333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21152777777777,
+          22.24561111111111
+        ]
+      },
+      "properties": {
+        "SrNo": 86,
+        "Location": "Towards Bhagwati Nagar",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412309",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5190,
+        "FM__tag_No": 2186,
+        "latitude_dms": "22°14'44.2N",
+        "longitude_dms": "73°12'41.5E",
+        "Size_Loc": "150mm\nTowards Bhagwati Nagar",
+        "latitude": 22.24561111111111,
+        "longitude": 73.21152777777777
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20169444444444,
+          22.251555555555555
+        ]
+      },
+      "properties": {
+        "SrNo": 87,
+        "Location": "Towards Bhagwati Tenaments",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412601",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5167,
+        "FM__tag_No": 1880,
+        "latitude_dms": "22°15'5.6N",
+        "longitude_dms": "73°12'6.1E",
+        "Size_Loc": "150mm\nTowards Bhagwati Tenaments",
+        "latitude": 22.251555555555555,
+        "longitude": 73.20169444444444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20858333333334,
+          22.25188888888889
+        ]
+      },
+      "properties": {
+        "SrNo": 88,
+        "Location": "Towards Bhakti Sagar Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412633",
+        "FM_Size": "200mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5262,
+        "FM__tag_No": 1912,
+        "latitude_dms": "22°15'6.8N",
+        "longitude_dms": "73°12'30.9E",
+        "Size_Loc": "200mm\nTowards Bhakti Sagar Society",
+        "latitude": 22.25188888888889,
+        "longitude": 73.20858333333334
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22116666666666,
+          22.267972222222223
+        ]
+      },
+      "properties": {
+        "SrNo": 89,
+        "Location": "Towards Darshanam Artica",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412432",
+        "FM_Size": "150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5075,
+        "FM__tag_No": 1711,
+        "latitude_dms": "22°16'4.7N",
+        "longitude_dms": "73°13'16.2E",
+        "Size_Loc": "150mm\nTowards Darshanam Artica",
+        "latitude": 22.267972222222223,
+        "longitude": 73.22116666666666
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22125,
+          22.26786111111111
+        ]
+      },
+      "properties": {
+        "SrNo": 90,
+        "Location": "Towards Darshanam Artica",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412349",
+        "FM_Size": "250mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5075,
+        "FM__tag_No": 2226,
+        "latitude_dms": "22°16'4.3N",
+        "longitude_dms": "73°13'16.5E",
+        "Size_Loc": "250mm\nTowards Darshanam Artica",
+        "latitude": 22.26786111111111,
+        "longitude": 73.22125
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22125,
+          22.268166666666666
+        ]
+      },
+      "properties": {
+        "SrNo": 91,
+        "Location": "Towards Darshanam Plaza",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i22400513",
+        "FM_Size": "200mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5254,
+        "FM__tag_No": 2125,
+        "latitude_dms": "22°16'5.4N",
+        "longitude_dms": "73°13'16.5E",
+        "Size_Loc": "200mm\nTowards Darshanam Plaza",
+        "latitude": 22.268166666666666,
+        "longitude": 73.22125
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21719444444444,
+          22.254833333333334
+        ]
+      },
+      "properties": {
+        "SrNo": 92,
+        "Location": "Towards Desai Nagar Line-1",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412285",
+        "FM_Size": "150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5158,
+        "FM__tag_No": 2162,
+        "latitude_dms": "22°15'17.4N",
+        "longitude_dms": "73°13'1.9E",
+        "Size_Loc": "150mm\nTowards Desai Nagar Line-1",
+        "latitude": 22.254833333333334,
+        "longitude": 73.21719444444444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21697222222222,
+          22.254694444444443
+        ]
+      },
+      "properties": {
+        "SrNo": 93,
+        "Location": "Towards Desai Nagar Line-2",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412604",
+        "FM_Size": "150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5158,
+        "FM__tag_No": 1883,
+        "latitude_dms": "22°15'16.9N",
+        "longitude_dms": "73°13'1.1E",
+        "Size_Loc": "150mm\nTowards Desai Nagar Line-2",
+        "latitude": 22.254694444444443,
+        "longitude": 73.21697222222222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20125,
+          22.26463888888889
+        ]
+      },
+      "properties": {
+        "SrNo": 94,
+        "Location": "Towards Divyajyot Co Op Housing Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i22400528",
+        "FM_Size": "100mm",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 5877,
+        "FM__tag_No": 2261,
+        "latitude_dms": "22°15'52.7N",
+        "longitude_dms": "73°12'4.5E",
+        "Size_Loc": "100mm\nTowards Divyajyot Co Op Housing Society",
+        "latitude": 22.26463888888889,
+        "longitude": 73.20125
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20138888888889,
+          22.265
+        ]
+      },
+      "properties": {
+        "SrNo": 95,
+        "Location": "Towards Divyajyot Society-2",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412441",
+        "FM_Size": "150mm",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 5877,
+        "FM__tag_No": 1720,
+        "latitude_dms": "22°15'54.0N",
+        "longitude_dms": "73°12'5.0E",
+        "Size_Loc": "150mm\nTowards Divyajyot Society-2",
+        "latitude": 22.265,
+        "longitude": 73.20138888888889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20127777777778,
+          22.264944444444446
+        ]
+      },
+      "properties": {
+        "SrNo": 96,
+        "Location": "Towards Divyajyot Society-2 200Mm",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412195",
+        "FM_Size": "200mm",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 5877,
+        "FM__tag_No": 2072,
+        "latitude_dms": "22°15'53.8N",
+        "longitude_dms": "73°12'4.6E",
+        "Size_Loc": "200mm\nTowards Divyajyot Society-2 200Mm",
+        "latitude": 22.264944444444446,
+        "longitude": 73.20127777777778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2195,
+          22.259944444444443
+        ]
+      },
+      "properties": {
+        "SrNo": 97,
+        "Location": "Towards Durgeshwar Park",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412389",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4259,
+        "FM__tag_No": 1668,
+        "latitude_dms": "22°15'35.8N",
+        "longitude_dms": "73°13'10.2E",
+        "Size_Loc": "150mm\nTowards Durgeshwar Park",
+        "latitude": 22.259944444444443,
+        "longitude": 73.2195
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21011111111112,
+          22.248416666666667
+        ]
+      },
+      "properties": {
+        "SrNo": 98,
+        "Location": "Towards Ghanshyam Park",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412625",
+        "FM_Size": "200mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5030,
+        "FM__tag_No": 1904,
+        "latitude_dms": "22°14'54.3N",
+        "longitude_dms": "73°12'36.4E",
+        "Size_Loc": "200mm\nTowards Ghanshyam Park",
+        "latitude": 22.248416666666667,
+        "longitude": 73.21011111111112
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20033333333333,
+          22.261777777777777
+        ]
+      },
+      "properties": {
+        "SrNo": 99,
+        "Location": "Towards Girdhar Kunj Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412602",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5237,
+        "FM__tag_No": 1881,
+        "latitude_dms": "22°15'42.4N",
+        "longitude_dms": "73°12'1.2E",
+        "Size_Loc": "150mm\nTowards Girdhar Kunj Society",
+        "latitude": 22.261777777777777,
+        "longitude": 73.20033333333333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20725,
+          22.251916666666666
+        ]
+      },
+      "properties": {
+        "SrNo": 100,
+        "Location": "Towards Indraprastha Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412412",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5148,
+        "FM__tag_No": 1691,
+        "latitude_dms": "22°15'6.9N",
+        "longitude_dms": "73°12'26.1E",
+        "Size_Loc": "150mm\nTowards Indraprastha Society",
+        "latitude": 22.251916666666666,
+        "longitude": 73.20725
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20255555555555,
+          22.248833333333334
+        ]
+      },
+      "properties": {
+        "SrNo": 101,
+        "Location": "Towards Jai Jalaram Nagar",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412134",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5215,
+        "FM__tag_No": 2011,
+        "latitude_dms": "22°14'55.8N",
+        "longitude_dms": "73°12'9.2E",
+        "Size_Loc": "150mm\nTowards Jai Jalaram Nagar",
+        "latitude": 22.248833333333334,
+        "longitude": 73.20255555555555
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21677777777778,
+          22.253027777777778
+        ]
+      },
+      "properties": {
+        "SrNo": 102,
+        "Location": "Towards Jai Sai Dham Park Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412301",
+        "FM_Size": "150mm",
+        "DLP_Type": "",
+        "DLP_SrNo": null,
+        "FM__tag_No": 2178,
+        "latitude_dms": "22°15'10.9N",
+        "longitude_dms": "73°13'0.4E",
+        "Size_Loc": "150mm\nTowards Jai Sai Dham Park Society",
+        "latitude": 22.253027777777778,
+        "longitude": 73.21677777777778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22027777777778,
+          22.262333333333334
+        ]
+      },
+      "properties": {
+        "SrNo": 103,
+        "Location": "Towards Kamla Park",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412314",
+        "FM_Size": "150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5209,
+        "FM__tag_No": 2191,
+        "latitude_dms": "22°15'44.4N",
+        "longitude_dms": "73°13'13.0E",
+        "Size_Loc": "150mm\nTowards Kamla Park",
+        "latitude": 22.262333333333334,
+        "longitude": 73.22027777777778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21941666666666,
+          22.26072222222222
+        ]
+      },
+      "properties": {
+        "SrNo": 104,
+        "Location": "Towards Kamla Park Line 1",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412341",
+        "FM_Size": "200mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5209,
+        "FM__tag_No": 2218,
+        "latitude_dms": "22°15'38.6N",
+        "longitude_dms": "73°13'9.9E",
+        "Size_Loc": "200mm\nTowards Kamla Park Line 1",
+        "latitude": 22.26072222222222,
+        "longitude": 73.21941666666666
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21147222222223,
+          22.248666666666665
+        ]
+      },
+      "properties": {
+        "SrNo": 105,
+        "Location": "Towards Madhav Park Tarsal",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412650",
+        "FM_Size": "250mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5022,
+        "FM__tag_No": 1929,
+        "latitude_dms": "22°14'55.2N",
+        "longitude_dms": "73°12'41.3E",
+        "Size_Loc": "250mm\nTowards Madhav Park Tarsal",
+        "latitude": 22.248666666666665,
+        "longitude": 73.21147222222223
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2045,
+          22.25686111111111
+        ]
+      },
+      "properties": {
+        "SrNo": 106,
+        "Location": "Towards Mahavir Park",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21401405",
+        "FM_Size": "200mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4638,
+        "FM__tag_No": 952,
+        "latitude_dms": "22°15'24.7N",
+        "longitude_dms": "73°12'16.2E",
+        "Size_Loc": "200mm\nTowards Mahavir Park",
+        "latitude": 22.25686111111111,
+        "longitude": 73.2045
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.205,
+          22.257
+        ]
+      },
+      "properties": {
+        "SrNo": 107,
+        "Location": "Manima Park Society (Mahavir Park)",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21407475",
+        "FM_Size": "150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4638,
+        "FM__tag_No": 1186,
+        "latitude_dms": "22°15'25.2N",
+        "longitude_dms": "73°12'18.0E",
+        "Size_Loc": "150mm\nManima Park Society (Mahavir Park)",
+        "latitude": 22.257,
+        "longitude": 73.205
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20269444444445,
+          22.251555555555555
+        ]
+      },
+      "properties": {
+        "SrNo": 108,
+        "Location": "Towards Mangalam Co.Op Housing Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412392",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5214,
+        "FM__tag_No": 1671,
+        "latitude_dms": "22°15'5.6N",
+        "longitude_dms": "73°12'9.7E",
+        "Size_Loc": "150mm\nTowards Mangalam Co.Op Housing Society",
+        "latitude": 22.251555555555555,
+        "longitude": 73.20269444444445
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21130555555555,
+          22.25963888888889
+        ]
+      },
+      "properties": {
+        "SrNo": 109,
+        "Location": "Towards Mgvcl 250Mm Line-1",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409969",
+        "FM_Size": "250mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5115,
+        "FM__tag_No": 1425,
+        "latitude_dms": "22°15'34.7N",
+        "longitude_dms": "73°12'40.7E",
+        "Size_Loc": "250mm\nTowards Mgvcl 250Mm Line-1",
+        "latitude": 22.25963888888889,
+        "longitude": 73.21130555555555
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21130555555555,
+          22.25958333333333
+        ]
+      },
+      "properties": {
+        "SrNo": 110,
+        "Location": "Towards Mgvcl 250Mm Line-2",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409759",
+        "FM_Size": "250mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5115,
+        "FM__tag_No": 1626,
+        "latitude_dms": "22°15'34.5N",
+        "longitude_dms": "73°12'40.7E",
+        "Size_Loc": "250mm\nTowards Mgvcl 250Mm Line-2",
+        "latitude": 22.25958333333333,
+        "longitude": 73.21130555555555
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19833333333334,
+          22.251333333333335
+        ]
+      },
+      "properties": {
+        "SrNo": 111,
+        "Location": "Towards Nairuti Park Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409887",
+        "FM_Size": "300mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5264,
+        "FM__tag_No": 1343,
+        "latitude_dms": "22°15'4.8N",
+        "longitude_dms": "73°11'54.0E",
+        "Size_Loc": "300mm\nTowards Nairuti Park Society",
+        "latitude": 22.251333333333335,
+        "longitude": 73.19833333333334
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19677777777778,
+          22.250888888888888
+        ]
+      },
+      "properties": {
+        "SrNo": 112,
+        "Location": "Towards Narayan Park Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412586",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5142,
+        "FM__tag_No": 1865,
+        "latitude_dms": "22°15'3.2N",
+        "longitude_dms": "73°11'48.4E",
+        "Size_Loc": "150mm\nTowards Narayan Park Society",
+        "latitude": 22.250888888888888,
+        "longitude": 73.19677777777778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21330555555555,
+          22.252472222222224
+        ]
+      },
+      "properties": {
+        "SrNo": 113,
+        "Location": "Towards Navneet Park Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412560",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5210,
+        "FM__tag_No": 1839,
+        "latitude_dms": "22°15'8.9N",
+        "longitude_dms": "73°12'47.9E",
+        "Size_Loc": "150mm\nTowards Navneet Park Society",
+        "latitude": 22.252472222222224,
+        "longitude": 73.21330555555555
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21125,
+          22.25386111111111
+        ]
+      },
+      "properties": {
+        "SrNo": 114,
+        "Location": "Towards Om Nagar Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412436",
+        "FM_Size": "150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5149,
+        "FM__tag_No": 1715,
+        "latitude_dms": "22°15'13.9N",
+        "longitude_dms": "73°12'40.5E",
+        "Size_Loc": "150mm\nTowards Om Nagar Society",
+        "latitude": 22.25386111111111,
+        "longitude": 73.21125
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21088888888889,
+          22.252166666666668
+        ]
+      },
+      "properties": {
+        "SrNo": 115,
+        "Location": "Towards Shankar Park Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i22400525",
+        "FM_Size": "100mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5149,
+        "FM__tag_No": 2258,
+        "latitude_dms": "22°15'7.8N",
+        "longitude_dms": "73°12'39.2E",
+        "Size_Loc": "100mm\nTowards Shankar Park Society",
+        "latitude": 22.252166666666668,
+        "longitude": 73.21088888888889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19961111111111,
+          22.260194444444444
+        ]
+      },
+      "properties": {
+        "SrNo": 116,
+        "Location": "Towards Parsik Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412418",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5069,
+        "FM__tag_No": 1697,
+        "latitude_dms": "22°15'36.7N",
+        "longitude_dms": "73°11'58.6E",
+        "Size_Loc": "150mm\nTowards Parsik Society",
+        "latitude": 22.260194444444444,
+        "longitude": 73.19961111111111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19847222222222,
+          22.25513888888889
+        ]
+      },
+      "properties": {
+        "SrNo": 117,
+        "Location": "Towards Priyadarshini Nagar Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412425",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5070,
+        "FM__tag_No": 1704,
+        "latitude_dms": "22°15'18.5N",
+        "longitude_dms": "73°11'54.5E",
+        "Size_Loc": "150mm\nTowards Priyadarshini Nagar Society",
+        "latitude": 22.25513888888889,
+        "longitude": 73.19847222222222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22525,
+          22.274583333333332
+        ]
+      },
+      "properties": {
+        "SrNo": 118,
+        "Location": "Towards Samruddhi Residency",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412348",
+        "FM_Size": "250mm",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 5907,
+        "FM__tag_No": 2225,
+        "latitude_dms": "22°16'28.5N",
+        "longitude_dms": "73°13'30.9E",
+        "Size_Loc": "250mm\nTowards Samruddhi Residency",
+        "latitude": 22.274583333333332,
+        "longitude": 73.22525
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22525,
+          22.274638888888887
+        ]
+      },
+      "properties": {
+        "SrNo": 119,
+        "Location": "Towards Samruddhi Residency",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412338",
+        "FM_Size": "200mm",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 5907,
+        "FM__tag_No": 2215,
+        "latitude_dms": "22°16'28.7N",
+        "longitude_dms": "73°13'30.9E",
+        "Size_Loc": "200mm\nTowards Samruddhi Residency",
+        "latitude": 22.274638888888887,
+        "longitude": 73.22525
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22530555555555,
+          22.27466666666667
+        ]
+      },
+      "properties": {
+        "SrNo": 120,
+        "Location": "Towards Samruddhi Residency(additional line)",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412340",
+        "FM_Size": "200mm",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 5907,
+        "FM__tag_No": 2217,
+        "latitude_dms": "22°16'28.8N",
+        "longitude_dms": "73°13'31.1E",
+        "Size_Loc": "200mm\nTowards Samruddhi Residency(additional line)",
+        "latitude": 22.27466666666667,
+        "longitude": 73.22530555555555
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21875,
+          22.269972222222222
+        ]
+      },
+      "properties": {
+        "SrNo": 121,
+        "Location": "Towards Sevakrutu Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412652",
+        "FM_Size": "250mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5280,
+        "FM__tag_No": 1931,
+        "latitude_dms": "22°16'11.9N",
+        "longitude_dms": "73°13'7.5E",
+        "Size_Loc": "250mm\nTowards Sevakrutu Society",
+        "latitude": 22.269972222222222,
+        "longitude": 73.21875
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20791666666666,
+          22.25175
+        ]
+      },
+      "properties": {
+        "SrNo": 122,
+        "Location": "Towards Shankar Baug Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i22400429",
+        "FM_Size": "100mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5244,
+        "FM__tag_No": 2127,
+        "latitude_dms": "22°15'6.3N",
+        "longitude_dms": "73°12'28.5E",
+        "Size_Loc": "100mm\nTowards Shankar Baug Society",
+        "latitude": 22.25175,
+        "longitude": 73.20791666666666
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19547222222222,
+          22.246111111111112
+        ]
+      },
+      "properties": {
+        "SrNo": 123,
+        "Location": "Towards Shivam Duplex",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412608",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5143,
+        "FM__tag_No": 1887,
+        "latitude_dms": "22°14'46.0N",
+        "longitude_dms": "73°11'43.7E",
+        "Size_Loc": "150mm\nTowards Shivam Duplex",
+        "latitude": 22.246111111111112,
+        "longitude": 73.19547222222222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21688888888889,
+          22.256416666666667
+        ]
+      },
+      "properties": {
+        "SrNo": 124,
+        "Location": "Towards Shree Aarna Bungalows",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i22400427",
+        "FM_Size": "100mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5222,
+        "FM__tag_No": 2117,
+        "latitude_dms": "22°15'23.1N",
+        "longitude_dms": "73°13'0.8E",
+        "Size_Loc": "100mm\nTowards Shree Aarna Bungalows",
+        "latitude": 22.256416666666667,
+        "longitude": 73.21688888888889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20413888888889,
+          22.249222222222222
+        ]
+      },
+      "properties": {
+        "SrNo": 125,
+        "Location": "Towards Shree Aarna Bungalows",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412347",
+        "FM_Size": "250mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5222,
+        "FM__tag_No": 2224,
+        "latitude_dms": "22°14'57.2N",
+        "longitude_dms": "73°12'14.9E",
+        "Size_Loc": "250mm\nTowards Shree Aarna Bungalows",
+        "latitude": 22.249222222222222,
+        "longitude": 73.20413888888889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19938888888889,
+          22.24736111111111
+        ]
+      },
+      "properties": {
+        "SrNo": 126,
+        "Location": "Towards Shree Nivas Tenaments",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "I22400397",
+        "FM_Size": "100mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5220,
+        "FM__tag_No": 2490,
+        "latitude_dms": "22°14'50.5N",
+        "longitude_dms": "73°11'57.8E",
+        "Size_Loc": "100mm\nTowards Shree Nivas Tenaments",
+        "latitude": 22.24736111111111,
+        "longitude": 73.19938888888889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2088888888889,
+          22.251694444444446
+        ]
+      },
+      "properties": {
+        "SrNo": 127,
+        "Location": "Towards Shree Sanskriti Tenaments",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i22400428",
+        "FM_Size": "100mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5307,
+        "FM__tag_No": 2118,
+        "latitude_dms": "22°15'6.1N",
+        "longitude_dms": "73°12'32.0E",
+        "Size_Loc": "100mm\nTowards Shree Sanskriti Tenaments",
+        "latitude": 22.251694444444446,
+        "longitude": 73.2088888888889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20705555555556,
+          22.25188888888889
+        ]
+      },
+      "properties": {
+        "SrNo": 128,
+        "Location": "Towards Shree Yogishwar Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412594",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5168,
+        "FM__tag_No": 1873,
+        "latitude_dms": "22°15'6.8N",
+        "longitude_dms": "73°12'25.4E",
+        "Size_Loc": "150mm\nTowards Shree Yogishwar Society",
+        "latitude": 22.25188888888889,
+        "longitude": 73.20705555555556
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2005,
+          22.2475
+        ]
+      },
+      "properties": {
+        "SrNo": 129,
+        "Location": "Towards Shreeji Nagar",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412150",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5212,
+        "FM__tag_No": 2027,
+        "latitude_dms": "22°14'51.0N",
+        "longitude_dms": "73°12'1.8E",
+        "Size_Loc": "150mm\nTowards Shreeji Nagar",
+        "latitude": 22.2475,
+        "longitude": 73.2005
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19816666666667,
+          22.254277777777776
+        ]
+      },
+      "properties": {
+        "SrNo": 130,
+        "Location": "Towards Shubh Duplex",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412596",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5049,
+        "FM__tag_No": 1875,
+        "latitude_dms": "22°15'15.4N",
+        "longitude_dms": "73°11'53.4E",
+        "Size_Loc": "150mm\nTowards Shubh Duplex",
+        "latitude": 22.254277777777776,
+        "longitude": 73.19816666666667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19580555555555,
+          22.247
+        ]
+      },
+      "properties": {
+        "SrNo": 131,
+        "Location": "Towards Sona Park Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412333",
+        "FM_Size": "200mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5033,
+        "FM__tag_No": 2210,
+        "latitude_dms": "22°14'49.2N",
+        "longitude_dms": "73°11'44.9E",
+        "Size_Loc": "200mm\nTowards Sona Park Society",
+        "latitude": 22.247,
+        "longitude": 73.19580555555555
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20063888888889,
+          22.26236111111111
+        ]
+      },
+      "properties": {
+        "SrNo": 132,
+        "Location": "Towards Status Enclave",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412587",
+        "FM_Size": "150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5368,
+        "FM__tag_No": 1866,
+        "latitude_dms": "22°15'44.5N",
+        "longitude_dms": "73°12'2.3E",
+        "Size_Loc": "150mm\nTowards Status Enclave",
+        "latitude": 22.26236111111111,
+        "longitude": 73.20063888888889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20066666666666,
+          22.26286111111111
+        ]
+      },
+      "properties": {
+        "SrNo": 133,
+        "Location": "Towards Shankhwar Nagar Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412478",
+        "FM_Size": "150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5368,
+        "FM__tag_No": 1757,
+        "latitude_dms": "22°15'46.3N",
+        "longitude_dms": "73°12'2.4E",
+        "Size_Loc": "150mm\nTowards Shankhwar Nagar Society",
+        "latitude": 22.26286111111111,
+        "longitude": 73.20066666666666
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19888888888889,
+          22.251277777777776
+        ]
+      },
+      "properties": {
+        "SrNo": 134,
+        "Location": "Towards Tulja Nagar",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412473",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5223,
+        "FM__tag_No": 1752,
+        "latitude_dms": "22°15'4.6N",
+        "longitude_dms": "73°11'56.0E",
+        "Size_Loc": "150mm\nTowards Tulja Nagar",
+        "latitude": 22.251277777777776,
+        "longitude": 73.19888888888889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20825,
+          22.251694444444446
+        ]
+      },
+      "properties": {
+        "SrNo": 135,
+        "Location": "Towards Uma Nagar Society",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412437",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5202,
+        "FM__tag_No": 1716,
+        "latitude_dms": "22°15'6.1N",
+        "longitude_dms": "73°12'29.7E",
+        "Size_Loc": "150mm\nTowards Uma Nagar Society",
+        "latitude": 22.251694444444446,
+        "longitude": 73.20825
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21758333333334,
+          22.257055555555556
+        ]
+      },
+      "properties": {
+        "SrNo": 136,
+        "Location": "Towards Vijay Nagar",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412517",
+        "FM_Size": "250mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5265,
+        "FM__tag_No": 1796,
+        "latitude_dms": "22°15'25.4N",
+        "longitude_dms": "73°13'3.3E",
+        "Size_Loc": "250mm\nTowards Vijay Nagar",
+        "latitude": 22.257055555555556,
+        "longitude": 73.21758333333334
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22083333333333,
+          22.263472222222223
+        ]
+      },
+      "properties": {
+        "SrNo": 137,
+        "Location": "Towars Kapileshwar Road",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412521",
+        "FM_Size": "250mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5353,
+        "FM__tag_No": 1800,
+        "latitude_dms": "22°15'48.5N",
+        "longitude_dms": "73°13'15.0E",
+        "Size_Loc": "250mm\nTowars Kapileshwar Road",
+        "latitude": 22.263472222222223,
+        "longitude": 73.22083333333333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22080555555556,
+          22.263555555555556
+        ]
+      },
+      "properties": {
+        "SrNo": 138,
+        "Location": "Opp Rajanand",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412528",
+        "FM_Size": "250mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5353,
+        "FM__tag_No": 1807,
+        "latitude_dms": "22°15'48.8N",
+        "longitude_dms": "73°13'14.9E",
+        "Size_Loc": "250mm\nOpp Rajanand",
+        "latitude": 22.263555555555556,
+        "longitude": 73.22080555555556
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.212,
+          22.24661111111111
+        ]
+      },
+      "properties": {
+        "SrNo": 139,
+        "Location": "Uma Vidhyalaya Chokdi Line 2",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409880",
+        "FM_Size": "300mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 679,
+        "FM__tag_No": 1336,
+        "latitude_dms": "22°14'47.8N",
+        "longitude_dms": "73°12'43.2E",
+        "Size_Loc": "300mm\nUma Vidhyalaya Chokdi Line 2",
+        "latitude": 22.24661111111111,
+        "longitude": 73.212
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21741666666667,
+          22.250194444444446
+        ]
+      },
+      "properties": {
+        "SrNo": 140,
+        "Location": "Vuda Makan",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412281",
+        "FM_Size": "150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5039,
+        "FM__tag_No": 2158,
+        "latitude_dms": "22°15'0.7N",
+        "longitude_dms": "73°13'2.7E",
+        "Size_Loc": "150mm\nVuda Makan",
+        "latitude": 22.250194444444446,
+        "longitude": 73.21741666666667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19911111111111,
+          22.256833333333333
+        ]
+      },
+      "properties": {
+        "SrNo": 141,
+        "Location": "58.At susen circle near s.r.p group-9",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "FM_SrNo": "I21409767",
+        "FM_Size": "300mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5661,
+        "FM__tag_No": 1634,
+        "latitude_dms": "22°15'24.6N",
+        "longitude_dms": "73°11'56.8E",
+        "Size_Loc": "300mm\n58.At susen circle near s.r.p group-9",
+        "latitude": 22.256833333333333,
+        "longitude": 73.19911111111111
+      }
+    }
+  ]
+}

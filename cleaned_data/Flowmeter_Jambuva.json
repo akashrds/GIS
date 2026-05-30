@@ -1,0 +1,2840 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18489398317159,
+          22.237318634134883
+        ]
+      },
+      "properties": {
+        "SrNo": 1,
+        "Location": "Akshar Duplex",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412141",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4963,
+        "FM_Tag_No": 2018,
+        "Depth_mtr": "1.4",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "B",
+        "latitude": 22.237318634134883,
+        "longitude": 73.18489398317159
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18454750458997,
+          22.23729227726929
+        ]
+      },
+      "properties": {
+        "SrNo": 2,
+        "Location": "Avadh Bunglow",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412622",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4963,
+        "FM_Tag_No": 1901,
+        "Depth_mtr": "1.2",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "A",
+        "latitude": 22.23729227726929,
+        "longitude": 73.18454750458997
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18075481326844,
+          22.236622043477507
+        ]
+      },
+      "properties": {
+        "SrNo": 3,
+        "Location": "Behind Shree Bhatiji Mandir",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412595",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5171,
+        "FM_Tag_No": 1874,
+        "Depth_mtr": "1.3",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.236622043477507,
+        "longitude": 73.18075481326844
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19006226502059,
+          22.235333095134884
+        ]
+      },
+      "properties": {
+        "SrNo": 4,
+        "Location": "Dav Narayan Provision Store",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412512",
+        "FM_Size": "FM 250mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4961,
+        "FM_Tag_No": 1791,
+        "Depth_mtr": "1.5",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.235333095134884,
+        "longitude": 73.19006226502059
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19106118516953,
+          22.211948850871092
+        ]
+      },
+      "properties": {
+        "SrNo": 5,
+        "Location": "Gujarat Energy Transmission Corporation Ltd",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412137",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5343,
+        "FM_Tag_No": 2014,
+        "Depth_mtr": "1",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "A",
+        "latitude": 22.211948850871092,
+        "longitude": 73.19106118516953
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1911346432781,
+          22.21187577654571
+        ]
+      },
+      "properties": {
+        "SrNo": 6,
+        "Location": "Gujarat Energy Transmission Corporation Ltd 450Mm",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21407496",
+        "FM_Size": "FM 450mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5343,
+        "FM_Tag_No": 894,
+        "Depth_mtr": "1.4",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "B",
+        "latitude": 22.21187577654571,
+        "longitude": 73.1911346432781
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1834317679752,
+          22.2371640674689
+        ]
+      },
+      "properties": {
+        "SrNo": 7,
+        "Location": "Hitachi Energy",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412490",
+        "FM_Size": "FM 200mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4940,
+        "FM_Tag_No": 1769,
+        "Depth_mtr": "1.4",
+        "Utilities": "Drainage line",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.2371640674689,
+        "longitude": 73.1834317679752
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18914813310009,
+          22.239115958939482
+        ]
+      },
+      "properties": {
+        "SrNo": 8,
+        "Location": "Icchapurti Ganpati Mandir",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i22400412",
+        "FM_Size": "FM 200mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5017,
+        "FM_Tag_No": 2083,
+        "Depth_mtr": "1.4",
+        "Utilities": "VGL",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.239115958939482,
+        "longitude": 73.18914813310009
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19153621783393,
+          22.235405452929385
+        ]
+      },
+      "properties": {
+        "SrNo": 9,
+        "Location": "Jagdamba Provision Store",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412409",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4986,
+        "FM_Tag_No": 1688,
+        "Depth_mtr": "1.5",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.235405452929385,
+        "longitude": 73.19153621783393
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18804974775897,
+          22.235145787648488
+        ]
+      },
+      "properties": {
+        "SrNo": 10,
+        "Location": "Krishna Complex & Hyundai Service Centre",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412154",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5078,
+        "FM_Tag_No": 2031,
+        "Depth_mtr": "1.2",
+        "Utilities": "MGVCL",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.235145787648488,
+        "longitude": 73.18804974775897
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18810716095412,
+          22.234203177005714
+        ]
+      },
+      "properties": {
+        "SrNo": 11,
+        "Location": "Laxmi Nagar Society",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412575",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5318,
+        "FM_Tag_No": 1854,
+        "Depth_mtr": "2",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "A",
+        "latitude": 22.234203177005714,
+        "longitude": 73.18810716095412
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18813772118446,
+          22.234713985538626
+        ]
+      },
+      "properties": {
+        "SrNo": 12,
+        "Location": "Vrundavan Park Duplex",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i22400547",
+        "FM_Size": "FM 100mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5318,
+        "FM_Tag_No": 2392,
+        "Depth_mtr": "1",
+        "Utilities": "OFC,BSNL",
+        "Remarks": "",
+        "FM_Type": "B",
+        "latitude": 22.234713985538626,
+        "longitude": 73.18813772118446
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18690592053653,
+          22.225314885481758
+        ]
+      },
+      "properties": {
+        "SrNo": 13,
+        "Location": "Main Line Near Abhi Motors",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409772",
+        "FM_Size": "FM 300mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5170,
+        "FM_Tag_No": 1639,
+        "Depth_mtr": "1.2",
+        "Utilities": "Drainage line(300mm)",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.225314885481758,
+        "longitude": 73.18690592053653
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18970364880552,
+          22.228243303977127
+        ]
+      },
+      "properties": {
+        "SrNo": 14,
+        "Location": "Main Line Near Jambua Oht",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409966",
+        "FM_Size": "FM 250mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5242,
+        "FM_Tag_No": 1422,
+        "Depth_mtr": "1.5",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.228243303977127,
+        "longitude": 73.18970364880552
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18934309963387,
+          22.227997908914105
+        ]
+      },
+      "properties": {
+        "SrNo": 15,
+        "Location": "Main Line Near Jambua Oht 500Mm",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21407637",
+        "FM_Size": "FM 500mm",
+        "DLP_Type": "RTU",
+        "DLP_SrNo": 4909,
+        "FM_Tag_No": 941,
+        "Depth_mtr": "1.5",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.227997908914105,
+        "longitude": 73.18934309963387
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18722556026187,
+          22.22706231480477
+        ]
+      },
+      "properties": {
+        "SrNo": 16,
+        "Location": "Main Line Near Jambua Police Check Post",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21407643",
+        "FM_Size": "FM 600mm",
+        "DLP_Type": "RTU",
+        "DLP_SrNo": 4910,
+        "FM_Tag_No": 811,
+        "Depth_mtr": "1.5",
+        "Utilities": "BSNL",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.22706231480477,
+        "longitude": 73.18722556026187
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18718152479788,
+          22.22697375284715
+        ]
+      },
+      "properties": {
+        "SrNo": 17,
+        "Location": "Jambuva checkpost\n",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409670",
+        "FM_Size": "FM 250mm",
+        "DLP_Type": "RTU",
+        "DLP_SrNo": 4910,
+        "FM_Tag_No": 1537,
+        "Depth_mtr": "1.5",
+        "Utilities": "Drainage line",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.22697375284715,
+        "longitude": 73.18718152479788
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18501200852022,
+          22.23246438073039
+        ]
+      },
+      "properties": {
+        "SrNo": 18,
+        "Location": "Main Line Near K.P Enterprise",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412403",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5138,
+        "FM_Tag_No": 1682,
+        "Depth_mtr": "1",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.23246438073039,
+        "longitude": 73.18501200852022
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18727283302009,
+          22.228561087997907
+        ]
+      },
+      "properties": {
+        "SrNo": 19,
+        "Location": "Main Line Near Maha Laxmi Enterprise",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "I21409858",
+        "FM_Size": "FM 200mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4938,
+        "FM_Tag_No": 1314,
+        "Depth_mtr": "1.3",
+        "Utilities": "Feder line, vgl",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.228561087997907,
+        "longitude": 73.18727283302009
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19896754555072,
+          22.24450566244568
+        ]
+      },
+      "properties": {
+        "SrNo": 20,
+        "Location": "Main Line Near Saraswati Township",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i22400508",
+        "FM_Size": "FM 200mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5206,
+        "FM_Tag_No": 2119,
+        "Depth_mtr": "1.5",
+        "Utilities": "150mm dead line",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.24450566244568,
+        "longitude": 73.19896754555072
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19884869065066,
+          22.24452142037788
+        ]
+      },
+      "properties": {
+        "SrNo": 21,
+        "Location": "Main Line Opp Saraswati Township",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409773",
+        "FM_Size": "FM 300mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5224,
+        "FM_Tag_No": 1640,
+        "Depth_mtr": "1.6",
+        "Utilities": "BSNL,MGVCL,OFC",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.24452142037788,
+        "longitude": 73.19884869065066
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18842731089462,
+          22.23749816465898
+        ]
+      },
+      "properties": {
+        "SrNo": 22,
+        "Location": "Main Line Pk Brother'S\n",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21407644",
+        "FM_Size": "FM 600mm",
+        "DLP_Type": "RTU",
+        "DLP_SrNo": 6429,
+        "FM_Tag_No": 713,
+        "Depth_mtr": "1.5",
+        "Utilities": "BSNL,OFC,MGVCL",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.23749816465898,
+        "longitude": 73.18842731089462
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18867928955707,
+          22.237669367881978
+        ]
+      },
+      "properties": {
+        "SrNo": 23,
+        "Location": "Opposite Landmark Office  Maneja Read Light \n",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412656",
+        "FM_Size": "FM 250mm",
+        "DLP_Type": "RTU",
+        "DLP_SrNo": 6429,
+        "FM_Tag_No": 1935,
+        "Depth_mtr": "1.4",
+        "Utilities": "VGL,BSNL",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.237669367881978,
+        "longitude": 73.18867928955707
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19232788401835,
+          22.23959802629051
+        ]
+      },
+      "properties": {
+        "SrNo": 24,
+        "Location": "Main Line Rafik Chicken Centre",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409754",
+        "FM_Size": "FM 200mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4999,
+        "FM_Tag_No": 1621,
+        "Depth_mtr": "1.2",
+        "Utilities": "VGL",
+        "Remarks": "",
+        "FM_Type": "A",
+        "latitude": 22.23959802629051,
+        "longitude": 73.19232788401835
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18764746304059,
+          22.232083532791012
+        ]
+      },
+      "properties": {
+        "SrNo": 25,
+        "Location": "Main Line Rajput Bhavan",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21407456",
+        "FM_Size": "FM 300mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4962,
+        "FM_Tag_No": 851,
+        "Depth_mtr": "1.3",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "A",
+        "latitude": 22.232083532791012,
+        "longitude": 73.18764746304059
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18764888697494,
+          22.23205632903261
+        ]
+      },
+      "properties": {
+        "SrNo": 26,
+        "Location": "Near Aarua'S Corner Point",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21409857",
+        "FM_Size": "FM 200mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4962,
+        "FM_Tag_No": 1313,
+        "Depth_mtr": "1.3",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "B",
+        "latitude": 22.23205632903261,
+        "longitude": 73.18764888697494
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18761910948686,
+          22.23033553872515
+        ]
+      },
+      "properties": {
+        "SrNo": 27,
+        "Location": "Main Line Ravi Park",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412279",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5005,
+        "FM_Tag_No": 2156,
+        "Depth_mtr": "1.3",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.23033553872515,
+        "longitude": 73.18761910948686
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18723779766927,
+          22.22745408960878
+        ]
+      },
+      "properties": {
+        "SrNo": 28,
+        "Location": "Main Line Toward Makarpura Road Near Vrajbham Society",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21407503",
+        "FM_Size": "FM 600mm",
+        "DLP_Type": "RTU",
+        "DLP_SrNo": 4910,
+        "FM_Tag_No": 945,
+        "Depth_mtr": "1",
+        "Utilities": "BSNL",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.22745408960878,
+        "longitude": 73.18723779766927
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1878208597674,
+          22.237393354439337
+        ]
+      },
+      "properties": {
+        "SrNo": 29,
+        "Location": "Main Line Vasudev Optic & Maa Ambe Pan House",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412231",
+        "FM_Size": "FM 250mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5104,
+        "FM_Tag_No": 2108,
+        "Depth_mtr": "1",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "A",
+        "latitude": 22.237393354439337,
+        "longitude": 73.1878208597674
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18777579292934,
+          22.23732281266363
+        ]
+      },
+      "properties": {
+        "SrNo": 30,
+        "Location": "Maa Ambe Pan House",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i22400526",
+        "FM_Size": "FM 100mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5104,
+        "FM_Tag_No": 2259,
+        "Depth_mtr": "1.7",
+        "Utilities": "MGVCL",
+        "Remarks": "",
+        "FM_Type": "B",
+        "latitude": 22.23732281266363,
+        "longitude": 73.18777579292934
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.17642613739356,
+          22.235569535568146
+        ]
+      },
+      "properties": {
+        "SrNo": 31,
+        "Location": "Makarpura Railway Colony",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412354",
+        "FM_Size": "FM 250mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4953,
+        "FM_Tag_No": 2231,
+        "Depth_mtr": "2",
+        "Utilities": "Railway electrical line 66kV",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.235569535568146,
+        "longitude": 73.17642613739356
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1771124336247,
+          22.230990756754306
+        ]
+      },
+      "properties": {
+        "SrNo": 32,
+        "Location": "Meridian Tower",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412332",
+        "FM_Size": "FM 200mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4968,
+        "FM_Tag_No": 2209,
+        "Depth_mtr": "1.6",
+        "Utilities": "MGVCL,BSNL",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.230990756754306,
+        "longitude": 73.1771124336247
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19111221006034,
+          22.244665102125843
+        ]
+      },
+      "properties": {
+        "SrNo": 34,
+        "Location": "Near Gayatri Motors",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412122",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5048,
+        "FM_Tag_No": 1999,
+        "Depth_mtr": "1",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "A",
+        "latitude": 22.244665102125843,
+        "longitude": 73.19111221006034
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18878267526114,
+          22.23758327490163
+        ]
+      },
+      "properties": {
+        "SrNo": 36,
+        "Location": "Near Landmark Office Maneja Read Light",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412654",
+        "FM_Size": "FM 250mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4954,
+        "FM_Tag_No": 1933,
+        "Depth_mtr": "1.4",
+        "Utilities": "VGL",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.23758327490163,
+        "longitude": 73.18878267526114
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18779145959871,
+          22.21811247790987
+        ]
+      },
+      "properties": {
+        "SrNo": 37,
+        "Location": "Near Mahakali Mandir",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412342",
+        "FM_Size": "FM 200mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5059,
+        "FM_Tag_No": 2219,
+        "Depth_mtr": "1.3",
+        "Utilities": "",
+        "Remarks": "Planning to remove",
+        "FM_Type": "",
+        "latitude": 22.21811247790987,
+        "longitude": 73.18779145959871
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.17828820997508,
+          22.236060577512358
+        ]
+      },
+      "properties": {
+        "SrNo": 39,
+        "Location": "Near Siemens Ltd",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412640",
+        "FM_Size": "FM 200mm",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 4965,
+        "FM_Tag_No": 1919,
+        "Depth_mtr": "1.3",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "B",
+        "latitude": 22.236060577512358,
+        "longitude": 73.17828820997508
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.17832802663108,
+          22.235997053874758
+        ]
+      },
+      "properties": {
+        "SrNo": 40,
+        "Location": "Near Siemens Ltd Material Gate",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412597",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 4965,
+        "FM_Tag_No": 1876,
+        "Depth_mtr": "1.6",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "A",
+        "latitude": 22.235997053874758,
+        "longitude": 73.17832802663108
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.17836726478967,
+          22.236010054968695
+        ]
+      },
+      "properties": {
+        "SrNo": 41,
+        "Location": "Near Suresh Ji Patel Provision Store 150Mm",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412434",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 4965,
+        "FM_Tag_No": 1713,
+        "Depth_mtr": "1.5",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "C",
+        "latitude": 22.236010054968695,
+        "longitude": 73.17836726478967
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.17919013840013,
+          22.23637493772879
+        ]
+      },
+      "properties": {
+        "SrNo": 42,
+        "Location": "Near Urban Primary Health Hospital",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412584",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5384,
+        "FM_Tag_No": 1863,
+        "Depth_mtr": "1.4",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "A",
+        "latitude": 22.23637493772879,
+        "longitude": 73.17919013840013
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1795766153268,
+          22.23640422846234
+        ]
+      },
+      "properties": {
+        "SrNo": 43,
+        "Location": "Urban Primary Health Hospital",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412607",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5384,
+        "FM_Tag_No": 1886,
+        "Depth_mtr": "1",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "B",
+        "latitude": 22.23640422846234,
+        "longitude": 73.1795766153268
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18455566763384,
+          22.232177103462796
+        ]
+      },
+      "properties": {
+        "SrNo": 44,
+        "Location": "Omkar Height",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412581",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5341,
+        "FM_Tag_No": 1860,
+        "Depth_mtr": "1",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.232177103462796,
+        "longitude": 73.18455566763384
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20083243275974,
+          22.236241186724662
+        ]
+      },
+      "properties": {
+        "SrNo": 45,
+        "Location": "Online Fm Near Nand Residency Circle",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409688",
+        "FM_Size": "FM 300mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5260,
+        "FM_Tag_No": 1555,
+        "Depth_mtr": "1.5",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.236241186724662,
+        "longitude": 73.20083243275974
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20213155814962,
+          22.23237960263827
+        ]
+      },
+      "properties": {
+        "SrNo": 46,
+        "Location": "Online Surya Dharshan Society",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412229",
+        "FM_Size": "FM 250mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5205,
+        "FM_Tag_No": 2106,
+        "Depth_mtr": "1.5",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.23237960263827,
+        "longitude": 73.20213155814962
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18112775298685,
+          22.236669150170535
+        ]
+      },
+      "properties": {
+        "SrNo": 47,
+        "Location": "Opp I Shree Khodiyar Provision Store",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412643",
+        "FM_Size": "FM 200mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5374,
+        "FM_Tag_No": 1922,
+        "Depth_mtr": "1.3",
+        "Utilities": "BSNL,VGL",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.236669150170535,
+        "longitude": 73.18112775298685
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19295432281828,
+          22.242503123189447
+        ]
+      },
+      "properties": {
+        "SrNo": 48,
+        "Location": "Opp Jai Ambe Traders",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412440",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5003,
+        "FM_Tag_No": 1719,
+        "Depth_mtr": "1.6",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.242503123189447,
+        "longitude": 73.19295432281828
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18213517653452,
+          22.23707769643393
+        ]
+      },
+      "properties": {
+        "SrNo": 49,
+        "Location": "Opp Mahakali Provision Store",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412159",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4942,
+        "FM_Tag_No": 2036,
+        "Depth_mtr": "1.3",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.23707769643393,
+        "longitude": 73.18213517653452
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19174939739594,
+          22.244371793109018
+        ]
+      },
+      "properties": {
+        "SrNo": 50,
+        "Location": "Opp Maruti Suzuki",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i22400552",
+        "FM_Size": "FM 100mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5155,
+        "FM_Tag_No": 2397,
+        "Depth_mtr": "1.4",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.244371793109018,
+        "longitude": 73.19174939739594
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18358907689671,
+          22.23230563500688
+        ]
+      },
+      "properties": {
+        "SrNo": 51,
+        "Location": "Opp Shvalik Residency & Vmc Garden",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412399",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5119,
+        "FM_Tag_No": 1678,
+        "Depth_mtr": "1.2",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.23230563500688,
+        "longitude": 73.18358907689671
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.17850364044267,
+          22.236234851479953
+        ]
+      },
+      "properties": {
+        "SrNo": 52,
+        "Location": "Opp Suresh Ji Patel Provision Store",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412611",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5064,
+        "FM_Tag_No": 1890,
+        "Depth_mtr": "1.2",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.236234851479953,
+        "longitude": 73.17850364044267
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18873184389176,
+          22.235328076368134
+        ]
+      },
+      "properties": {
+        "SrNo": 53,
+        "Location": "Opposite Hdfc Bank Line-1",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21407641",
+        "FM_Size": "FM 600mm",
+        "DLP_Type": "RTU",
+        "DLP_SrNo": 6294,
+        "FM_Tag_No": 717,
+        "Depth_mtr": "2",
+        "Utilities": "MGVCL",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.235328076368134,
+        "longitude": 73.18873184389176
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18873354138995,
+          22.235340171247366
+        ]
+      },
+      "properties": {
+        "SrNo": 54,
+        "Location": "Opposite Hdfc Bank Line-2",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21409814",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "RTU",
+        "DLP_SrNo": 6294,
+        "FM_Tag_No": 1270,
+        "Depth_mtr": "1",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.235340171247366,
+        "longitude": 73.18873354138995
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.17944389144034,
+          22.236169570442936
+        ]
+      },
+      "properties": {
+        "SrNo": 56,
+        "Location": "Opposite Urban Primary Health Hospital",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412192",
+        "FM_Size": "FM 200mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5083,
+        "FM_Tag_No": 2069,
+        "Depth_mtr": "1.2",
+        "Utilities": "BSNL",
+        "Remarks": "",
+        "FM_Type": "A",
+        "latitude": 22.236169570442936,
+        "longitude": 73.17944389144034
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.17946801101095,
+          22.23616798076028
+        ]
+      },
+      "properties": {
+        "SrNo": 57,
+        "Location": "Opposite Urban Primary Health Hospital  150Mm",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412422",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5083,
+        "FM_Tag_No": 1701,
+        "Depth_mtr": "1.2",
+        "Utilities": "BSNL",
+        "Remarks": "",
+        "FM_Type": "B",
+        "latitude": 22.23616798076028,
+        "longitude": 73.17946801101095
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18757367735243,
+          22.237499820247464
+        ]
+      },
+      "properties": {
+        "SrNo": 58,
+        "Location": "Pavitra Township",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412289",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4964,
+        "FM_Tag_No": 2166,
+        "Depth_mtr": "1.2",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "A",
+        "latitude": 22.237499820247464,
+        "longitude": 73.18757367735243
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18774872419246,
+          22.237501634038473
+        ]
+      },
+      "properties": {
+        "SrNo": 59,
+        "Location": "Main Line Pk Brother'S Line 2",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21409763",
+        "FM_Size": "FM 250mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4964,
+        "FM_Tag_No": 1630,
+        "Depth_mtr": "1.3",
+        "Utilities": "BSNL,OFC,MGVCL,VGL",
+        "Remarks": "",
+        "FM_Type": "B",
+        "latitude": 22.237501634038473,
+        "longitude": 73.18774872419246
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18904997928502,
+          22.23807997277004
+        ]
+      },
+      "properties": {
+        "SrNo": 60,
+        "Location": "Rajmani Society",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i22400396",
+        "FM_Size": "FM 100mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5261,
+        "FM_Tag_No": 2489,
+        "Depth_mtr": "1.3",
+        "Utilities": "MGVCL",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.23807997277004,
+        "longitude": 73.18904997928502
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18763858951334,
+          22.231265391823747
+        ]
+      },
+      "properties": {
+        "SrNo": 61,
+        "Location": "Sahjanand Nagar",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412287",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4997,
+        "FM_Tag_No": 2164,
+        "Depth_mtr": "1",
+        "Utilities": "Strom waterline",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.231265391823747,
+        "longitude": 73.18763858951334
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1822715987713,
+          22.23684176024268
+        ]
+      },
+      "properties": {
+        "SrNo": 62,
+        "Location": "Sandeep Telecom",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "I21409897",
+        "FM_Size": "FM 400mm",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 4797,
+        "FM_Tag_No": 1353,
+        "Depth_mtr": "1.6",
+        "Utilities": "BSNL",
+        "Remarks": "",
+        "FM_Type": "A",
+        "latitude": 22.23684176024268,
+        "longitude": 73.1822715987713
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18229491010396,
+          22.236843053287178
+        ]
+      },
+      "properties": {
+        "SrNo": 63,
+        "Location": "Sandeep Telecom 100Mm",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i22400425",
+        "FM_Size": "FM 100mm",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 4797,
+        "FM_Tag_No": 2115,
+        "Depth_mtr": "1.3",
+        "Utilities": "BSNL",
+        "Remarks": "",
+        "FM_Type": "B",
+        "latitude": 22.236843053287178,
+        "longitude": 73.18229491010396
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18222634899183,
+          22.23690334437799
+        ]
+      },
+      "properties": {
+        "SrNo": 64,
+        "Location": "Sandeep Telecom 200Mm",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i22400507",
+        "FM_Size": "FM 200mm",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 4797,
+        "FM_Tag_No": 1949,
+        "Depth_mtr": "1.2",
+        "Utilities": "MGVCL,VGL",
+        "Remarks": "",
+        "FM_Type": "C",
+        "latitude": 22.23690334437799,
+        "longitude": 73.18222634899183
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18743796922202,
+          22.22773872632396
+        ]
+      },
+      "properties": {
+        "SrNo": 65,
+        "Location": "Sarvoday Township",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412617",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5336,
+        "FM_Tag_No": 1896,
+        "Depth_mtr": "2",
+        "Utilities": "WATER LINE",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.22773872632396,
+        "longitude": 73.18743796922202
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18570367490847,
+          22.237165556795055
+        ]
+      },
+      "properties": {
+        "SrNo": 66,
+        "Location": "Schaeffler India Limited",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412585",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4946,
+        "FM_Tag_No": 1864,
+        "Depth_mtr": "1",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "B",
+        "latitude": 22.237165556795055,
+        "longitude": 73.18570367490847
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18568258149436,
+          22.237163726462075
+        ]
+      },
+      "properties": {
+        "SrNo": 67,
+        "Location": "Schaeffler India Limited",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412483",
+        "FM_Size": "FM 200mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4946,
+        "FM_Tag_No": 1762,
+        "Depth_mtr": "1.3",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "A",
+        "latitude": 22.237163726462075,
+        "longitude": 73.18568258149436
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18862853766294,
+          22.239936046953957
+        ]
+      },
+      "properties": {
+        "SrNo": 68,
+        "Location": "Shivabhi Luxuria",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412143",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5317,
+        "FM_Tag_No": 2020,
+        "Depth_mtr": "1.7",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.239936046953957,
+        "longitude": 73.18862853766294
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1885448403272,
+          22.240478097675215
+        ]
+      },
+      "properties": {
+        "SrNo": 69,
+        "Location": "Sanjay Auto Garage",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412339",
+        "FM_Size": "FM 200mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4669,
+        "FM_Tag_No": 2216,
+        "Depth_mtr": "1.3",
+        "Utilities": "Strome water line",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.240478097675215,
+        "longitude": 73.1885448403272
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18621289525187,
+          22.237416523052566
+        ]
+      },
+      "properties": {
+        "SrNo": 70,
+        "Location": "Shri Ambika Niketan Society",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412302",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4943,
+        "FM_Tag_No": 2179,
+        "Depth_mtr": "0.9",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.237416523052566,
+        "longitude": 73.18621289525187
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1799644629374,
+          22.23650240407448
+        ]
+      },
+      "properties": {
+        "SrNo": 71,
+        "Location": "Swaminarayan Mandir",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412125",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5334,
+        "FM_Tag_No": 2002,
+        "Depth_mtr": "1.3",
+        "Utilities": "Strom waterline",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.23650240407448,
+        "longitude": 73.1799644629374
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18036625070484,
+          22.23653467682344
+        ]
+      },
+      "properties": {
+        "SrNo": 72,
+        "Location": "Toward Payal Park Opp Ravi Store",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412401",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5135,
+        "FM_Tag_No": 1680,
+        "Depth_mtr": "1.6",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.23653467682344,
+        "longitude": 73.18036625070484
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19714268220105,
+          22.243827298335137
+        ]
+      },
+      "properties": {
+        "SrNo": 73,
+        "Location": "Toward Sbi Bank",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412606",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5236,
+        "FM_Tag_No": 1885,
+        "Depth_mtr": "1.2",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.243827298335137,
+        "longitude": 73.19714268220105
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18841208755765,
+          22.216430142424663
+        ]
+      },
+      "properties": {
+        "SrNo": 74,
+        "Location": "Toward Umiya Nagar",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "I21412609",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5204,
+        "FM_Tag_No": 1888,
+        "Depth_mtr": "1",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "A",
+        "latitude": 22.216430142424663,
+        "longitude": 73.18841208755765
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18122846422676,
+          22.23681730315388
+        ]
+      },
+      "properties": {
+        "SrNo": 75,
+        "Location": "Vmc Borewell & I Shree Khodiyar Provision Store",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "i21412429",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5263,
+        "FM_Tag_No": 1708,
+        "Depth_mtr": "1.2",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.23681730315388,
+        "longitude": 73.18122846422676
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18714179639747,
+          22.227354172803462
+        ]
+      },
+      "properties": {
+        "SrNo": 76,
+        "Location": "vrajdhaam Society\n",
+        "OHT": "Jambua",
+        "Line_MOC": "DI",
+        "FM_SrNo": "i21412325",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "RTU",
+        "DLP_SrNo": 4910,
+        "FM_Tag_No": 2202,
+        "Depth_mtr": "0.8",
+        "Utilities": "Drainage line",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.227354172803462,
+        "longitude": 73.18714179639747
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18669509928512,
+          22.224632638113622
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Near shiv shakti Jambua road\n",
+        "OHT": "Jambua",
+        "Line_MOC": "CI\n",
+        "FM_SrNo": "I22429438\n",
+        "FM_Size": "FM 100mm",
+        "DLP_Type": "1DL\n",
+        "DLP_SrNo": 5748,
+        "FM_Tag_No": 2852,
+        "Depth_mtr": "1.7",
+        "Utilities": "Strome water line, OFC,BSNL",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.224632638113622,
+        "longitude": 73.18669509928512
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18702364333741,
+          22.21781833989952
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Towards vankar vas\n",
+        "OHT": "Jambua",
+        "Line_MOC": "DI\n",
+        "FM_SrNo": "I23408153\n",
+        "FM_Size": "FM 250mm",
+        "DLP_Type": "1DL\n",
+        "DLP_SrNo": 5473,
+        "FM_Tag_No": 3227,
+        "Depth_mtr": "1.8",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.21781833989952,
+        "longitude": 73.18702364333741
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18844563891238,
+          22.216525239957242
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Towards umiya nagar\n",
+        "OHT": "Jambua",
+        "Line_MOC": "DI\n",
+        "FM_SrNo": "I23407376\n",
+        "FM_Size": "FM 200mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5204,
+        "FM_Tag_No": 3177,
+        "Depth_mtr": "0.5",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "B",
+        "latitude": 22.216525239957242,
+        "longitude": 73.18844563891238
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19305182333312,
+          22.210640084662586
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Towards Sundar pura\n",
+        "OHT": "Jambua",
+        "Line_MOC": "DI\n",
+        "FM_SrNo": "I23408162\n",
+        "FM_Size": "FM 250mm",
+        "DLP_Type": "1DL\n",
+        "DLP_SrNo": 5457,
+        "FM_Tag_No": 3236,
+        "Depth_mtr": "1.2",
+        "Utilities": "MGVCL",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.210640084662586,
+        "longitude": 73.19305182333312
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18734381522562,
+          22.22730084698495
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Near shiv mandir \n",
+        "OHT": "Jambua",
+        "Line_MOC": "DI\n",
+        "FM_SrNo": "I23407364\n",
+        "FM_Size": "FM 450mm",
+        "DLP_Type": "1RTU",
+        "DLP_SrNo": 6423,
+        "FM_Tag_No": null,
+        "Depth_mtr": "1.8",
+        "Utilities": "Strom waterline",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.22730084698495,
+        "longitude": 73.18734381522562
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19233307792413,
+          22.235888124514283
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "jasodanagar\n",
+        "OHT": "Jambua",
+        "Line_MOC": "CI\n",
+        "FM_SrNo": "I22429569\n",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "1DL\n",
+        "DLP_SrNo": 5963,
+        "FM_Tag_No": 2745,
+        "Depth_mtr": "1.4",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.235888124514283,
+        "longitude": 73.19233307792413
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19235883339647,
+          22.239618372499454
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Online fm bhaiya colony\n",
+        "OHT": "Jambua",
+        "Line_MOC": "CI\n",
+        "FM_SrNo": "I23407345\n",
+        "FM_Size": "FM 250mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4999,
+        "FM_Tag_No": 3146,
+        "Depth_mtr": "1.2",
+        "Utilities": "150mmline,MGVCL",
+        "Remarks": "",
+        "FM_Type": "B",
+        "latitude": 22.239618372499454,
+        "longitude": 73.19235883339647
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19210837409855,
+          22.242582762677873
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Outside makkapura booster towards community hall",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "I23407346",
+        "FM_Size": "FM 250mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5974,
+        "FM_Tag_No": 3147,
+        "Depth_mtr": "1.2",
+        "Utilities": "150MMLINE",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.242582762677873,
+        "longitude": 73.19210837409855
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19158844717425,
+          22.242646216729185
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Near Makarpura Booster\n",
+        "OHT": "Jambua",
+        "Line_MOC": "DI\n",
+        "FM_SrNo": "i21401434\n",
+        "FM_Size": "FM 300mm",
+        "DLP_Type": "1DL\n",
+        "DLP_SrNo": 4973,
+        "FM_Tag_No": 937,
+        "Depth_mtr": "1",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.242646216729185,
+        "longitude": 73.19158844717425
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19309637268499,
+          22.242570396761707
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Near makkarpura community hall three way road line-3",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "I23407342",
+        "FM_Size": "FM 250mm",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 6182,
+        "FM_Tag_No": 3143,
+        "Depth_mtr": "1.5",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.242570396761707,
+        "longitude": 73.19309637268499
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19310855095976,
+          22.242566486542557
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Near makkarpura community hall three way road line-2",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "I22429451",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 6182,
+        "FM_Tag_No": 2865,
+        "Depth_mtr": "1.1",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.242566486542557,
+        "longitude": 73.19310855095976
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19305453487917,
+          22.242468111755315
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Near makkarpura community hall three way road line-1",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "I22429515",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 6182,
+        "FM_Tag_No": 2929,
+        "Depth_mtr": "1.3",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.242468111755315,
+        "longitude": 73.19305453487917
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19371483493916,
+          22.244976021473413
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Near airforce booster towards royal wing",
+        "OHT": "Jambua",
+        "Line_MOC": "CI",
+        "FM_SrNo": "I23407382",
+        "FM_Size": "FM 250mm",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5971,
+        "FM_Tag_No": 3183,
+        "Depth_mtr": "1",
+        "Utilities": "VGL,BSNL,MGVCL.OFC",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.244976021473413,
+        "longitude": 73.19371483493916
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1909997327126,
+          22.244535893674204
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Near Gayatri motors main line 2\n",
+        "OHT": "Jambua",
+        "Line_MOC": "CI\n",
+        "FM_SrNo": "I22429604\n",
+        "FM_Size": "FM 100mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5048,
+        "FM_Tag_No": 2780,
+        "Depth_mtr": "1",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "B",
+        "latitude": 22.244535893674204,
+        "longitude": 73.1909997327126
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18700416830914,
+          22.23727871493145
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Atmiya tenement bhag 2\n",
+        "OHT": "Jambua",
+        "Line_MOC": "CI\n",
+        "FM_SrNo": "I22429603\n",
+        "FM_Size": "FM 100mm",
+        "DLP_Type": "1DL\n",
+        "DLP_SrNo": 5680,
+        "FM_Tag_No": 2779,
+        "Depth_mtr": "1",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.23727871493145,
+        "longitude": 73.18700416830914
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18172611284525,
+          22.23468780484777
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Near Dashama Mandir\n",
+        "OHT": "Jambua",
+        "Line_MOC": "DI\n",
+        "FM_SrNo": "i21409973\n",
+        "FM_Size": "FM 300mm",
+        "DLP_Type": "1DL\n",
+        "DLP_SrNo": 4974,
+        "FM_Tag_No": 1429,
+        "Depth_mtr": "1.7",
+        "Utilities": "Drainage line",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.23468780484777,
+        "longitude": 73.18172611284525
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.17624333866884,
+          22.232433819347143
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Makarpura railway station\n",
+        "OHT": "Jambua",
+        "Line_MOC": "CI\n",
+        "FM_SrNo": "I22429560\n",
+        "FM_Size": "FM 100mm",
+        "DLP_Type": "1DL\n",
+        "DLP_SrNo": 5709,
+        "FM_Tag_No": 2736,
+        "Depth_mtr": "1.2",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.232433819347143,
+        "longitude": 73.17624333866884
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.17977516219798,
+          22.231386594169038
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Towards maneja bsup near aps 5 meter away from\n",
+        "OHT": "Jambua",
+        "Line_MOC": "CI\n",
+        "FM_SrNo": "I22429455\n",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "1DL\n",
+        "DLP_SrNo": 5614,
+        "FM_Tag_No": 2869,
+        "Depth_mtr": "1.2",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.231386594169038,
+        "longitude": 73.17977516219798
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19951836978622,
+          22.244032646458603
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Towards Swami residency 1-2\n",
+        "OHT": "Jambua",
+        "Line_MOC": "CI\n",
+        "FM_SrNo": "I22402613\n",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "1DL\n",
+        "DLP_SrNo": 5604,
+        "FM_Tag_No": 2050,
+        "Depth_mtr": "1.3",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.244032646458603,
+        "longitude": 73.19951836978622
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19925372480063,
+          22.243923044192325
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Towards start opaque bungalows \n",
+        "OHT": "Jambua",
+        "Line_MOC": "CI\n",
+        "FM_SrNo": "I22402623\n",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "1DL\n",
+        "DLP_SrNo": 5587,
+        "FM_Tag_No": 2060,
+        "Depth_mtr": "1",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.243923044192325,
+        "longitude": 73.19925372480063
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20014587333732,
+          22.242743263631294
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Near vaikunth dham society towards megha medical and general store line 2\n",
+        "OHT": "Jambua",
+        "Line_MOC": "DI\n",
+        "FM_SrNo": "I23400874\n",
+        "FM_Size": "FM 200mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5591,
+        "FM_Tag_No": 3077,
+        "Depth_mtr": "1.7",
+        "Utilities": "OFC,VGL",
+        "Remarks": "",
+        "FM_Type": "B",
+        "latitude": 22.242743263631294,
+        "longitude": 73.20014587333732
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20015519673244,
+          22.24273134359075
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Near vaikunth dham society towards megha medical and general store line 1\n",
+        "OHT": "Jambua",
+        "Line_MOC": "DI\n",
+        "FM_SrNo": "I23408171\n",
+        "FM_Size": "FM 300mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5591,
+        "FM_Tag_No": 3245,
+        "Depth_mtr": "1.7",
+        "Utilities": "OFC,VGL",
+        "Remarks": "",
+        "FM_Type": "A",
+        "latitude": 22.24273134359075,
+        "longitude": 73.20015519673244
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1999617279698,
+          22.24248753156209
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Vaikunth dham society\n",
+        "OHT": "Jambua",
+        "Line_MOC": "CI\n",
+        "FM_SrNo": "I22402523\n",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5568,
+        "FM_Tag_No": 2511,
+        "Depth_mtr": "1.2",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "A",
+        "latitude": 22.24248753156209,
+        "longitude": 73.1999617279698
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19982231768788,
+          22.24273613167626
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Towards vaikunth dham society \n",
+        "OHT": "Jambua",
+        "Line_MOC": "CI\n",
+        "FM_SrNo": "I22402598\n",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5568,
+        "FM_Tag_No": 1989,
+        "Depth_mtr": "1.4",
+        "Utilities": "VGL",
+        "Remarks": "",
+        "FM_Type": "B",
+        "latitude": 22.24273613167626,
+        "longitude": 73.19982231768788
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20045422995021,
+          22.241533183407768
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Towards vrajdham society\n",
+        "OHT": "Jambua",
+        "Line_MOC": "CI\n",
+        "FM_SrNo": "I22400434\n",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "1DL\n",
+        "DLP_SrNo": 5607,
+        "FM_Tag_No": 2239,
+        "Depth_mtr": "1",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.241533183407768,
+        "longitude": 73.20045422995021
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20053553883142,
+          22.240930467076716
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Towards Nandan dham society \n",
+        "OHT": "Jambua",
+        "Line_MOC": "CI\n",
+        "FM_SrNo": "I22400475\n",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "1DL\n",
+        "DLP_SrNo": 5580,
+        "FM_Tag_No": 1760,
+        "Depth_mtr": "1.4",
+        "Utilities": "Strom water line",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.240930467076716,
+        "longitude": 73.20053553883142
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20062289574149,
+          22.240059107246907
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Near Sai darshan society shiv pan corner\n",
+        "OHT": "Jambua",
+        "Line_MOC": "CI\n",
+        "FM_SrNo": "I23408197\n",
+        "FM_Size": "FM 300mm",
+        "DLP_Type": "1DL\n",
+        "DLP_SrNo": 5612,
+        "FM_Tag_No": 3271,
+        "Depth_mtr": "1.4",
+        "Utilities": "MGVCL,VGL,OFC",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.240059107246907,
+        "longitude": 73.20062289574149
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20080085634186,
+          22.23984666470258
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Towards haveli residency\n",
+        "OHT": "Jambua",
+        "Line_MOC": "DI\n",
+        "FM_SrNo": "I23400786\n",
+        "FM_Size": "FM 300mm",
+        "DLP_Type": "1DL\n",
+        "DLP_SrNo": 5469,
+        "FM_Tag_No": 2989,
+        "Depth_mtr": "1.6",
+        "Utilities": "VGL,BSNL,MGVCL,PFC",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.23984666470258,
+        "longitude": 73.20080085634186
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20058665565712,
+          22.2402621801016
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Towards Sai darshan society\n",
+        "OHT": "Jambua",
+        "Line_MOC": "CI\n",
+        "FM_SrNo": "I23407312\n",
+        "FM_Size": "FM 100mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5547,
+        "FM_Tag_No": 3113,
+        "Depth_mtr": "1.3",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "B",
+        "latitude": 22.2402621801016,
+        "longitude": 73.20058665565712
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2005869486029,
+          22.24053126531401
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Sai darshan society house no A1 \n",
+        "OHT": "Jambua",
+        "Line_MOC": "CI\n",
+        "FM_SrNo": "I23407372\n",
+        "FM_Size": "FM 100mm",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 5547,
+        "FM_Tag_No": 3173,
+        "Depth_mtr": "1.4",
+        "Utilities": "VGL",
+        "Remarks": "",
+        "FM_Type": "A",
+        "latitude": 22.24053126531401,
+        "longitude": 73.2005869486029
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20077695362137,
+          22.240719524057518
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Towards marutinandan society\n",
+        "OHT": "Jambua",
+        "Line_MOC": "CI\n",
+        "FM_SrNo": "I22402610\n",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "1DL\n",
+        "DLP_SrNo": 5546,
+        "FM_Tag_No": 2047,
+        "Depth_mtr": "1.5",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.240719524057518,
+        "longitude": 73.20077695362137
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18751599616762,
+          22.228518442233955
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Shiv mandir jambua\n",
+        "OHT": "Jambua",
+        "Line_MOC": "CI\n",
+        "FM_SrNo": "I21409760\n",
+        "FM_Size": "FM 250mm",
+        "DLP_Type": "1DL\n",
+        "DLP_SrNo": 5741,
+        "FM_Tag_No": 1627,
+        "Depth_mtr": "1.7",
+        "Utilities": "ofc,bsnl,vgl",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.228518442233955,
+        "longitude": 73.18751599616762
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20042192015384,
+          22.239308006360364
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Aamra kunj society\n",
+        "OHT": "Jambua",
+        "Line_MOC": "CI\n",
+        "FM_SrNo": "I22400460\n",
+        "FM_Size": "FM 150mm",
+        "DLP_Type": "1DL\n",
+        "DLP_SrNo": 5535,
+        "FM_Tag_No": 1742,
+        "Depth_mtr": "1.3",
+        "Utilities": "",
+        "Remarks": "",
+        "FM_Type": "",
+        "latitude": 22.239308006360364,
+        "longitude": 73.20042192015384
+      }
+    }
+  ]
+}

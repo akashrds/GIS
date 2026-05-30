@@ -1,0 +1,382 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21732863061823,
+          22.337078845344415
+        ]
+      },
+      "properties": {
+        "SrNo": 2,
+        "Location": "Near Motibhai Patel Circle Toward Sama-Harni Road",
+        "FM_SrNo": "i21401482",
+        "FM_Size": "300mm",
+        "BFV_SrNo": "21FC312109",
+        "BFV_Size": "300mm",
+        "latitude_dms": "22°20'13.3N",
+        "longitude_dms": "73°13'2.2E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4152,
+        "Make": "KBL",
+        "Product": "Butterfly Valve",
+        "RTU_Id": "",
+        "photo": "da28a076-f0f4-4577-98d2-b0b18e5e5b1f.jpg",
+        "Cable_Type": "",
+        "latitude": 22.337078845344415,
+        "longitude": 73.21732863061823
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22001831362864,
+          22.321514185724162
+        ]
+      },
+      "properties": {
+        "SrNo": 4,
+        "Location": "Airport Booster Main Outlet",
+        "FM_SrNo": "i21407504",
+        "FM_Size": "600mm",
+        "BFV_SrNo": "21HC324003",
+        "BFV_Size": "600mm",
+        "latitude_dms": "22°19'17.7N",
+        "longitude_dms": "73°13'12.2E",
+        "DLP_Type": "",
+        "DLP_SrNo": null,
+        "Make": "KBL",
+        "Product": "Butterfly Valve",
+        "RTU_Id": "",
+        "photo": "8fe1cdad-e75f-499b-9604-9a1fe2c874ff.jpg",
+        "Cable_Type": "",
+        "latitude": 22.321514185724162,
+        "longitude": 73.22001831362864
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21540769486012,
+          22.324090067359375
+        ]
+      },
+      "properties": {
+        "SrNo": 22,
+        "Location": "Main Line Infront Of Sree Gopal Clinic Near Narayan Chowkadi",
+        "FM_SrNo": "i21409874",
+        "FM_Size": "250mm",
+        "BFV_SrNo": "21LC310438",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°19'26.9N",
+        "longitude_dms": "73°12'55.4E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5007,
+        "Make": "KBL",
+        "Product": "Butterfly Valve",
+        "RTU_Id": "",
+        "photo": "f25f8233-bcaa-4b53-a04d-76f36f710cb9.jpg",
+        "Cable_Type": "",
+        "latitude": 22.324090067359375,
+        "longitude": 73.21540769486012
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21558979456329,
+          22.324144276692348
+        ]
+      },
+      "properties": {
+        "SrNo": 24,
+        "Location": "Main Line Opposite Sree Gopal Clinic Nar Narayan Chowkadi",
+        "FM_SrNo": "i21409650",
+        "FM_Size": "200mm",
+        "BFV_SrNo": "21HC208124",
+        "BFV_Size": "200mm",
+        "latitude_dms": "22°19'26.8N",
+        "longitude_dms": "73°12'56.3E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 5008,
+        "Make": "KBL",
+        "Product": "Butterfly Valve",
+        "RTU_Id": "",
+        "photo": "f25f8233-bcaa-4b53-a04d-76f36f710cb9.jpg",
+        "Cable_Type": "",
+        "latitude": 22.324144276692348,
+        "longitude": 73.21558979456329
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2168795110236,
+          22.323568632784376
+        ]
+      },
+      "properties": {
+        "SrNo": 29,
+        "Location": "Main Line Toward Harani Road Near Jai Bhole Auto",
+        "FM_SrNo": "I21409965",
+        "FM_Size": "250mm",
+        "BFV_SrNo": "21LC310471",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°19'25.8N",
+        "longitude_dms": "73°13'1.0E",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 4804,
+        "Make": "KBL",
+        "Product": "Butterfly Valve",
+        "RTU_Id": "",
+        "photo": "6e067a7c-44fa-4550-a23b-ea01f3077321.jpg",
+        "Cable_Type": "",
+        "latitude": 22.323568632784376,
+        "longitude": 73.2168795110236
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2148740522574,
+          22.326781726974453
+        ]
+      },
+      "properties": {
+        "SrNo": 35,
+        "Location": "Main Line Toward Shree Nathji Krupa Near Pashipati Mahadev Mandir",
+        "FM_SrNo": "i21409868",
+        "FM_Size": "250mm",
+        "BFV_SrNo": "21LC310418",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°19'36.4N",
+        "longitude_dms": "73°12'53.4E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4350,
+        "Make": "KBL",
+        "Product": "Butterfly Valve",
+        "RTU_Id": "",
+        "photo": "35ff3a8d-b13d-4bdf-bfc1-ab83cba812a2.jpg",
+        "Cable_Type": "",
+        "latitude": 22.326781726974453,
+        "longitude": 73.2148740522574
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21552023153357,
+          22.32396470915738
+        ]
+      },
+      "properties": {
+        "SrNo": 42,
+        "Location": "Near Narayan Chowkdi Near Babla",
+        "FM_SrNo": "i21409660",
+        "FM_Size": "250mm",
+        "BFV_SrNo": "21LC310402",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°19'26.2N",
+        "longitude_dms": "73°12'55.8E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4991,
+        "Make": "KBL",
+        "Product": "Butterfly Valve",
+        "RTU_Id": "",
+        "photo": "6621c4d5-3dc8-4120-9b61-ada53efeaea6.jpg",
+        "Cable_Type": "",
+        "latitude": 22.32396470915738,
+        "longitude": 73.21552023153357
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21984127343134,
+          22.321568877512657
+        ]
+      },
+      "properties": {
+        "SrNo": 65,
+        "Location": "Near Uday Narayan Mandir(Opposite Airport� Booster)",
+        "FM_SrNo": "i21409743",
+        "FM_Size": "200mm",
+        "BFV_SrNo": "21HC308117",
+        "BFV_Size": "200mm",
+        "latitude_dms": "22°19'17.6N",
+        "longitude_dms": "73°13'11.9E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4276,
+        "Make": "KBL",
+        "Product": "Butterfly Valve",
+        "RTU_Id": "",
+        "photo": "571b1c12-5581-4db0-a403-61df31701a40.jpg",
+        "Cable_Type": "",
+        "latitude": 22.321568877512657,
+        "longitude": 73.21984127343134
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2200376854183,
+          22.321362774148188
+        ]
+      },
+      "properties": {
+        "SrNo": 70,
+        "Location": "Toward Dadashyam Sopiety",
+        "FM_SrNo": "i21409866",
+        "FM_Size": "250mm",
+        "BFV_SrNo": "21LC310411",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°19'17.0N",
+        "longitude_dms": "73°13'12.1E",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 4296,
+        "Make": "KBL",
+        "Product": "Butterfly Valve",
+        "RTU_Id": "",
+        "photo": "6f727fee-6c30-470a-b241-9d5923ecbc3c.jpg",
+        "Cable_Type": "",
+        "latitude": 22.321362774148188,
+        "longitude": 73.2200376854183
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.219985607909,
+          22.321476145356613
+        ]
+      },
+      "properties": {
+        "SrNo": 72,
+        "Location": "Opposite Uday Narayan Mandir(Opposite Airport  Booster)",
+        "FM_SrNo": "i21407600",
+        "FM_Size": "300mm",
+        "BFV_SrNo": "21HC312111",
+        "BFV_Size": "300mm",
+        "latitude_dms": "22°19'17.3N",
+        "longitude_dms": "73°13'12.0E",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 4296,
+        "Make": "KBL",
+        "Product": "Butterfly Valve",
+        "RTU_Id": "",
+        "photo": "5a496580-4bac-4716-8e80-8ead32b0934e.jpg",
+        "Cable_Type": "",
+        "latitude": 22.321476145356613,
+        "longitude": 73.219985607909
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22433290225631,
+          22.321964727805433
+        ]
+      },
+      "properties": {
+        "SrNo": 82,
+        "Location": "Towards Vaikunth-2 200mm",
+        "FM_SrNo": "i21409647",
+        "FM_Size": "200mm",
+        "BFV_SrNo": "21HC308118",
+        "BFV_Size": "200mm",
+        "latitude_dms": "22°19'19.0N",
+        "longitude_dms": "73°13'27.6E",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 4781,
+        "Make": "KBL",
+        "Product": "Butterfly Valve",
+        "RTU_Id": "",
+        "photo": "52c243d1-409f-411f-aa77-6dc13065c0cb.jpg",
+        "Cable_Type": "",
+        "latitude": 22.321964727805433,
+        "longitude": 73.22433290225631
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2243471511409,
+          22.32195083465909
+        ]
+      },
+      "properties": {
+        "SrNo": 83,
+        "Location": "Towards Vaikunth-2 300mm",
+        "FM_SrNo": "i21401990",
+        "FM_Size": "300mm",
+        "BFV_SrNo": "21HC312120",
+        "BFV_Size": "300mm",
+        "latitude_dms": "22°19'19.2N",
+        "longitude_dms": "73°13'27.9E",
+        "DLP_Type": "3DL",
+        "DLP_SrNo": 4781,
+        "Make": "KBL",
+        "Product": "Butterfly Valve",
+        "RTU_Id": "",
+        "photo": "bec211e8-10b5-4076-b8ce-37e4875e567f.jpg",
+        "Cable_Type": "",
+        "latitude": 22.32195083465909,
+        "longitude": 73.2243471511409
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22629996358899,
+          22.320454634918903
+        ]
+      },
+      "properties": {
+        "SrNo": 53,
+        "Location": "Rajiv Nagar 2",
+        "FM_SrNo": "",
+        "FM_Size": "200FM",
+        "BFV_SrNo": "21HC308101",
+        "BFV_Size": "200mm",
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "DLP_Type": "1DL",
+        "DLP_SrNo": null,
+        "Make": "KBL",
+        "Product": "Butterfly Valve",
+        "RTU_Id": "",
+        "photo": "81a7c049-9fd8-4d79-8b23-762ce59bad96.jpg",
+        "Cable_Type": "",
+        "latitude": 22.320454634918903,
+        "longitude": 73.22629996358899
+      }
+    }
+  ]
+}

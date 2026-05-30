@@ -1,0 +1,277 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21993332281609,
+          22.321509447213227
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Deatils": "BFV_DO",
+        "AS": 22,
+        "latitude": 22.321509447213227,
+        "longitude": 73.21993332281609
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21489949778278,
+          22.32676911506551
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Deatils": "BFV_DO",
+        "AS": 22,
+        "latitude": 22.32676911506551,
+        "longitude": 73.21489949778278
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21640865076586,
+          22.32623442041934
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Deatils": "BFV_DO",
+        "AS": 22,
+        "latitude": 22.32623442041934,
+        "longitude": 73.21640865076586
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21878547247066,
+          22.324888375694325
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Deatils": "BFV_DO",
+        "AS": 22,
+        "latitude": 22.324888375694325,
+        "longitude": 73.21878547247066
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21447351704902,
+          22.32938327743158
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Deatils": "BFV",
+        "AS": 22,
+        "latitude": 22.32938327743158,
+        "longitude": 73.21447351704902
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21335516055032,
+          22.32738749849222
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Deatils": "BFV",
+        "AS": 22,
+        "latitude": 22.32738749849222,
+        "longitude": 73.21335516055032
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2233924101261,
+          22.321982362666372
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Deatils": "BFV_DO",
+        "AS": 22,
+        "latitude": 22.321982362666372,
+        "longitude": 73.2233924101261
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2217626254308,
+          22.32022942634599
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Deatils": "BFV",
+        "AS": 22,
+        "latitude": 22.32022942634599,
+        "longitude": 73.2217626254308
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22606007782133,
+          22.31993220066457
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Deatils": "BFV",
+        "AS": 22,
+        "latitude": 22.31993220066457,
+        "longitude": 73.22606007782133
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22622123424938,
+          22.320440910088116
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Deatils": "BFV",
+        "AS": 22,
+        "latitude": 22.320440910088116,
+        "longitude": 73.22622123424938
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21762173530136,
+          22.337731799943676
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Deatils": "BFV",
+        "AS": 22,
+        "latitude": 22.337731799943676,
+        "longitude": 73.21762173530136
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21982491331104,
+          22.335565463468043
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Deatils": "BFV",
+        "AS": 22,
+        "latitude": 22.335565463468043,
+        "longitude": 73.21982491331104
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22002640854467,
+          22.32134727913738
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Deatils": "BFV",
+        "AS": 22,
+        "latitude": 22.32134727913738,
+        "longitude": 73.22002640854467
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21916522888233,
+          22.320066785300877
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Deatils": "BFV",
+        "AS": 22,
+        "latitude": 22.320066785300877,
+        "longitude": 73.21916522888233
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21785616422936,
+          22.32319889878867
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Deatils": "BFV",
+        "AS": 22,
+        "latitude": 22.32319889878867,
+        "longitude": 73.21785616422936
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21556155711556,
+          22.324183185733535
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Deatils": "BFV",
+        "AS": 22,
+        "latitude": 22.324183185733535,
+        "longitude": 73.21556155711556
+      }
+    }
+  ]
+}

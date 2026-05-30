@@ -1,0 +1,373 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21127711209071,
+          22.32633986075232
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "Kareli Baug Tank Area",
+        "latitude": 22.32633986075232,
+        "longitude": 73.21127711209071
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20866256109365,
+          22.32465392587797
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "Kareli Baug Tank Area",
+        "latitude": 22.32465392587797,
+        "longitude": 73.20866256109365
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21321856000098,
+          22.323011033115314
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "Kareli Baug Tank Area",
+        "latitude": 22.323011033115314,
+        "longitude": 73.21321856000098
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20689487652356,
+          22.335938709019928
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "Harni tank  Tank Area",
+        "latitude": 22.335938709019928,
+        "longitude": 73.20689487652356
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21661296696541,
+          22.337433642598924
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "Tapping from Feeder Line Dhodeka & Raika",
+        "latitude": 22.337433642598924,
+        "longitude": 73.21661296696541
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21705238660493,
+          22.331931944435077
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "Tapping from Feeder Line Dhodeka & Raika",
+        "latitude": 22.331931944435077,
+        "longitude": 73.21705238660493
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21864698705082,
+          22.326173039679606
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "Tapping from Feeder Line Dhodeka & Raika",
+        "latitude": 22.326173039679606,
+        "longitude": 73.21864698705082
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21685390642773,
+          22.329099321449895
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "Airport Area",
+        "latitude": 22.329099321449895,
+        "longitude": 73.21685390642773
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21306089905062,
+          22.33692393272903
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "Tapping from Feeder Line Dhodeka & Raika",
+        "latitude": 22.33692393272903,
+        "longitude": 73.21306089905062
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21552993215454,
+          22.327090874920625
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "Illegal Connection",
+        "latitude": 22.327090874920625,
+        "longitude": 73.21552993215454
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21685629196692,
+          22.326567151460978
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "Illegal Connection",
+        "latitude": 22.326567151460978,
+        "longitude": 73.21685629196692
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2187424583188,
+          22.32559914056563
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "Illegal Connection",
+        "latitude": 22.32559914056563,
+        "longitude": 73.2187424583188
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21938178283267,
+          22.325331391685435
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "Illegal Connection",
+        "latitude": 22.325331391685435,
+        "longitude": 73.21938178283267
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22095305800607,
+          22.324672315329806
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "Illegal Connection",
+        "latitude": 22.324672315329806,
+        "longitude": 73.22095305800607
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22702186980945,
+          22.32510189223632
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "Illegal Connection",
+        "latitude": 22.32510189223632,
+        "longitude": 73.22702186980945
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.23035419477196,
+          22.32395583750516
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "Karodiya Nagar Booster Area",
+        "latitude": 22.32395583750516,
+        "longitude": 73.23035419477196
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22939997907963,
+          22.321448952198498
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "Karodiya Nagar Booster Area",
+        "latitude": 22.321448952198498,
+        "longitude": 73.22939997907963
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.23023014673197,
+          22.32250820500551
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "Karodiya Nagar Booster Area",
+        "latitude": 22.32250820500551,
+        "longitude": 73.23023014673197
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22506783983633,
+          22.3181299080068
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "Sardar estate Tank area",
+        "latitude": 22.3181299080068,
+        "longitude": 73.22506783983633
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22288268590083,
+          22.316814626637207
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "Sardar estate Tank area",
+        "latitude": 22.316814626637207,
+        "longitude": 73.22288268590083
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21455022101163,
+          22.32010004065113
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "Kareli Baug Tank area",
+        "latitude": 22.32010004065113,
+        "longitude": 73.21455022101163
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21528814781372,
+          22.31865629140537
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "",
+        "latitude": 22.31865629140537,
+        "longitude": 73.21528814781372
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21472410031551,
+          22.318361066384785
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "Harni Tank area",
+        "latitude": 22.318361066384785,
+        "longitude": 73.21472410031551
+      }
+    }
+  ]
+}

@@ -1,0 +1,309 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21470286748927,
+          22.311233259068494
+        ]
+      },
+      "properties": {
+        "id": null,
+        "TYPE": "2DL",
+        "latitude": 22.311233259068494,
+        "longitude": 73.21470286748927
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21497722954528,
+          22.311643252493948
+        ]
+      },
+      "properties": {
+        "id": null,
+        "TYPE": "1DL",
+        "latitude": 22.311643252493948,
+        "longitude": 73.21497722954528
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21537311716567,
+          22.311771811417337
+        ]
+      },
+      "properties": {
+        "id": null,
+        "TYPE": "1DL",
+        "latitude": 22.311771811417337,
+        "longitude": 73.21537311716567
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21575949735796,
+          22.311657273751997
+        ]
+      },
+      "properties": {
+        "id": null,
+        "TYPE": "1DL",
+        "latitude": 22.311657273751997,
+        "longitude": 73.21575949735796
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21668505398637,
+          22.311656805745606
+        ]
+      },
+      "properties": {
+        "id": null,
+        "TYPE": "2DL",
+        "latitude": 22.311656805745606,
+        "longitude": 73.21668505398637
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21695673299385,
+          22.311681952287703
+        ]
+      },
+      "properties": {
+        "id": null,
+        "TYPE": "2DL",
+        "latitude": 22.311681952287703,
+        "longitude": 73.21695673299385
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2176355983626,
+          22.311692597480096
+        ]
+      },
+      "properties": {
+        "id": null,
+        "TYPE": "1DL",
+        "latitude": 22.311692597480096,
+        "longitude": 73.2176355983626
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21814638249234,
+          22.311736209404227
+        ]
+      },
+      "properties": {
+        "id": null,
+        "TYPE": "2DL",
+        "latitude": 22.311736209404227,
+        "longitude": 73.21814638249234
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21819089256466,
+          22.311658086285068
+        ]
+      },
+      "properties": {
+        "id": null,
+        "TYPE": "2DL",
+        "latitude": 22.311658086285068,
+        "longitude": 73.21819089256466
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21869499550922,
+          22.311887903068012
+        ]
+      },
+      "properties": {
+        "id": null,
+        "TYPE": "1DL",
+        "latitude": 22.311887903068012,
+        "longitude": 73.21869499550922
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22049018406165,
+          22.312415665735887
+        ]
+      },
+      "properties": {
+        "id": null,
+        "TYPE": "1DL",
+        "latitude": 22.312415665735887,
+        "longitude": 73.22049018406165
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22052754507214,
+          22.312718460484447
+        ]
+      },
+      "properties": {
+        "id": null,
+        "TYPE": "2DL",
+        "latitude": 22.312718460484447,
+        "longitude": 73.22052754507214
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22315937884177,
+          22.312282861682533
+        ]
+      },
+      "properties": {
+        "id": null,
+        "TYPE": "1DL",
+        "latitude": 22.312282861682533,
+        "longitude": 73.22315937884177
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22271317581152,
+          22.311953894228683
+        ]
+      },
+      "properties": {
+        "id": null,
+        "TYPE": "1DL",
+        "latitude": 22.311953894228683,
+        "longitude": 73.22271317581152
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22219928243959,
+          22.311591893843502
+        ]
+      },
+      "properties": {
+        "id": null,
+        "TYPE": "2DL",
+        "latitude": 22.311591893843502,
+        "longitude": 73.22219928243959
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22215466300668,
+          22.31131658042804
+        ]
+      },
+      "properties": {
+        "id": null,
+        "TYPE": "2DL",
+        "latitude": 22.31131658042804,
+        "longitude": 73.22215466300668
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22149900116403,
+          22.311103646716166
+        ]
+      },
+      "properties": {
+        "id": null,
+        "TYPE": "1DL",
+        "latitude": 22.311103646716166,
+        "longitude": 73.22149900116403
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22117834961242,
+          22.310624031000142
+        ]
+      },
+      "properties": {
+        "id": null,
+        "TYPE": "1DL",
+        "latitude": 22.310624031000142,
+        "longitude": 73.22117834961242
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22106146986347,
+          22.310801447464605
+        ]
+      },
+      "properties": {
+        "id": null,
+        "TYPE": "1DL",
+        "latitude": 22.310801447464605,
+        "longitude": 73.22106146986347
+      }
+    }
+  ]
+}

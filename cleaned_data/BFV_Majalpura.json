@@ -1,0 +1,1149 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18290426512898,
+          22.27409940928585
+        ]
+      },
+      "properties": {
+        "SrNo": 33,
+        "Location": "Hall Darbarchokdi  & Near Durgar Tea Stall",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21LC318406",
+        "BFV_Size": "450mm",
+        "longitude_dms": "22°16'26.7N",
+        "latitude_dms": "73°10'58.4E",
+        "latitude": 22.27409940928585,
+        "longitude": 73.18290426512898
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18288322406048,
+          22.274097636490612
+        ]
+      },
+      "properties": {
+        "SrNo": 34,
+        "Location": "Hall Darbarchokdi  & Near Durgar Tea Stall 400mm",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21FC316113",
+        "BFV_Size": "400mm",
+        "longitude_dms": "22°16'27.0N",
+        "latitude_dms": "73°10'58.5E",
+        "latitude": 22.274097636490612,
+        "longitude": 73.18288322406048
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18060285408889,
+          22.273856293069933
+        ]
+      },
+      "properties": {
+        "SrNo": 36,
+        "Location": "Hari Vatika Society 250Mm",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21FC310204",
+        "BFV_Size": "250mm",
+        "longitude_dms": "22°16'25.8N",
+        "latitude_dms": "73°10'49.9E",
+        "latitude": 22.273856293069933,
+        "longitude": 73.18060285408889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18274832300308,
+          22.273081995468072
+        ]
+      },
+      "properties": {
+        "SrNo": 45,
+        "Location": "Lg .Perty Plot Corner",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21HC324112",
+        "BFV_Size": "600mm",
+        "longitude_dms": "22°16'23.3N",
+        "latitude_dms": "73°10'58.1E",
+        "latitude": 22.273081995468072,
+        "longitude": 73.18274832300308
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18440480977283,
+          22.27273958871788
+        ]
+      },
+      "properties": {
+        "SrNo": 48,
+        "Location": "Main Tank Outlet Header Line",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21HC324106",
+        "BFV_Size": "600mm",
+        "longitude_dms": "22°16'21.9N",
+        "latitude_dms": "73°11'3.9E",
+        "latitude": 22.27273958871788,
+        "longitude": 73.18440480977283
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18143527062385,
+          22.282434485171677
+        ]
+      },
+      "properties": {
+        "SrNo": 52,
+        "Location": "Near Akshar Heights",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21LC310431",
+        "BFV_Size": "250mm",
+        "longitude_dms": "22°16'56.8N",
+        "latitude_dms": "73°10'53.2E",
+        "latitude": 22.282434485171677,
+        "longitude": 73.18143527062385
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18107605721005,
+          22.2761439748669
+        ]
+      },
+      "properties": {
+        "SrNo": 54,
+        "Location": "Opp. Bij Park Society Online",
+        "OHT": "Manjalpur",
+        "Line_MOC": "CI",
+        "BFV_SrNo": "21FC308111",
+        "BFV_Size": "200mm",
+        "longitude_dms": "22°16'34.6N",
+        "latitude_dms": "73°10'52.1E",
+        "latitude": 22.2761439748669,
+        "longitude": 73.18107605721005
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18222466955508,
+          22.271037688416094
+        ]
+      },
+      "properties": {
+        "SrNo": 67,
+        "Location": "Near Darji Raymond",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21LC310432",
+        "BFV_Size": "250mm",
+        "longitude_dms": "22°16'15.8N",
+        "latitude_dms": "73°10'56.1E",
+        "latitude": 22.271037688416094,
+        "longitude": 73.18222466955508
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18808980125048,
+          22.27765122935899
+        ]
+      },
+      "properties": {
+        "SrNo": 68,
+        "Location": "Near Deep Medical Store",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21EC312104",
+        "BFV_Size": "300mm",
+        "longitude_dms": "22°16'39.6N",
+        "latitude_dms": "73°11'18.8E",
+        "latitude": 22.27765122935899,
+        "longitude": 73.18808980125048
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18231007855731,
+          22.273508488993297
+        ]
+      },
+      "properties": {
+        "SrNo": 69,
+        "Location": "Near Durga Tea Stall Line-2 Beside Ganesh Hall Darbarchoksdi",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21HC324104",
+        "BFV_Size": "600mm",
+        "longitude_dms": "22°16'25.6N",
+        "latitude_dms": "73°10'57.8E",
+        "latitude": 22.273508488993297,
+        "longitude": 73.18231007855731
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18750934734165,
+          22.272797277904615
+        ]
+      },
+      "properties": {
+        "SrNo": 70,
+        "Location": "Near Essar Petrol Pump",
+        "OHT": "Manjalpur",
+        "Line_MOC": "CI",
+        "BFV_SrNo": "21HC312109",
+        "BFV_Size": "300mm",
+        "longitude_dms": "22°16'22.5N",
+        "latitude_dms": "73°11'14.9E",
+        "latitude": 22.272797277904615,
+        "longitude": 73.18750934734165
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1879456153126,
+          22.27270309111628
+        ]
+      },
+      "properties": {
+        "SrNo": 71,
+        "Location": "Near Eva Mall  Eva Mall Circle",
+        "OHT": "Manjalpur",
+        "Line_MOC": "CI",
+        "BFV_SrNo": "21HC312119",
+        "BFV_Size": "300mm",
+        "longitude_dms": "22°16'22.0N",
+        "latitude_dms": "73°11'17.0E",
+        "latitude": 22.27270309111628,
+        "longitude": 73.1879456153126
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18780170520742,
+          22.272449082389205
+        ]
+      },
+      "properties": {
+        "SrNo": 72,
+        "Location": "Near Eva Mall Circle , Purohit Food  Palace",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21FC316115",
+        "BFV_Size": "400mm",
+        "longitude_dms": "22°16'20.5N",
+        "latitude_dms": "73°11'16.7E",
+        "latitude": 22.272449082389205,
+        "longitude": 73.18780170520742
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1912212710529,
+          22.26647294064346
+        ]
+      },
+      "properties": {
+        "SrNo": 75,
+        "Location": "Near Radhe Mobile",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21JC310122",
+        "BFV_Size": "250mm",
+        "longitude_dms": "22°15'59.3N",
+        "latitude_dms": "73°11'28.2E",
+        "latitude": 22.26647294064346,
+        "longitude": 73.1912212710529
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18238859480078,
+          22.269344334648075
+        ]
+      },
+      "properties": {
+        "SrNo": 78,
+        "Location": "Near Jai Bhole Provision Store",
+        "OHT": "Manjalpur",
+        "Line_MOC": "CI",
+        "BFV_SrNo": "21LC310429",
+        "BFV_Size": "250mm",
+        "longitude_dms": "22°16'9.1N",
+        "latitude_dms": "73°10'56.7E",
+        "latitude": 22.269344334648075,
+        "longitude": 73.18238859480078
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19140474246949,
+          22.277553774446265
+        ]
+      },
+      "properties": {
+        "SrNo": 81,
+        "Location": "Near Kabir Mandir",
+        "OHT": "Manjalpur",
+        "Line_MOC": "CI",
+        "BFV_SrNo": "21HC310101",
+        "BFV_Size": "250mm",
+        "longitude_dms": "22°16'39.2N",
+        "latitude_dms": "73°11'29.0E",
+        "latitude": 22.277553774446265,
+        "longitude": 73.19140474246949
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.17399471981899,
+          22.274389629521533
+        ]
+      },
+      "properties": {
+        "SrNo": 85,
+        "Location": "Near Kiskoli Circle Vishvamitri Bridge",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21LC318409",
+        "BFV_Size": "450mm",
+        "longitude_dms": "22°16'27.9N",
+        "latitude_dms": "73°10'26.7E",
+        "latitude": 22.274389629521533,
+        "longitude": 73.17399471981899
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18052982861207,
+          22.26038925192728
+        ]
+      },
+      "properties": {
+        "SrNo": 86,
+        "Location": "Near Kotak Mahindra Bank",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21FC308105",
+        "BFV_Size": "200mm",
+        "longitude_dms": "22°15'36.9N",
+        "latitude_dms": "73°10'50.3E",
+        "latitude": 22.26038925192728,
+        "longitude": 73.18052982861207
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18801404923363,
+          22.275337656329178
+        ]
+      },
+      "properties": {
+        "SrNo": 87,
+        "Location": "Near Krishna Hights",
+        "OHT": "Manjalpur",
+        "Line_MOC": "CI",
+        "BFV_SrNo": "21LC318404",
+        "BFV_Size": "450mm",
+        "longitude_dms": "22°16'31.7N",
+        "latitude_dms": "73°11'17.1E",
+        "latitude": 22.275337656329178,
+        "longitude": 73.18801404923363
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18248164907327,
+          22.281180584909237
+        ]
+      },
+      "properties": {
+        "SrNo": 92,
+        "Location": "Near My Bakery Cake Shop,1",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21FC308114",
+        "BFV_Size": "200mm",
+        "longitude_dms": "22°16'52.4N",
+        "latitude_dms": "73°10'57.0E",
+        "latitude": 22.281180584909237,
+        "longitude": 73.18248164907327
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18293354216755,
+          22.277711468437154
+        ]
+      },
+      "properties": {
+        "SrNo": 97,
+        "Location": "Near Sun City Circle Gayatri Pan",
+        "OHT": "Manjalpur",
+        "Line_MOC": "CI",
+        "BFV_SrNo": "21JC310106",
+        "BFV_Size": "250mm",
+        "longitude_dms": "22°16'39.7N",
+        "latitude_dms": "73°10'58.5E",
+        "latitude": 22.277711468437154,
+        "longitude": 73.18293354216755
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.17287198574522,
+          22.26476814562511
+        ]
+      },
+      "properties": {
+        "SrNo": 98,
+        "Location": "Near Om School",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21MC310305",
+        "BFV_Size": "250mm",
+        "longitude_dms": "22°15'53.7N",
+        "latitude_dms": "73°10'22.8E",
+        "latitude": 22.26476814562511,
+        "longitude": 73.17287198574522
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18278386356543,
+          22.27597679195436
+        ]
+      },
+      "properties": {
+        "SrNo": 101,
+        "Location": "Near Prakash Bakery Line 1",
+        "OHT": "Manjalpur",
+        "Line_MOC": "CI",
+        "BFV_SrNo": "21FC308109",
+        "BFV_Size": "200mm",
+        "longitude_dms": "22°16'33.5N",
+        "latitude_dms": "73°10'57.8E",
+        "latitude": 22.27597679195436,
+        "longitude": 73.18278386356543
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18278929744784,
+          22.276003348759293
+        ]
+      },
+      "properties": {
+        "SrNo": 102,
+        "Location": "Near Prakash Bakery Line 2",
+        "OHT": "Manjalpur",
+        "Line_MOC": "CI",
+        "BFV_SrNo": "21FC308110",
+        "BFV_Size": "200mm",
+        "longitude_dms": "22°16'33.5N",
+        "latitude_dms": "73°10'57.8E",
+        "latitude": 22.276003348759293,
+        "longitude": 73.18278929744784
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18169036772095,
+          22.267837234381656
+        ]
+      },
+      "properties": {
+        "SrNo": 116,
+        "Location": "Near Reliance Smart Superstore",
+        "OHT": "Manjalpur",
+        "Line_MOC": "CI",
+        "BFV_SrNo": "21JC308113",
+        "BFV_Size": "200mm",
+        "longitude_dms": "22°16'4.5N",
+        "latitude_dms": "73°10'53.9E",
+        "latitude": 22.267837234381656,
+        "longitude": 73.18169036772095
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.17532026333058,
+          22.274667771894148
+        ]
+      },
+      "properties": {
+        "SrNo": 119,
+        "Location": "Near Safal Icon",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21FC316110",
+        "BFV_Size": "400mm",
+        "longitude_dms": "22°16'29.1N",
+        "latitude_dms": "73°10'31.0E",
+        "latitude": 22.274667771894148,
+        "longitude": 73.17532026333058
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18195824814734,
+          22.26932553342599
+        ]
+      },
+      "properties": {
+        "SrNo": 123,
+        "Location": "Near Sai Ladies Teilor",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21LC310426",
+        "BFV_Size": "250mm",
+        "longitude_dms": "22°16'9.7N",
+        "latitude_dms": "73°10'55.1E",
+        "latitude": 22.26932553342599,
+        "longitude": 73.18195824814734
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18208347555905,
+          22.267871210924962
+        ]
+      },
+      "properties": {
+        "SrNo": 124,
+        "Location": "Near Samarthiya A-1",
+        "OHT": "Manjalpur",
+        "Line_MOC": "CI",
+        "BFV_SrNo": "21MC310312",
+        "BFV_Size": "250mm",
+        "longitude_dms": "22°16'4.3N",
+        "latitude_dms": "73°10'55.7E",
+        "latitude": 22.267871210924962,
+        "longitude": 73.18208347555905
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18231627903785,
+          22.267718490960064
+        ]
+      },
+      "properties": {
+        "SrNo": 17,
+        "Location": "Besides Samarthiya A1",
+        "OHT": "Manjalpur",
+        "Line_MOC": "CI",
+        "BFV_SrNo": "21JC308104",
+        "BFV_Size": "200mm",
+        "longitude_dms": "22°16'3.9N",
+        "latitude_dms": "73°10'56.2E",
+        "latitude": 22.267718490960064,
+        "longitude": 73.18231627903785
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18741607808036,
+          22.267899778387697
+        ]
+      },
+      "properties": {
+        "SrNo": 125,
+        "Location": "Near Satish Park",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21HC308106",
+        "BFV_Size": "200mm",
+        "longitude_dms": "22°16'4.6N",
+        "latitude_dms": "73°11'14.7E",
+        "latitude": 22.267899778387697,
+        "longitude": 73.18741607808036
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18581314125781,
+          22.272725778296934
+        ]
+      },
+      "properties": {
+        "SrNo": 129,
+        "Location": "Near Sewerage Pumping Station",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21EC312006",
+        "BFV_Size": "300mm",
+        "longitude_dms": "22°16'22.0N",
+        "latitude_dms": "73°11'9.2E",
+        "latitude": 22.272725778296934,
+        "longitude": 73.18581314125781
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1785068509281,
+          22.274125363401303
+        ]
+      },
+      "properties": {
+        "SrNo": 137,
+        "Location": "Near Akshardham Duplex",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21FC310211",
+        "BFV_Size": "250mm",
+        "longitude_dms": "22°16'26.5N",
+        "latitude_dms": "73°10'42.5E",
+        "latitude": 22.274125363401303,
+        "longitude": 73.1785068509281
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18340151767217,
+          22.277716258979243
+        ]
+      },
+      "properties": {
+        "SrNo": 147,
+        "Location": "Near Sun City Circle, Narayan Party Plot",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21EC312103",
+        "BFV_Size": "300mm",
+        "longitude_dms": "22°16'39.8N",
+        "latitude_dms": "73°10'59.8E",
+        "latitude": 22.277716258979243,
+        "longitude": 73.18340151767217
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19112386399087,
+          22.27244557276688
+        ]
+      },
+      "properties": {
+        "SrNo": 152,
+        "Location": "Near Vinayak Party Plot",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21HC310102",
+        "BFV_Size": "250mm",
+        "longitude_dms": "22°16'20.8N",
+        "latitude_dms": "73°11'27.9E",
+        "latitude": 22.27244557276688,
+        "longitude": 73.19112386399087
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18636513859698,
+          22.27769589428135
+        ]
+      },
+      "properties": {
+        "SrNo": 170,
+        "Location": "Opp. Muktidham",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21FC312009",
+        "BFV_Size": "300mm",
+        "longitude_dms": "22°16'40.0N",
+        "latitude_dms": "73°11'11.1E",
+        "latitude": 22.27769589428135,
+        "longitude": 73.18636513859698
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18166753294561,
+          22.267738539056783
+        ]
+      },
+      "properties": {
+        "SrNo": 172,
+        "Location": "Opp. Relience Smart Superstore 200Mm",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21FC308108",
+        "BFV_Size": "200mm",
+        "longitude_dms": "22°16'8.1N",
+        "latitude_dms": "73°10'54.6E",
+        "latitude": 22.267738539056783,
+        "longitude": 73.18166753294561
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18166859337651,
+          22.267747165967776
+        ]
+      },
+      "properties": {
+        "SrNo": 173,
+        "Location": "Opp. Relience Smart Superstore 300Mm",
+        "OHT": "Manjalpur",
+        "Line_MOC": "CI",
+        "BFV_SrNo": "21EC312010",
+        "BFV_Size": "300mm",
+        "longitude_dms": "22°16'4.7N",
+        "latitude_dms": "73°10'53.9E",
+        "latitude": 22.267747165967776,
+        "longitude": 73.18166859337651
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18024392249657,
+          22.27138724671817
+        ]
+      },
+      "properties": {
+        "SrNo": 179,
+        "Location": "Opp.Namrutam Housing",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21HC308125",
+        "BFV_Size": "200mm",
+        "longitude_dms": "22°16'17.0N",
+        "latitude_dms": "73°10'48.9E",
+        "latitude": 22.27138724671817,
+        "longitude": 73.18024392249657
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19110117882028,
+          22.266600393839123
+        ]
+      },
+      "properties": {
+        "SrNo": 184,
+        "Location": "Near Dr Nayan Bariya Hospital",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21FC308103",
+        "BFV_Size": "200mm",
+        "longitude_dms": "22°15'59.5N",
+        "latitude_dms": "73°11'28.2E",
+        "latitude": 22.266600393839123,
+        "longitude": 73.19110117882028
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18454945514661,
+          22.273203736699397
+        ]
+      },
+      "properties": {
+        "SrNo": 191,
+        "Location": "Outside Of Oht Opp Side Gate-2",
+        "OHT": "Manjalpur",
+        "Line_MOC": "CI",
+        "BFV_SrNo": "21EC324101",
+        "BFV_Size": "600mm",
+        "longitude_dms": "22°16'22.5N",
+        "latitude_dms": "73°11'3.3E",
+        "latitude": 22.273203736699397,
+        "longitude": 73.18454945514661
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18423855066041,
+          22.273249291492245
+        ]
+      },
+      "properties": {
+        "SrNo": 192,
+        "Location": "Outside Of Oht Opp Side Of Tank Gate  -1",
+        "OHT": "Manjalpur",
+        "Line_MOC": "CI",
+        "BFV_SrNo": "21HC324105",
+        "BFV_Size": "600mm",
+        "longitude_dms": "22°16'23.6N",
+        "latitude_dms": "73°11'3.5E",
+        "latitude": 22.273249291492245,
+        "longitude": 73.18423855066041
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.17366635944744,
+          22.272289085067403
+        ]
+      },
+      "properties": {
+        "SrNo": 237,
+        "Location": "Towards Memories Flats",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21JC308144",
+        "BFV_Size": "200mm",
+        "longitude_dms": "22°16'20.3N",
+        "latitude_dms": "73°10'25.4E",
+        "latitude": 22.272289085067403,
+        "longitude": 73.17366635944744
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.17335816545317,
+          22.265819921614018
+        ]
+      },
+      "properties": {
+        "SrNo": 239,
+        "Location": "Towards Narayan Farm",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21MC310308",
+        "BFV_Size": "250mm",
+        "longitude_dms": "22°15'57.2N",
+        "latitude_dms": "73°10'24.3E",
+        "latitude": 22.265819921614018,
+        "longitude": 73.17335816545317
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18819994826615,
+          22.27516194087907
+        ]
+      },
+      "properties": {
+        "SrNo": 258,
+        "Location": "Towards Suvarna Ganga Society 300Mm",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21EC312005",
+        "BFV_Size": "300mm",
+        "longitude_dms": "22°16'30.5N",
+        "latitude_dms": "73°11'17.5E",
+        "latitude": 22.27516194087907,
+        "longitude": 73.18819994826615
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18516951260042,
+          22.27325239045788
+        ]
+      },
+      "properties": {
+        "SrNo": 265,
+        "Location": "Towards Vrajdham Residency",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21JC310128",
+        "BFV_Size": "250mm",
+        "longitude_dms": "22°16'23.4N",
+        "latitude_dms": "73°11'6.1E",
+        "latitude": 22.27325239045788,
+        "longitude": 73.18516951260042
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18423354514613,
+          22.277771911403235
+        ]
+      },
+      "properties": {
+        "SrNo": 267,
+        "Location": "Towards Yogeshwar Park",
+        "OHT": "Manjalpur",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21JC310125",
+        "BFV_Size": "250mm",
+        "longitude_dms": "22°16'39.9N",
+        "latitude_dms": "73°11'3.3E",
+        "latitude": 22.277771911403235,
+        "longitude": 73.18423354514613
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18272680476956,
+          22.273228082238468
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "NULLLg .Perty Plot Corner.(Toward Sai Crossing)",
+        "OHT": "Manjalpur\n",
+        "Line_MOC": "CI\n",
+        "BFV_SrNo": "22DC310916\n",
+        "BFV_Size": "250mm\n",
+        "longitude_dms": null,
+        "latitude_dms": null,
+        "latitude": 22.273228082238468,
+        "longitude": 73.18272680476956
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18226688176185,
+          22.27335571021581
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Opp Ganesh hall,Darbar Chokdi",
+        "OHT": "Manjalpur\n",
+        "Line_MOC": "CI\n",
+        "BFV_SrNo": "21MC312310\n",
+        "BFV_Size": "300mm\n",
+        "longitude_dms": null,
+        "latitude_dms": null,
+        "latitude": 22.27335571021581,
+        "longitude": 73.18226688176185
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18301622232552,
+          22.276160367436137
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Opposite side sainath mandir",
+        "OHT": "Manjalpur",
+        "Line_MOC": "CI",
+        "BFV_SrNo": "22MS310005",
+        "BFV_Size": "250mm",
+        "longitude_dms": null,
+        "latitude_dms": null,
+        "latitude": 22.276160367436137,
+        "longitude": 73.18301622232552
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1856284809208,
+          22.27038724653006
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Near Kailash Society",
+        "OHT": "Manjalpur\n",
+        "Line_MOC": "DI\n",
+        "BFV_SrNo": "21HC308140\n",
+        "BFV_Size": "200mm\n",
+        "longitude_dms": null,
+        "latitude_dms": null,
+        "latitude": 22.27038724653006,
+        "longitude": 73.1856284809208
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1877263809273,
+          22.273079649947253
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Near Nayara petrol pump opp Eva mall gate",
+        "OHT": "Manjalpur\n",
+        "Line_MOC": "DI\n",
+        "BFV_SrNo": "22AC318104\n",
+        "BFV_Size": "450mm\n",
+        "longitude_dms": null,
+        "latitude_dms": null,
+        "latitude": 22.273079649947253,
+        "longitude": 73.1877263809273
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1865185326123,
+          22.277864489505408
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Sr no 58. Opposite ICE point store \n",
+        "OHT": "Manjalpur\n",
+        "Line_MOC": "CI\n",
+        "BFV_SrNo": "22DC310913\n",
+        "BFV_Size": "250mm\n",
+        "longitude_dms": null,
+        "latitude_dms": null,
+        "latitude": 22.277864489505408,
+        "longitude": 73.1865185326123
+      }
+    }
+  ]
+}

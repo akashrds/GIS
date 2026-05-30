@@ -1,0 +1,101 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21735988207993,
+          22.33711389066984
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "BFV_DO",
+        "latitude": 22.33711389066984,
+        "longitude": 73.21735988207993
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22419316594492,
+          22.321927729041857
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "BFV",
+        "latitude": 22.321927729041857,
+        "longitude": 73.22419316594492
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22422897848449,
+          22.32188239474146
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "BFV",
+        "latitude": 22.32188239474146,
+        "longitude": 73.22422897848449
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21406476193752,
+          22.327518459041585
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "BFV",
+        "latitude": 22.327518459041585,
+        "longitude": 73.21406476193752
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22076831124564,
+          22.319301572906202
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "BFV",
+        "latitude": 22.319301572906202,
+        "longitude": 73.22076831124564
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21661866575347,
+          22.320370772622
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "BFV",
+        "latitude": 22.320370772622,
+        "longitude": 73.21661866575347
+      }
+    }
+  ]
+}

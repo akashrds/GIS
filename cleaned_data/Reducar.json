@@ -1,0 +1,101 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21976671856467,
+          22.321698667711047
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "Reduceer 600x350mm",
+        "latitude": 22.321698667711047,
+        "longitude": 73.21976671856467
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21778869295835,
+          22.325833293014572
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "reduceer 600x500mm",
+        "latitude": 22.325833293014572,
+        "longitude": 73.21778869295835
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21747557370638,
+          22.337697928031453
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "Reduceer 400x200mm",
+        "latitude": 22.337697928031453,
+        "longitude": 73.21747557370638
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21906404184665,
+          22.335560436907045
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "Expander 150x200mm",
+        "latitude": 22.335560436907045,
+        "longitude": 73.21906404184665
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22859897081845,
+          22.32498299640314
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "Reduceer 300x150mm",
+        "latitude": 22.32498299640314,
+        "longitude": 73.22859897081845
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21662272185223,
+          22.321554563009318
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "Reduceer 350x150mm",
+        "latitude": 22.321554563009318,
+        "longitude": 73.21662272185223
+      }
+    }
+  ]
+}

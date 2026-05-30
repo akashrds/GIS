@@ -1,0 +1,194 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21691667,
+          22.31175
+        ]
+      },
+      "properties": {
+        "SrNo": 15,
+        "Location": "Mahadev Society Opposite Dev Store 200Mm",
+        "FM_SrNo": "i21409949",
+        "FM_Size": "200mm",
+        "BFV_SrNo": "21HC308115",
+        "BFV_Size": "200mm",
+        "latitude_dms": "22°18'42.3N",
+        "longitude_dms": "73°13'0.9E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4733,
+        "Make": "KBL",
+        "Product": "Butterfly Valve",
+        "RTU_Id": "",
+        "latitude": 22.31175,
+        "longitude": 73.21691667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21961111,
+          22.30902778
+        ]
+      },
+      "properties": {
+        "SrNo": 19,
+        "Location": "Main Line Toward Kailash Dham & Anjali Park",
+        "FM_SrNo": "",
+        "FM_Size": "",
+        "BFV_SrNo": "21HC308104",
+        "BFV_Size": "200mm",
+        "latitude_dms": "22°18'32.5N",
+        "longitude_dms": "73°13'10.6E",
+        "DLP_Type": "",
+        "DLP_SrNo": null,
+        "Make": "KBL",
+        "Product": "Butterfly Valve",
+        "RTU_Id": "",
+        "latitude": 22.30902778,
+        "longitude": 73.21961111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22022222,
+          22.30969444
+        ]
+      },
+      "properties": {
+        "SrNo": 20,
+        "Location": "Main Line Toward Paras Nagar. Near Govind Travel",
+        "FM_SrNo": "i21407631",
+        "FM_Size": "300mm",
+        "BFV_SrNo": "21HC312134",
+        "BFV_Size": "300mm",
+        "latitude_dms": "22°18'34.9N",
+        "longitude_dms": "73°13'12.8E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4753,
+        "Make": "KBL",
+        "Product": "Butterfly Valve",
+        "RTU_Id": "",
+        "latitude": 22.30969444,
+        "longitude": 73.22022222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21672222,
+          22.31172222
+        ]
+      },
+      "properties": {
+        "SrNo": 22,
+        "Location": "Near Warasiya Grounda",
+        "FM_SrNo": "I21401436",
+        "FM_Size": "300mm",
+        "BFV_SrNo": "21HC312133",
+        "BFV_Size": "300mm",
+        "latitude_dms": "22°18'42.2N",
+        "longitude_dms": "73°13'0.2E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4679,
+        "Make": "KBL",
+        "Product": "Butterfly Valve",
+        "RTU_Id": "",
+        "latitude": 22.31172222,
+        "longitude": 73.21672222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21683333,
+          22.31169444
+        ]
+      },
+      "properties": {
+        "SrNo": 23,
+        "Location": "Opposite Dev Store, Mahadev Nagar",
+        "FM_SrNo": "i21401432",
+        "FM_Size": "300mm",
+        "BFV_SrNo": "21HC312128",
+        "BFV_Size": "300mm",
+        "latitude_dms": "22°18'42.1N",
+        "longitude_dms": "73°13'0.6E",
+        "DLP_Type": "2DL",
+        "DLP_SrNo": 4679,
+        "Make": "KBL",
+        "Product": "Butterfly Valve",
+        "RTU_Id": "",
+        "latitude": 22.31169444,
+        "longitude": 73.21683333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21813889,
+          22.31166667
+        ]
+      },
+      "properties": {
+        "SrNo": 50,
+        "Location": "Toward Dharam Dwar",
+        "FM_SrNo": "i21409964",
+        "FM_Size": "250mm",
+        "BFV_SrNo": "21LC310444",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°18'42.0N",
+        "longitude_dms": "73°13'5.3E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4754,
+        "Make": "KBL",
+        "Product": "Butterfly Valve",
+        "RTU_Id": "",
+        "latitude": 22.31166667,
+        "longitude": 73.21813889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21841667,
+          22.30922222
+        ]
+      },
+      "properties": {
+        "SrNo": 55,
+        "Location": "Toward Swami Dharam Prakash Road Behind Satram Dharamshala",
+        "FM_SrNo": "i21409873",
+        "FM_Size": "250mm",
+        "BFV_SrNo": "21LC310458",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°18'33.2N",
+        "longitude_dms": "73°13'6.3E",
+        "DLP_Type": "1DL",
+        "DLP_SrNo": 4982,
+        "Make": "KBL",
+        "Product": "Butterfly Valve",
+        "RTU_Id": "",
+        "latitude": 22.30922222,
+        "longitude": 73.21841667
+      }
+    }
+  ]
+}

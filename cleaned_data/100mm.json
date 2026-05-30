@@ -1,0 +1,1061 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21215815,
+            22.32753837
+          ],
+          [
+            73.21238694,
+            22.32798359
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.2150965,
+            22.335808
+          ],
+          [
+            73.21509177,
+            22.33570654
+          ],
+          [
+            73.2149663,
+            22.33564181
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.2149666,
+            22.33564237
+          ],
+          [
+            73.21495182,
+            22.33541415
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21589426,
+            22.33595676
+          ],
+          [
+            73.21610017,
+            22.33559964
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.216105,
+            22.33611597
+          ],
+          [
+            73.21631896,
+            22.33572314
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21741684,
+            22.33517403
+          ],
+          [
+            73.21752335,
+            22.33511365
+          ],
+          [
+            73.21759722,
+            22.33488642
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21743918,
+            22.33522011
+          ],
+          [
+            73.21778103,
+            22.33514066
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21745807,
+            22.33528049
+          ],
+          [
+            73.21786865,
+            22.33527255
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21804696,
+            22.33777094
+          ],
+          [
+            73.21803392,
+            22.33747129
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21885395,
+            22.33760574
+          ],
+          [
+            73.21881047,
+            22.33711236
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21973522,
+            22.33718744
+          ],
+          [
+            73.21959028,
+            22.33660289
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21993525,
+            22.33711772
+          ],
+          [
+            73.21990916,
+            22.33645274
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22024543,
+            22.33705069
+          ],
+          [
+            73.22023674,
+            22.33648223
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.2205555,
+            22.33673764
+          ],
+          [
+            73.22110629,
+            22.33686098
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22056709,
+            22.33647754
+          ],
+          [
+            73.22121355,
+            22.33659284
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22061347,
+            22.33623085
+          ],
+          [
+            73.22163969,
+            22.33643732
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22065116,
+            22.33599757
+          ],
+          [
+            73.22165709,
+            22.33616918
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22146058,
+            22.32044125
+          ],
+          [
+            73.22170263,
+            22.32073845
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.2209469,
+            22.32080208
+          ],
+          [
+            73.22051505,
+            22.32020285
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22116282,
+            22.32064905
+          ],
+          [
+            73.22077451,
+            22.32010619
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22060391,
+            22.321039
+          ],
+          [
+            73.22091735,
+            22.32139902
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22317426,
+            22.32226645
+          ],
+          [
+            73.22289869,
+            22.32193905
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21954685,
+            22.32178432
+          ],
+          [
+            73.21919031,
+            22.32135664
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21814896,
+            22.32283722
+          ],
+          [
+            73.21794688,
+            22.32258484
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21859505,
+            22.32252188
+          ],
+          [
+            73.21875079,
+            22.3227185
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21899468,
+            22.32223012
+          ],
+          [
+            73.21920037,
+            22.32246752
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21920086,
+            22.32246752
+          ],
+          [
+            73.21947463,
+            22.32275746
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22472214,
+            22.32140657
+          ],
+          [
+            73.22391113,
+            22.32075418
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22512129,
+            22.32265599
+          ],
+          [
+            73.22461979,
+            22.32329931
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21406328,
+            22.32655774
+          ],
+          [
+            73.21422038,
+            22.32695776
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21705974,
+            22.32034266
+          ],
+          [
+            73.21705974,
+            22.32006834
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21652923,
+            22.32118703
+          ],
+          [
+            73.21686283,
+            22.32115764
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21875033,
+            22.32271724
+          ],
+          [
+            73.21904074,
+            22.32308301
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21943517,
+            22.32094571
+          ],
+          [
+            73.21921029,
+            22.32067844
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.2134652,
+            22.32476031
+          ],
+          [
+            73.21341941,
+            22.32456296
+          ],
+          [
+            73.21340601,
+            22.32443949
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.20993147,
+            22.33590892
+          ],
+          [
+            73.20998236,
+            22.33575005
+          ],
+          [
+            73.20979788,
+            22.33534698
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21032906,
+            22.33589127
+          ],
+          [
+            73.21007142,
+            22.33536169
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21101291,
+            22.33585891
+          ],
+          [
+            73.21102564,
+            22.33454085
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22059006,
+            22.33589568
+          ],
+          [
+            73.22036105,
+            22.33616488
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22022746,
+            22.33582066
+          ],
+          [
+            73.22022905,
+            22.33625608
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21990938,
+            22.33575446
+          ],
+          [
+            73.2200064,
+            22.33616488
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21707623,
+            22.33446466
+          ],
+          [
+            73.21730312,
+            22.33440288
+          ],
+          [
+            73.2174261,
+            22.33440778
+          ],
+          [
+            73.21751516,
+            22.33445093
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21656837,
+            22.33360752
+          ],
+          [
+            73.21700095,
+            22.33338981
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21750138,
+            22.33645351
+          ],
+          [
+            73.2170423,
+            22.3364741
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21665458,
+            22.33590193
+          ],
+          [
+            73.21734321,
+            22.33574895
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22207903,
+            22.32321733
+          ],
+          [
+            73.22222853,
+            22.32336151
+          ],
+          [
+            73.2223319,
+            22.32338652
+          ],
+          [
+            73.22242732,
+            22.32357189
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.2225625,
+            22.32289073
+          ],
+          [
+            73.22282173,
+            22.32315996
+          ],
+          [
+            73.22300303,
+            22.32326588
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22289489,
+            22.32267006
+          ],
+          [
+            73.22314934,
+            22.32295399
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22597541,
+            22.32332473
+          ],
+          [
+            73.22534881,
+            22.32415447
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22451745,
+            22.32155159
+          ],
+          [
+            73.22357755,
+            22.32072331
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22888678,
+            22.3235024
+          ],
+          [
+            73.22915078,
+            22.32279918
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "100mm"
+      }
+    }
+  ]
+}

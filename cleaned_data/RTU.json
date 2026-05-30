@@ -1,0 +1,107 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1843812606442,
+          22.272779441089398
+        ]
+      },
+      "properties": {
+        "id": null,
+        "RTU_Type": "1RTU",
+        "RTU_No": "4914",
+        "latitude": 22.272779441089398,
+        "longitude": 73.1843812606442
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1843921294728,
+          22.27327759573338
+        ]
+      },
+      "properties": {
+        "id": null,
+        "RTU_Type": "2RTU",
+        "RTU_No": "4911",
+        "latitude": 22.27327759573338,
+        "longitude": 73.1843921294728
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18282657009338,
+          22.273064186223305
+        ]
+      },
+      "properties": {
+        "id": null,
+        "RTU_Type": "2RTU",
+        "RTU_No": "4913",
+        "latitude": 22.273064186223305,
+        "longitude": 73.18282657009338
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18229874612229,
+          22.27360975224017
+        ]
+      },
+      "properties": {
+        "id": null,
+        "RTU_Type": "1RTU",
+        "RTU_No": "4912",
+        "latitude": 22.27360975224017,
+        "longitude": 73.18229874612229
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18277873344833,
+          22.274025786589956
+        ]
+      },
+      "properties": {
+        "id": null,
+        "RTU_Type": "2RTU",
+        "RTU_No": "6425",
+        "latitude": 22.274025786589956,
+        "longitude": 73.18277873344833
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18793228820915,
+          22.27309830597614
+        ]
+      },
+      "properties": {
+        "id": null,
+        "RTU_Type": "1RTU",
+        "RTU_No": "6428",
+        "latitude": 22.27309830597614,
+        "longitude": 73.18793228820915
+      }
+    }
+  ]
+}

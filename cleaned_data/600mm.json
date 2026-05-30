@@ -1,0 +1,225 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21988422,
+            22.32183317
+          ],
+          [
+            73.21975392,
+            22.32168336
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "600mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21975389,
+            22.32168336
+          ],
+          [
+            73.22005822,
+            22.32146736
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "600mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22005822,
+            22.32146736
+          ],
+          [
+            73.22009646,
+            22.32149903
+          ],
+          [
+            73.22021898,
+            22.32162291
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "600mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22021898,
+            22.32162291
+          ],
+          [
+            73.22039821,
+            22.32190168
+          ],
+          [
+            73.22051873,
+            22.32212558
+          ],
+          [
+            73.220583,
+            22.32225657
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "600mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22058219,
+            22.32225697
+          ],
+          [
+            73.22068262,
+            22.32246415
+          ],
+          [
+            73.22076699,
+            22.32270012
+          ],
+          [
+            73.22081318,
+            22.32282833
+          ],
+          [
+            73.22085336,
+            22.32298626
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "600mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22085336,
+            22.32298626
+          ],
+          [
+            73.22096684,
+            22.32341455
+          ],
+          [
+            73.22103413,
+            22.32367723
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "600mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22103413,
+            22.32367724
+          ],
+          [
+            73.22093244,
+            22.32374505
+          ],
+          [
+            73.22049055,
+            22.32401075
+          ],
+          [
+            73.22027463,
+            22.32415104
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "600mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22027161,
+            22.32415754
+          ],
+          [
+            73.21871696,
+            22.32512001
+          ],
+          [
+            73.21816954,
+            22.32543309
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "600mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21816954,
+            22.32543309
+          ],
+          [
+            73.21777937,
+            22.32583443
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "600mm"
+      }
+    }
+  ]
+}

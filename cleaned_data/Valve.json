@@ -1,0 +1,181 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21301722198609,
+          22.324948886711226
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "NC valve",
+        "latitude": 22.324948886711226,
+        "longitude": 73.21301722198609
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22340373092625,
+          22.322046481435173
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "DO_ Valve",
+        "latitude": 22.322046481435173,
+        "longitude": 73.22340373092625
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22347968422636,
+          22.322025816246477
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "DO_ Valve",
+        "latitude": 22.322025816246477,
+        "longitude": 73.22347968422636
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22357760441226,
+          22.322169783664123
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "Controlled Valve",
+        "latitude": 22.322169783664123,
+        "longitude": 73.22357760441226
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21346501821647,
+          22.326761680848602
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "NC Valve",
+        "latitude": 22.326761680848602,
+        "longitude": 73.21346501821647
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21326247608287,
+          22.325984693904665
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "NC Valve",
+        "latitude": 22.325984693904665,
+        "longitude": 73.21326247608287
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21115514432529,
+          22.327657139157953
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "NC Valve",
+        "latitude": 22.327657139157953,
+        "longitude": 73.21115514432529
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21643240940168,
+          22.319970992370614
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "NC Valve",
+        "latitude": 22.319970992370614,
+        "longitude": 73.21643240940168
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21820256911104,
+          22.31897047269429
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "NC Valve",
+        "latitude": 22.31897047269429,
+        "longitude": 73.21820256911104
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21754557927015,
+          22.319242943186325
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "NC Valve",
+        "latitude": 22.319242943186325,
+        "longitude": 73.21754557927015
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2237091950856,
+          22.321815818537086
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "200mm Tapping from Gravity Feeder Line",
+        "latitude": 22.321815818537086,
+        "longitude": 73.2237091950856
+      }
+    }
+  ]
+}

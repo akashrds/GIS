@@ -1,0 +1,21 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21971960905667,
+          22.321721393680814
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "FM 350mm",
+        "latitude": 22.321721393680814,
+        "longitude": 73.21971960905667
+      }
+    }
+  ]
+}

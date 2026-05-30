@@ -1,0 +1,107 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2147255934074,
+          22.308819361239756
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "BFV",
+        "Aa": 73,
+        "latitude": 22.308819361239756,
+        "longitude": 73.2147255934074
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22021695753973,
+          22.30959367660832
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "BFV",
+        "Aa": 73,
+        "latitude": 22.30959367660832,
+        "longitude": 73.22021695753973
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2167294426266,
+          22.31163991992803
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "BFV",
+        "Aa": 73,
+        "latitude": 22.31163991992803,
+        "longitude": 73.2167294426266
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21035774811186,
+          22.30762877986753
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "BFV",
+        "Aa": 73,
+        "latitude": 22.30762877986753,
+        "longitude": 73.21035774811186
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21043746835298,
+          22.307583521776955
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "BFV",
+        "Aa": 73,
+        "latitude": 22.307583521776955,
+        "longitude": 73.21043746835298
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21658906264084,
+          22.311637834190897
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "BFV",
+        "Aa": 73,
+        "latitude": 22.311637834190897,
+        "longitude": 73.21658906264084
+      }
+    }
+  ]
+}

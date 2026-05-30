@@ -1,0 +1,480 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1892965637086,
+          22.23909823388224
+        ]
+      },
+      "properties": {
+        "SrNo": 8,
+        "Location": "Icchapurti Ganpati Mandir",
+        "OHT": "Jambua",
+        "BFV_SrNo": "21J0308128",
+        "BFV_Size": "BFV 200mm",
+        "latitude": 22.23909823388224,
+        "longitude": 73.1892965637086
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1868016292323,
+          22.225328865772983
+        ]
+      },
+      "properties": {
+        "SrNo": 13,
+        "Location": "Main Line Near Abhi Motors",
+        "OHT": "Jambua",
+        "BFV_SrNo": "21HC312103",
+        "BFV_Size": "BFV 300mm",
+        "latitude": 22.225328865772983,
+        "longitude": 73.1868016292323
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1893596605084,
+          22.22800228050562
+        ]
+      },
+      "properties": {
+        "SrNo": 15,
+        "Location": "Main Line Near Jambua Oht 500Mm",
+        "OHT": "Jambua",
+        "BFV_SrNo": "21MC320303",
+        "BFV_Size": "BFV 500mm",
+        "latitude": 22.22800228050562,
+        "longitude": 73.1893596605084
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1872232263391,
+          22.227034273863747
+        ]
+      },
+      "properties": {
+        "SrNo": 16,
+        "Location": "Main Line Near Jambua Police Check Post",
+        "OHT": "Jambua",
+        "BFV_SrNo": "21HC324101",
+        "BFV_Size": "BFV 600mm",
+        "latitude": 22.227034273863747,
+        "longitude": 73.1872232263391
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19903020370892,
+          22.24442042171056
+        ]
+      },
+      "properties": {
+        "SrNo": 20,
+        "Location": "Main Line Near Saraswati Township",
+        "OHT": "Jambua",
+        "BFV_SrNo": "21JC308102",
+        "BFV_Size": "BFV 200mm",
+        "latitude": 22.24442042171056,
+        "longitude": 73.19903020370892
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18869476398015,
+          22.23780587997935
+        ]
+      },
+      "properties": {
+        "SrNo": 23,
+        "Location": "Opposite Landmark Office  Maneja Read Light",
+        "OHT": "Jambua",
+        "BFV_SrNo": "21LC310415",
+        "BFV_Size": "BFV 250mm",
+        "latitude": 22.23780587997935,
+        "longitude": 73.18869476398015
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19231251108178,
+          22.239599255314182
+        ]
+      },
+      "properties": {
+        "SrNo": 24,
+        "Location": "Main Line Rafik Chicken Centre",
+        "OHT": "Jambua",
+        "BFV_SrNo": "21HC308108",
+        "BFV_Size": "BFV 200mm",
+        "latitude": 22.239599255314182,
+        "longitude": 73.19231251108178
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18747031584844,
+          22.232093689565687
+        ]
+      },
+      "properties": {
+        "SrNo": 25,
+        "Location": "Main Line Rajput Bhavan",
+        "OHT": "Jambua",
+        "BFV_SrNo": "21HC312124",
+        "BFV_Size": "BFV 300mm",
+        "latitude": 22.232093689565687,
+        "longitude": 73.18747031584844
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18722424892803,
+          22.227299478725698
+        ]
+      },
+      "properties": {
+        "SrNo": 28,
+        "Location": "Main Line Toward Makarpura Road Near Vrajbham Society",
+        "OHT": "Jambua",
+        "BFV_SrNo": "21HC324001",
+        "BFV_Size": "BFV 600mm",
+        "latitude": 22.227299478725698,
+        "longitude": 73.18722424892803
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18810850691585,
+          22.237406038265675
+        ]
+      },
+      "properties": {
+        "SrNo": 29,
+        "Location": "Main Line Vasudev Optic & Maa Ambe Pan House",
+        "OHT": "Jambua",
+        "BFV_SrNo": "21MC310112",
+        "BFV_Size": "BFV 250mm",
+        "latitude": 22.237406038265675,
+        "longitude": 73.18810850691585
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18881135588913,
+          22.23775332332757
+        ]
+      },
+      "properties": {
+        "SrNo": 36,
+        "Location": "Near Landmark Office Maneja Read Light",
+        "OHT": "Jambua",
+        "BFV_SrNo": "21LC310409",
+        "BFV_Size": "BFV 250mm",
+        "latitude": 22.23775332332757,
+        "longitude": 73.18881135588913
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18756485585793,
+          22.218042283589234
+        ]
+      },
+      "properties": {
+        "SrNo": 37,
+        "Location": "Near Mahakali Mandir",
+        "OHT": "Jambua",
+        "BFV_SrNo": "21JC308139",
+        "BFV_Size": "BFV 200mm",
+        "latitude": 22.218042283589234,
+        "longitude": 73.18756485585793
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.17944422272315,
+          22.23610060649205
+        ]
+      },
+      "properties": {
+        "SrNo": 56,
+        "Location": "Opposite Urban Primary Health Hospital",
+        "OHT": "Jambua",
+        "BFV_SrNo": "21HC308132",
+        "BFV_Size": "BFV 200mm",
+        "latitude": 22.23610060649205,
+        "longitude": 73.17944422272315
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18795476430459,
+          22.237515476386925
+        ]
+      },
+      "properties": {
+        "SrNo": 59,
+        "Location": "Main Line Pk Brother'S Line 2",
+        "OHT": "Jambua",
+        "BFV_SrNo": "21LC310413",
+        "BFV_Size": "BFV 250mm",
+        "latitude": 22.237515476386925,
+        "longitude": 73.18795476430459
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18227903342735,
+          22.23678416105288
+        ]
+      },
+      "properties": {
+        "SrNo": 62,
+        "Location": "Sandeep Telecom",
+        "OHT": "Jambua",
+        "BFV_SrNo": "21FC316112",
+        "BFV_Size": "BFV 400mm",
+        "latitude": 22.23678416105288,
+        "longitude": 73.18227903342735
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18568238286927,
+          22.237103857070295
+        ]
+      },
+      "properties": {
+        "SrNo": 67,
+        "Location": "Schaeffler India Limited",
+        "OHT": "Jambua",
+        "BFV_SrNo": "21HC308110",
+        "BFV_Size": "BFV 200mm",
+        "latitude": 22.237103857070295,
+        "longitude": 73.18568238286927
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18838228622054,
+          22.24048807388159
+        ]
+      },
+      "properties": {
+        "SrNo": 69,
+        "Location": "Sanjay Auto Garage",
+        "OHT": "Jambua",
+        "BFV_SrNo": "21J0308111",
+        "BFV_Size": "BFV 200mm",
+        "latitude": 22.24048807388159,
+        "longitude": 73.18838228622054
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18691550499307,
+          22.217788454014485
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Towards vankar vas\n",
+        "OHT": "Jambua",
+        "BFV_SrNo": "22LC310225\n",
+        "BFV_Size": "BFV 250mm",
+        "latitude": 22.217788454014485,
+        "longitude": 73.18691550499307
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1930656168022,
+          22.21057976193654
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Towards Sundar pura\n",
+        "OHT": "Jambua",
+        "BFV_SrNo": "22LC310205\n",
+        "BFV_Size": "BFV 250mm",
+        "latitude": 22.21057976193654,
+        "longitude": 73.1930656168022
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18733164386323,
+          22.227248873307897
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Near shiv mandir \n",
+        "OHT": "Jambua",
+        "BFV_SrNo": "22AC318103\n",
+        "BFV_Size": "BFV 450mm",
+        "latitude": 22.227248873307897,
+        "longitude": 73.18733164386323
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18884792051541,
+          22.235330437972998
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Opposite Hdfc Bank Line-1\n",
+        "OHT": "Jambua",
+        "BFV_SrNo": "22RC324002\n",
+        "BFV_Size": "BFV 600mm",
+        "latitude": 22.235330437972998,
+        "longitude": 73.18884792051541
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.18856368784336,
+          22.23750217834092
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Near pk brothers near maneja crossing\n",
+        "OHT": "Jambua",
+        "BFV_SrNo": "23JC320502\n",
+        "BFV_Size": "BFV 500mm",
+        "latitude": 22.23750217834092,
+        "longitude": 73.18856368784336
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2006229750346,
+          22.240158721549285
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Near Sai darshan society shiv pan corner\n",
+        "OHT": "Jambua",
+        "BFV_SrNo": "22EC312701\n",
+        "BFV_Size": "BFV 300mm",
+        "latitude": 22.240158721549285,
+        "longitude": 73.2006229750346
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1871996855921,
+          22.226972816757968
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Jambuva checkpost\n",
+        "OHT": "Jambua",
+        "BFV_SrNo": "22LC310222",
+        "BFV_Size": "BFV 250mm",
+        "latitude": 22.226972816757968,
+        "longitude": 73.1871996855921
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1875072249208,
+          22.228467826712276
+        ]
+      },
+      "properties": {
+        "SrNo": null,
+        "Location": "Shiv mandir jambua\n",
+        "OHT": "Jambua",
+        "BFV_SrNo": "21MC310120\n",
+        "BFV_Size": "BFV 250mm",
+        "latitude": 22.228467826712276,
+        "longitude": 73.1875072249208
+      }
+    }
+  ]
+}

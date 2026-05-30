@@ -1,0 +1,21 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21992263940498,
+          22.321945961272693
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "sump & booster",
+        "latitude": 22.321945961272693,
+        "longitude": 73.21992263940498
+      }
+    }
+  ]
+}

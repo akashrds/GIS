@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GeoJSON Data Viewer</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                    colors: { primary: '#3b82f6' }
+                }
+            }
+        }
+    </script>
+    
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    
+    <style>
+        .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: transparent; border-radius: 10px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+
+        .leaflet-popup-content-wrapper { border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.15); padding-bottom: 4px; }
+        .leaflet-popup-content { font-family: 'Inter', sans-serif; margin: 16px; margin-bottom: 12px; }
+        
+        .popup-table { width: 100%; border-collapse: collapse; font-size: 0.8rem; margin-top: 8px; }
+        .popup-table th, .popup-table td { padding: 6px 8px; border-bottom: 1px solid #f3f4f6; }
+        .popup-table tr:last-child th, .popup-table tr:last-child td { border-bottom: none; }
+        .popup-table th { color: #64748b; font-weight: 500; text-align: left; width: 40%; }
+        .popup-table td { color: #0f172a; font-weight: 600; }
+        .popup-title { font-size: 0.95rem; font-weight: 700; color: #0f172a; border-bottom: 2px solid #3b82f6; padding-bottom: 4px; display: inline-block; margin-bottom: 8px; }
+        input[type="checkbox"] { accent-color: #3b82f6; }
+
+        /* Custom overrides to make Leaflet Tooltips and Markers look like UI widgets on the map */
+        .custom-energy-tooltip {
+            background: transparent !important; border: none !important; box-shadow: none !important; padding: 0 !important; opacity: 1 !important; font-family: 'Inter', sans-serif;
+        }
+        .custom-energy-tooltip::before, .custom-energy-tooltip::after { display: none !important; }
+        .custom-energy-marker { background: transparent !important; border: none !important; }
+    </style>
+</head>
+<body class="h-screen w-screen overflow-hidden bg-slate-50 text-slate-800 flex flex-col">
+
+    <div class="bg-white/95 backdrop-blur-md shadow-sm border-b border-slate-200 z-[2000] flex shrink-0 relative">
+        <div class="flex items-center justify-between w-full p-4">
+            <div class="flex items-center gap-3">
+                <h1 class="text-xl font-bold text-slate-900 tracking-tight">GeoJSON Viewer</h1>
+            </div>
+            
+            <div class="flex items-center gap-3">
+                <div class="relative hidden sm:block">
+                    <select id="basemap-selector" class="appearance-none bg-slate-50 border border-slate-200 text-slate-700 py-2 pl-3 pr-8 rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-primary/50 text-sm font-medium cursor-pointer">
+                        <option value="voyager">Light Map</option>
+                        <option value="osm">Standard Map</option>
+                        <option value="esri_sat">Satellite View</option>
+                        <option value="carto_dark">Dark Map</option>
+                    </select>
+                    <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-slate-500">
+                        <svg class="fill-current h-4 w-4" viewBox="0 0 20 20"><path d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z"/></svg>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <button id="dropdown-toggle" class="flex items-center gap-2 px-4 py-2 bg-white border border-slate-200 rounded-lg shadow-sm hover:bg-slate-50 focus:outline-none">
+                        <span class="font-medium text-sm text-slate-700 hidden sm:inline">Layers</span>
+                        <span id="layer-count" class="bg-primary text-white text-xs font-bold px-2 py-0.5 rounded-full">0</span>
+                    </button>
+                    
+                    <div id="dropdown-menu" class="hidden absolute right-0 mt-2 w-80 max-w-[90vw] bg-white border border-slate-200 rounded-xl shadow-xl flex flex-col overflow-hidden">
+                        <div class="p-3 border-b border-slate-100 bg-slate-50 flex flex-col gap-3">
+                            <input type="text" id="layer-search" class="w-full px-3 py-2 text-sm border border-slate-300 rounded-lg focus:outline-none focus:border-primary" placeholder="Search layers..." />
+                            <div class="flex gap-2 w-full">
+                                <button id="btn-show-all" class="flex-1 px-3 py-1.5 text-xs font-medium text-slate-700 bg-white border border-slate-300 rounded shadow-sm hover:bg-slate-100 transition-colors">Select All</button>
+                                <button id="btn-hide-all" class="flex-1 px-3 py-1.5 text-xs font-medium text-slate-700 bg-white border border-slate-300 rounded shadow-sm hover:bg-slate-100 transition-colors">Deselect All</button>
+                            </div>
+                        </div>
+                        <div id="layer-list" class="flex flex-col overflow-y-auto max-h-[50vh] p-2 custom-scrollbar"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="map" class="flex-grow z-0"></div>
+
+    <div id="loading-overlay" class="fixed inset-0 bg-white/70 backdrop-blur-md z-[3000] flex justify-center items-center transition-opacity duration-500">
+        <div class="bg-white p-8 rounded-2xl shadow-2xl w-11/12 max-w-md flex flex-col">
+            <h2 class="text-2xl font-bold mb-6 text-slate-900 text-center tracking-tight">Loading Map Data</h2>
+            <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden mb-3">
+                <div id="progress-bar" class="h-full bg-primary w-0 transition-all duration-300 ease-out"></div>
+            </div>
+            <p id="loading-status" class="text-sm font-medium text-slate-500 text-center mb-4">Connecting to server...</p>
+            <div id="issue-container" class="overflow-y-auto text-xs max-h-40 mt-2 border-t border-slate-100 pt-4 hidden flex-col gap-1.5 custom-scrollbar"></div>
+            <button id="btn-continue" class="mt-6 w-full bg-slate-900 text-white py-3 rounded-xl font-medium hidden" onclick="closeOverlay()">Continue to Map</button>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+        // === TELEMETRY TARGET MAPPINGS ===
+        // Maps the details string (lowercase) to the specific ThingsBoard Device ID
+        const telemetryDevices = {
+            'sump & booster': '0111cfd0-2e72-11f1-b5d9-a99d31150cc2',
+            'geet gunjan society': '77063aa0-2e59-11f1-b5d9-a99d31150cc2',
+            'govardhan park society 1': 'd5dec4f0-2bfe-11f1-9f17-6f47a17b31e7',
+            'nathiba nagar society 2': '8d032c50-2684-11f1-8e16-3f8a0b64dee7'
+        };
+
+        const dropdownToggle = document.getElementById('dropdown-toggle');
+        const dropdownMenu = document.getElementById('dropdown-menu');
+        dropdownToggle.addEventListener('click', (e) => { e.stopPropagation(); dropdownMenu.classList.toggle('hidden'); });
+        document.addEventListener('click', (e) => { if (!dropdownToggle.contains(e.target) && !dropdownMenu.contains(e.target)) dropdownMenu.classList.add('hidden'); });
+
+        // Map Initialization
+        const map = L.map('map', { preferCanvas: true, zoomControl: false }).setView([22.3072, 73.1812], 12);
+        L.control.zoom({ position: 'bottomright' }).addTo(map);
+
+        const baseMaps = {
+            voyager: L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager_labels_under/{z}/{x}/{y}{r}.png', { maxZoom: 19, attribution: '&copy; CARTO' }),
+            osm: L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, attribution: '&copy; OpenStreetMap' }),
+            esri_sat: L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', { maxZoom: 19, attribution: '&copy; Esri' }),
+            carto_dark: L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', { maxZoom: 19, attribution: '&copy; CARTO' })
+        };
+
+        let currentBaseMap = baseMaps.voyager;
+        currentBaseMap.addTo(map);
+
+        document.getElementById('basemap-selector').addEventListener('change', function(e) {
+            map.removeLayer(currentBaseMap);
+            currentBaseMap = baseMaps[e.target.value];
+            currentBaseMap.addTo(map);
+            currentBaseMap.bringToBack();
+        });
+
+        const colors = ['#e6194b', '#3cb44b', '#ffe119', '#4363d8', '#f58231', '#911eb4', '#46f0f0', '#f032e6', '#bcf60c', '#fabebe', '#008080', '#e6beff', '#9a6324', '#fffac8'];
+        let colorIndex = 0; let mapBounds = L.latLngBounds(); let loadedCount = 0; let totalFiles = 0; let issues = []; const layerRegistry = {};
+
+        function closeOverlay() {
+            const overlay = document.getElementById('loading-overlay');
+            overlay.style.opacity = '0'; setTimeout(() => overlay.classList.add('hidden'), 500);
+        }
+
+        function updateProgress() {
+            const percent = totalFiles === 0 ? 100 : Math.round((loadedCount / totalFiles) * 100);
+            document.getElementById('progress-bar').style.width = percent + '%';
+            document.getElementById('loading-status').innerText = `Processed ${loadedCount} of ${totalFiles} files...`;
+            document.getElementById('layer-count').innerText = Object.keys(layerRegistry).length;
+            if (issues.length > 0) {
+                const container = document.getElementById('issue-container');
+                container.classList.remove('hidden'); container.classList.add('flex');
+                container.innerHTML = issues.join('');
+            }
+        }
+
+        function addLayerToSidebar(file, geoLayer, color) {
+            layerRegistry[file] = geoLayer;
+            const label = document.createElement('label');
+            label.className = 'layer-item flex items-center gap-3 w-full px-3 py-2.5 rounded-lg cursor-pointer hover:bg-slate-100 transition select-none';
+            
+            const checkbox = document.createElement('input');
+            checkbox.type = 'checkbox';
+            checkbox.checked = true;
+            checkbox.value = file;
+            checkbox.className = 'w-4 h-4 rounded text-primary shrink-0 cursor-pointer';
+            checkbox.addEventListener('change', (e) => {
+                if (e.target.checked) map.addLayer(layerRegistry[file]);
+                else map.removeLayer(layerRegistry[file]);
+            });
+
+            const colorDot = document.createElement('span');
+            colorDot.className = 'w-3.5 h-3.5 rounded-full shrink-0 border border-black/10';
+            colorDot.style.backgroundColor = color;
+
+            const textSpan = document.createElement('span');
+            textSpan.className = 'layer-name text-sm font-medium text-slate-700 whitespace-nowrap overflow-hidden text-ellipsis';
+            textSpan.title = file;
+            textSpan.textContent = file.replace('.json', '');
+
+            label.appendChild(checkbox);
+            label.appendChild(colorDot);
+            label.appendChild(textSpan);
+            document.getElementById('layer-list').appendChild(label);
+        }
+
+        document.getElementById('layer-search').addEventListener('input', (e) => {
+            const term = e.target.value.toLowerCase();
+            document.querySelectorAll('.layer-item').forEach(item => {
+                item.style.display = item.querySelector('.layer-name').innerText.toLowerCase().includes(term) ? 'flex' : 'none';
+            });
+        });
+
+        document.getElementById('btn-show-all').addEventListener('click', () => {
+            document.querySelectorAll('.layer-item input').forEach(cb => { if(cb.parentElement.style.display !== 'none' && !cb.checked) cb.click(); });
+        });
+
+        document.getElementById('btn-hide-all').addEventListener('click', () => {
+            document.querySelectorAll('.layer-item input').forEach(cb => { if(cb.parentElement.style.display !== 'none' && cb.checked) cb.click(); });
+        });
+
+        function tryNormalizeToGeoJSON(data) {
+            if (!data) return null;
+            if (data.type === 'FeatureCollection' || data.type === 'Feature') return data;
+            if (Array.isArray(data)) {
+                let features = data.map(item => {
+                    const latKey = Object.keys(item).find(k => /^(lat|latitude|y)$/i.test(k));
+                    const lngKey = Object.keys(item).find(k => /^(lon|lng|longitude|x)$/i.test(k));
+                    if (latKey && lngKey && item[latKey] !== null && item[lngKey] !== null) {
+                        const lat = parseFloat(item[latKey]); const lng = parseFloat(item[lngKey]);
+                        if (!isNaN(lat) && !isNaN(lng) && lat >= -90 && lat <= 90 && lng >= -180 && lng <= 180) {
+                            return { type: "Feature", geometry: { type: "Point", coordinates: [lng, lat] }, properties: item };
+                        }
+                    } return null;
+                }).filter(f => f !== null);
+                if (features.length > 0) return { type: "FeatureCollection", features: features, _wasAutoConverted: true };
+            }
+            return null;
+        }
+
+        // Fetch Pipeline
+        fetch('/api/files')
+            .then(response => response.json())
+            .then(files => {
+                totalFiles = files.length;
+                if(totalFiles === 0) {
+                    document.getElementById('loading-status').innerText = 'No .json files found in cleaned_data folder.';
+                    return;
+                }
+                updateProgress();
+
+                const loadPromises = files.map(file => fetch('/api/data/' + encodeURIComponent(file))
+                    .then(async res => { if(!res.ok) throw new Error("HTTP " + res.status); return JSON.parse(await res.text()); })
+                    .then(rawData => {
+                        const geojsonData = tryNormalizeToGeoJSON(rawData);
+                        if (!geojsonData) throw new Error("No lat/lon coordinates found");
+                        if (geojsonData.features.length === 0) throw new Error("Empty data points");
+
+                        const currentColor = colors[colorIndex % colors.length]; colorIndex++;
+
+                        const geoLayer = L.geoJSON(geojsonData, {
+                            style: () => ({ color: currentColor, weight: 3, opacity: 0.8 }),
+                            pointToLayer: (feature, latlng) => {
+                                // Robust check: Handles both Delials and Detials spellings
+                                let rawDetails = feature.properties['Delials'] || feature.properties['Detials'] || feature.properties['Details'];
+                                let detailsStr = rawDetails ? String(rawDetails).trim().toLowerCase() : '';
+                                let rawLoc = feature.properties['Location'] || feature.properties['location'];
+                                let displayLocation = rawLoc || rawDetails || "Unknown Location";
+                                
+                                // Check if this location exists in our telemetry Devices map
+                                let targetDeviceId = telemetryDevices[detailsStr];
+                                
+                                if (targetDeviceId) {
+                                    // Loading state for target devices
+                                    let loadingIcon = L.divIcon({
+                                        className: 'custom-energy-marker',
+                                        html: `<div class="bg-[#2563eb] text-white border-[2.5px] border-white shadow-md rounded-lg px-3 py-1.5 flex flex-col items-center justify-center whitespace-nowrap z-[1000]">
+                                                  <span class="font-sans text-[9px] font-extrabold uppercase tracking-wider text-blue-200 mb-1 leading-none">${displayLocation}</span>
+                                                  <div class="flex items-center leading-none">
+                                                      <svg class="animate-spin -ml-1 mr-1.5 h-3 w-3 text-white/90" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"><circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="3"></circle><path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path></svg>
+                                                      <span class="font-sans text-[11px] font-bold tracking-wide">SYNCING</span>
+                                                  </div>
+                                               </div>`,
+                                        iconSize: [null, null],
+                                        iconAnchor: [50, 20]
+                                    });
+                                    return L.marker(latlng, { icon: loadingIcon });
+                                } else {
+                                    // Standard standard point logic
+                                    return L.circleMarker(latlng, { radius: 5, fillColor: currentColor, color: "#fff", weight: 1.5, fillOpacity: 0.85 });
+                                }
+                            },
+                            onEachFeature: (feature, layer) => {
+                                if (feature.properties) {
+                                    let rawDetails = feature.properties['Delials'] || feature.properties['Detials'] || feature.properties['Details'];
+                                    let detailsStr = rawDetails ? String(rawDetails).trim().toLowerCase() : '';
+                                    let rawLoc = feature.properties['Location'] || feature.properties['location'];
+                                    
+                                    // Use raw details string if location isn't specified
+                                    let displayLocation = rawLoc || rawDetails || "Unknown Location";
+
+                                    let targetDeviceId = telemetryDevices[detailsStr];
+                                    
+                                    // Generate standard property table for popup
+                                    let baseContent = `<div class="min-w-[260px]"><span class="popup-title">${file.replace('.json','')}</span><table class="popup-table">`;
+                                    for (const key in feature.properties) {
+                                        if(key !== '_wasAutoConverted') {
+                                            let val = feature.properties[key] || '-';
+                                            let hClass = targetDeviceId && (key === 'Delials' || key === 'Detials' || key === 'Details') ? 'bg-blue-50 text-blue-800' : '';
+                                            baseContent += `<tr class="${hClass}"><th>${key}</th><td class="font-bold">${val}</td></tr>`;
+                                        }
+                                    }
+                                    baseContent += "</table>";
+                                    
+                                    if (targetDeviceId) {
+                                        // POPUP: Added bottom padding & adjusted button to prevent clipping
+                                        let dashUrl = `/${encodeURIComponent(displayLocation)}_detailed_page?device_id=${targetDeviceId}`;
+                                        let popupWithButton = baseContent + `
+                                            <div class="mt-4 pt-4 pb-2 border-t border-slate-200">
+                                                <button onclick="window.location.href='${dashUrl}'" class="w-full bg-primary hover:bg-blue-700 text-white font-bold py-3 px-4 rounded-lg transition-colors shadow-md focus:ring-4 focus:ring-blue-200 text-[13px] uppercase tracking-wider">
+                                                    View Detailed Dashboard
+                                                </button>
+                                            </div></div>`;
+                                        
+                                        layer.bindPopup(popupWithButton);
+
+                                        // MAP LABEL: Perform API fetch to populate the custom blue box marker and hover tooltip
+                                        fetch(`/api/telemetry/${targetDeviceId}`)
+                                            .then(res => res.json())
+                                            .then(data => {
+                                                if(data.error || !data || Object.keys(data).length === 0) throw new Error("No data");
+                                                
+                                                // SAFELY CACHE DATA (Ignores if payload exceeds 5MB browser limit)
+                                                const cacheKey = `telemetry_cache_${targetDeviceId}`;
+                                                try {
+                                                    sessionStorage.setItem(cacheKey, JSON.stringify({ timestamp: Date.now(), data: data }));
+                                                } catch (e) {
+                                                    console.warn("⚠️ Data payload too large for browser cache. Bypassing safely.");
+                                                }
+
+                                                let labelPumpsHtml = '';
+                                                let totalTodayAllPumps = 0;
+                                                const startOfToday = new Date().setHours(0, 0, 0, 0);
+
+                                                let pumpNumbers = new Set();
+                                                for (let k in data) {
+                                                    let match = k.match(/^EM(\d+)_ENERGY$/);
+                                                    if (match) pumpNumbers.add(match[1]);
+                                                }
+
+                                                let sortedPumps = Array.from(pumpNumbers).sort((a, b) => parseInt(a) - parseInt(b));
+
+                                                sortedPumps.forEach(num => {
+                                                    let energyKey = `EM${num}_ENERGY`;
+                                                    let statusKey = `PUMP${num}_STATUS`;
+
+                                                    if (data[energyKey] && data[energyKey].length > 0) {
+                                                        let sArr = data[statusKey] || [];
+                                                        let eArr = data[energyKey] || [];
+                                                        
+                                                        // Optimization: Reverse through array to find difference within today
+                                                        let sIdx = sArr.length - 1;
+                                                        let eIdx = eArr.length - 1;
+
+                                                        let isPumpOn = false;
+                                                        let lastSeenEnergy = null;
+                                                        let todayConsumption = 0;
+
+                                                        while (sIdx >= 0 || eIdx >= 0) {
+                                                            let sTime = sIdx >= 0 ? sArr[sIdx].ts : Infinity;
+                                                            let eTime = eIdx >= 0 ? eArr[eIdx].ts : Infinity;
+
+                                                            if (sTime <= eTime && sIdx >= 0) {
+                                                                let val = sArr[sIdx].value;
+                                                                isPumpOn = (val === 'ON' || val === 'true' || val === '1');
+                                                                sIdx--;
+                                                            } else if (eIdx >= 0) {
+                                                                let currentEnergy = parseFloat(eArr[eIdx].value);
+                                                                let eventTs = eArr[eIdx].ts;
+                                                                
+                                                                if (isPumpOn && lastSeenEnergy !== null) {
+                                                                    let diff = currentEnergy - lastSeenEnergy;
+                                                                    if (diff > 0 && diff < 50000 && eventTs >= startOfToday) {
+                                                                        todayConsumption += diff;
+                                                                    }
+                                                                }
+                                                                lastSeenEnergy = currentEnergy;
+                                                                eIdx--;
+                                                            }
+                                                        }
+
+                                                        totalTodayAllPumps += todayConsumption;
+
+                                                        if (eArr.length >= 2) {
+                                                            labelPumpsHtml += `
+                                                                <div class="flex justify-between items-center gap-6 py-1.5 border-b border-slate-50 last:border-0">
+                                                                    <span class="text-slate-500 font-semibold text-[11px] tracking-wide">PUMP ${num}</span>
+                                                                    <span class="font-sans text-[#16a34a] font-bold text-[12px]">${todayConsumption.toFixed(1)}</span>
+                                                                </div>
+                                                            `;
+                                                        }
+                                                    }
+                                                });
+
+                                                // 1. Exact match marker UI for the map 
+                                                let newIcon = L.divIcon({
+                                                    className: 'custom-energy-marker',
+                                                    html: `<div class="bg-[#2563eb] text-white border-[2.5px] border-white shadow-md rounded-lg px-3 py-1.5 flex flex-col items-center justify-center whitespace-nowrap z-[1000] cursor-pointer hover:bg-blue-700 transition-colors" onclick="window.location.href='${dashUrl}'">
+                                                              <span class="font-sans text-[9px] font-extrabold uppercase tracking-wider text-blue-200 mb-0.5 leading-none">${displayLocation}</span>
+                                                              <div class="flex items-baseline leading-none mt-0.5">
+                                                                  <span class="font-sans text-[14px] font-bold tracking-tight">${totalTodayAllPumps.toFixed(1)}</span>
+                                                                  <span class="ml-1 text-[10px] font-bold tracking-wide text-blue-100">KWH</span>
+                                                              </div>
+                                                           </div>`,
+                                                    iconSize: [null, null],
+                                                    iconAnchor: [50, 20]
+                                                });
+                                                layer.setIcon(newIcon);
+
+                                                // 2. Render Location Name prominently inside Hover Tooltip
+                                                let hoverTooltipHtml = `
+                                                    <div class="bg-white border border-slate-200 shadow-xl rounded-lg p-3 min-w-[170px] pointer-events-none font-sans">
+                                                        <div class="border-b border-slate-100 pb-2 mb-2">
+                                                            <h4 class="text-[11px] font-extrabold text-slate-700 uppercase tracking-widest leading-tight">${displayLocation}</h4>
+                                                        </div>
+                                                        <div class="flex flex-col mb-2">
+                                                            ${labelPumpsHtml}
+                                                        </div>
+                                                        <div class="border-t border-slate-200 pt-2 mt-1 flex justify-between items-center font-bold text-blue-600 text-[13px]">
+                                                            <span class="uppercase tracking-wider text-[10px] text-slate-500">Total Today</span>
+                                                            <span class="font-extrabold">${totalTodayAllPumps.toFixed(1)} <span class="text-[9px] text-slate-400">KWH</span></span>
+                                                        </div>
+                                                    </div>
+                                                `;
+
+                                                layer.bindTooltip(hoverTooltipHtml, {
+                                                    permanent: false,
+                                                    direction: 'top',
+                                                    className: 'custom-energy-tooltip',
+                                                    offset: [0, -10]
+                                                });
+                                            })
+                                            .catch(err => {
+                                                // Fallback error box on the map
+                                                let errorIcon = L.divIcon({
+                                                    className: 'custom-energy-marker',
+                                                    html: `<div class="bg-red-600 text-white border-[2.5px] border-white shadow-md rounded-lg px-3 py-1.5 flex flex-col items-center justify-center whitespace-nowrap z-[1000]">
+                                                              <span class="font-sans text-[9px] font-extrabold uppercase tracking-wider text-red-200 mb-0.5 leading-none">${displayLocation}</span>
+                                                              <span class="text-[11px] font-bold tracking-wider mt-0.5">ERROR</span>
+                                                           </div>`,
+                                                    iconSize: [null, null],
+                                                    iconAnchor: [50, 20]
+                                                });
+                                                layer.setIcon(errorIcon);
+                                            });
+                                    } else {
+                                        // Standard marker with no API logic
+                                        layer.bindPopup(baseContent + `</div>`);
+                                    }
+                                }
+                            }
+                        });
+
+                        geoLayer.addTo(map);
+                        addLayerToSidebar(file, geoLayer, currentColor);
+
+                        const bounds = geoLayer.getBounds();
+                        if (bounds.isValid() && bounds.getSouthWest().lat >= -90) mapBounds.extend(bounds);
+
+                        loadedCount++; updateProgress();
+                    }).catch(err => { loadedCount++; updateProgress(); })
+                );
+
+                Promise.all(loadPromises).then(() => {
+                    if (mapBounds.isValid()) map.fitBounds(mapBounds, { padding: [40, 40], maxZoom: 17 });
+                    document.getElementById('loading-status').innerText = 'Processing complete!';
+                    if(issues.length === 0) setTimeout(closeOverlay, 1000);
+                    else document.getElementById('btn-continue').classList.remove('hidden');
+                });
+            })
+            .catch(err => {
+                document.getElementById('loading-status').innerText = 'Failed to fetch files from server.';
+                document.getElementById('progress-bar').classList.replace('bg-primary', 'bg-red-500');
+            });
+    </script>
+</body>
+</html>

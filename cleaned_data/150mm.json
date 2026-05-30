@@ -1,0 +1,581 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.2113328,
+            22.32764497
+          ],
+          [
+            73.21134636,
+            22.32801495
+          ],
+          [
+            73.21134975,
+            22.32825637
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "150mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21171243,
+            22.32760421
+          ],
+          [
+            73.21188529,
+            22.3279397
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "150mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21188699,
+            22.3279397
+          ],
+          [
+            73.21192936,
+            22.32801808
+          ],
+          [
+            73.21184631,
+            22.32820934
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "150mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21294113,
+            22.32744744
+          ],
+          [
+            73.21310043,
+            22.32788326
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "150mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.20891197,
+            22.33596545
+          ],
+          [
+            73.20892484,
+            22.33518574
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "150mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21136362,
+            22.33584939
+          ],
+          [
+            73.21144567,
+            22.33487624
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "150mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21859595,
+            22.33687429
+          ],
+          [
+            73.21837409,
+            22.33694269
+          ],
+          [
+            73.21794469,
+            22.33706184
+          ],
+          [
+            73.21774192,
+            22.3370464
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "150mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21882739,
+            22.3356864
+          ],
+          [
+            73.21899155,
+            22.33562707
+          ],
+          [
+            73.2190638,
+            22.33556041
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "150mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21932243,
+            22.33546956
+          ],
+          [
+            73.21936157,
+            22.33542733
+          ],
+          [
+            73.2194181,
+            22.33516589
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "150mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21937244,
+            22.33549571
+          ],
+          [
+            73.21916589,
+            22.33575513
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "150mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.2204113,
+            22.32416249
+          ],
+          [
+            73.22033694,
+            22.32421054
+          ],
+          [
+            73.21989116,
+            22.32445873
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "150mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.2198891,
+            22.32446064
+          ],
+          [
+            73.21939586,
+            22.324768
+          ],
+          [
+            73.21887578,
+            22.32508682
+          ],
+          [
+            73.21871687,
+            22.32518609
+          ],
+          [
+            73.21837222,
+            22.32540945
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "150mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21837016,
+            22.32540945
+          ],
+          [
+            73.21790684,
+            22.32566718
+          ],
+          [
+            73.21773451,
+            22.325755
+          ],
+          [
+            73.21763545,
+            22.32580368
+          ],
+          [
+            73.21706378,
+            22.32608813
+          ],
+          [
+            73.21698639,
+            22.32612345
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "150mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21698742,
+            22.32612536
+          ],
+          [
+            73.21633939,
+            22.32639454
+          ],
+          [
+            73.21622279,
+            22.3264394
+          ],
+          [
+            73.21612786,
+            22.32647376
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "150mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22860485,
+            22.32498164
+          ],
+          [
+            73.22895599,
+            22.32519094
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "150mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22895599,
+            22.32519094
+          ],
+          [
+            73.22930273,
+            22.32536626
+          ],
+          [
+            73.22940999,
+            22.32543014
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "150mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.2254073,
+            22.3228807
+          ],
+          [
+            73.2248392,
+            22.32360376
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "150mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22826301,
+            22.32353082
+          ],
+          [
+            73.22775196,
+            22.32339315
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "150mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22775196,
+            22.32339315
+          ],
+          [
+            73.22724825,
+            22.32312308
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "150mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22940987,
+            22.32542979
+          ],
+          [
+            73.23015576,
+            22.32589429
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "150mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21477866,
+            22.32701152
+          ],
+          [
+            73.21482389,
+            22.32733582
+          ],
+          [
+            73.21483332,
+            22.32753982
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "150mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21483332,
+            22.32753955
+          ],
+          [
+            73.21480929,
+            22.32782707
+          ],
+          [
+            73.21481117,
+            22.32785322
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "150mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22724827,
+            22.32312311
+          ],
+          [
+            73.22713638,
+            22.32266859
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "150mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22561667,
+            22.32069195
+          ],
+          [
+            73.22589021,
+            22.32091852
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "150 mm"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22346853,
+            22.32206929
+          ],
+          [
+            73.22306957,
+            22.32233741
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "150mm"
+      }
+    }
+  ]
+}

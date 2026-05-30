@@ -1,0 +1,201 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21690033925617,
+          22.311715451354733
+        ]
+      },
+      "properties": {
+        "SrNo": 15,
+        "Location": "Mahadev Society Opposite Dev Store 200Mm",
+        "OHT": "Warsiya",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21HC308115",
+        "BFV_Size": "200mm",
+        "latitude_dms": "22°18'42.3N",
+        "longitude_dms": "73°13'0.9E",
+        "Product": "Butterfly Valve",
+        "DLP_ID": "",
+        "Remarks": "",
+        "Make": "KBL",
+        "Utilities": "NA",
+        "photo": "1ea3c51e-4d88-49b3-8d96-9c2c4eb239db.jpg",
+        "latitude": 22.311715451354733,
+        "longitude": 73.21690033925617
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21971333639954,
+          22.308894968165905
+        ]
+      },
+      "properties": {
+        "SrNo": 19,
+        "Location": "Main Line Toward Kailash Dham & Anjali Park",
+        "OHT": "Warsiya",
+        "Line_MOC": "",
+        "BFV_SrNo": "21HC308104",
+        "BFV_Size": "200mm",
+        "latitude_dms": "22°18'32.5N",
+        "longitude_dms": "73°13'10.6E",
+        "Product": "Butterfly Valve",
+        "DLP_ID": "",
+        "Remarks": "",
+        "Make": "KBL",
+        "Utilities": "NA",
+        "photo": "726d561e-5b85-4a6f-83b6-e6258a83343d.jpg",
+        "latitude": 22.308894968165905,
+        "longitude": 73.21971333639954
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22029638975503,
+          22.309576638908272
+        ]
+      },
+      "properties": {
+        "SrNo": 20,
+        "Location": "Main Line Toward Paras Nagar. Near Govind Travel",
+        "OHT": "Warsiya",
+        "Line_MOC": "CI",
+        "BFV_SrNo": "21HC312134",
+        "BFV_Size": "300mm",
+        "latitude_dms": "22°18'34.9N",
+        "longitude_dms": "73°13'12.8E",
+        "Product": "Butterfly Valve",
+        "DLP_ID": "",
+        "Remarks": "",
+        "Make": "KBL",
+        "Utilities": "NA",
+        "photo": "06555b07-b7ac-444a-a886-abc3ae03d5f2.jpg",
+        "latitude": 22.309576638908272,
+        "longitude": 73.22029638975503
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21658055364472,
+          22.311637653426413
+        ]
+      },
+      "properties": {
+        "SrNo": 22,
+        "Location": "Near Warasiya Grounda",
+        "OHT": "Warsiya",
+        "Line_MOC": "CI",
+        "BFV_SrNo": "21HC312133",
+        "BFV_Size": "300mm",
+        "latitude_dms": "22°18'42.2N",
+        "longitude_dms": "73°13'0.2E",
+        "Product": "Butterfly Valve",
+        "DLP_ID": "",
+        "Remarks": "",
+        "Make": "KBL",
+        "Utilities": "NA",
+        "photo": "919fea89-6929-40a5-9b65-8c6fb3b537d8.jpg",
+        "latitude": 22.311637653426413,
+        "longitude": 73.21658055364472
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21684953630555,
+          22.31164341434768
+        ]
+      },
+      "properties": {
+        "SrNo": 23,
+        "Location": "Opposite Dev Store, Mahadev Nagar",
+        "OHT": "Warsiya",
+        "Line_MOC": "CI",
+        "BFV_SrNo": "21HC312128",
+        "BFV_Size": "300mm",
+        "latitude_dms": "22°18'42.1N",
+        "longitude_dms": "73°13'0.6E",
+        "Product": "Butterfly Valve",
+        "DLP_ID": "",
+        "Remarks": "",
+        "Make": "KBL",
+        "Utilities": "NA",
+        "photo": "239d598f-8242-4aae-a8eb-c20f813a7270.jpg",
+        "latitude": 22.31164341434768,
+        "longitude": 73.21684953630555
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21812737560458,
+          22.311608026142412
+        ]
+      },
+      "properties": {
+        "SrNo": 50,
+        "Location": "Toward Dharam Dwar",
+        "OHT": "Warsiya",
+        "Line_MOC": "CI",
+        "BFV_SrNo": "21LC310444",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°18'42.0N",
+        "longitude_dms": "73°13'5.3E",
+        "Product": "Butterfly Valve",
+        "DLP_ID": "",
+        "Remarks": "",
+        "Make": "KBL",
+        "Utilities": "NA",
+        "photo": "00546441-5005-4af8-b1e8-92278f68f484.jpg",
+        "latitude": 22.311608026142412,
+        "longitude": 73.21812737560458
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2184596802261,
+          22.309211868898625
+        ]
+      },
+      "properties": {
+        "SrNo": 55,
+        "Location": "Toward Swami Dharam Prakash Road Behind Satram Dharamshala",
+        "OHT": "Warsiya",
+        "Line_MOC": "CI",
+        "BFV_SrNo": "21LC310458",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°18'33.2N",
+        "longitude_dms": "73°13'6.3E",
+        "Product": "Butterfly Valve",
+        "DLP_ID": "",
+        "Remarks": "",
+        "Make": "KBL",
+        "Utilities": "NA",
+        "photo": null,
+        "latitude": 22.309211868898625,
+        "longitude": 73.2184596802261
+      }
+    }
+  ]
+}

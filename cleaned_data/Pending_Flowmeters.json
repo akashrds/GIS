@@ -1,0 +1,556 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22025848225259,
+          22.321594900109133
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Sr_No": 14,
+        "Location": "Sree vijay nagar society",
+        "FM_Size": "150mm",
+        "Sr_No_Size": "14 - 150mm",
+        "latitude": 22.321594900109133,
+        "longitude": 73.22025848225259
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22155189350751,
+          22.319963942831077
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Sr_No": 2,
+        "Location": "Ashish co op housing society\n",
+        "FM_Size": "100mm",
+        "Sr_No_Size": "2 - 100mm",
+        "latitude": 22.319963942831077,
+        "longitude": 73.22155189350751
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22170929625898,
+          22.31984298021748
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Sr_No": 3,
+        "Location": "Nilesh Park\n",
+        "FM_Size": "150mm",
+        "Sr_No_Size": "3 - 150mm",
+        "latitude": 22.31984298021748,
+        "longitude": 73.22170929625898
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22341088917007,
+          22.322003122530734
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Sr_No": 4,
+        "Location": "Toward mataji temple road,  opposite patel super store\n",
+        "FM_Size": "200mm",
+        "Sr_No_Size": "4 - 200mm",
+        "latitude": 22.322003122530734,
+        "longitude": 73.22341088917007
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22342462441098,
+          22.32209879053649
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Sr_No": 10,
+        "Location": "Main line near baroda Gujrat gramin\n",
+        "FM_Size": "150mm",
+        "Sr_No_Size": "10 - 150mm",
+        "latitude": 22.32209879053649,
+        "longitude": 73.22342462441098
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22364717560987,
+          22.3221179978658
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Sr_No": 9,
+        "Location": "Near Om ply, New VIP road\n",
+        "FM_Size": "500mm",
+        "Sr_No_Size": "9 - 500mm",
+        "latitude": 22.3221179978658,
+        "longitude": 73.22364717560987
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.225055016034,
+          22.32274101117768
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Sr_No": 5,
+        "Location": "Vaikunth bunglows 1\n",
+        "FM_Size": "100mm",
+        "Sr_No_Size": "5 - 100mm",
+        "latitude": 22.32274101117768,
+        "longitude": 73.225055016034
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21973107763012,
+          22.32173057470481
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Sr_No": 7,
+        "Location": "Near Airport booster main gate\n",
+        "FM_Size": "350mm",
+        "Sr_No_Size": "7 - 350mm",
+        "latitude": 22.32173057470481,
+        "longitude": 73.21973107763012
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22112266883208,
+          22.323631522254253
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Sr_No": 11,
+        "Location": "Main line near Kanha Aerocity new VIP Road (RTU)\n",
+        "FM_Size": "500mm",
+        "Sr_No_Size": "11 - 500mm",
+        "latitude": 22.323631522254253,
+        "longitude": 73.22112266883208
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22092430335319,
+          22.3237499471628
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Sr_No": 12,
+        "Location": "Main line Opppsite Alankar Marble & granite New VIP Road ( toward Airport circle) (RTU)\n",
+        "FM_Size": "600mm",
+        "Sr_No_Size": "12 - 600mm",
+        "latitude": 22.3237499471628,
+        "longitude": 73.22092430335319
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22094962762802,
+          22.323826344761695
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Sr_No": 13,
+        "Location": "Main line Opppsite Alankar Marble & granite New VIP Road ( toward Airport circle)\n",
+        "FM_Size": "150mm",
+        "Sr_No_Size": "13 - 150mm",
+        "latitude": 22.323826344761695,
+        "longitude": 73.22094962762802
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2281645445022,
+          22.323504294081356
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Sr_No": 6,
+        "Location": "Tapping before krishana vatika society main gate\n",
+        "FM_Size": "150mm",
+        "Sr_No_Size": "6 - 150mm",
+        "latitude": 22.323504294081356,
+        "longitude": 73.2281645445022
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22064088069445,
+          22.321081463691996
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Sr_No": 1,
+        "Location": "Sree vijay nagar society\n",
+        "FM_Size": "100mm",
+        "Sr_No_Size": "1 - 100mm",
+        "latitude": 22.321081463691996,
+        "longitude": 73.22064088069445
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21631118253015,
+          22.32588324065892
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Sr_No": 15,
+        "Location": "Kalpana Nagar-2 behind house no-B-47\n",
+        "FM_Size": "150mm",
+        "Sr_No_Size": "15 - 150mm",
+        "latitude": 22.32588324065892,
+        "longitude": 73.21631118253015
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21478734951324,
+          22.327073838068873
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Sr_No": 17,
+        "Location": "Bharwaad Samaj ( New vip road)\n",
+        "FM_Size": "150mm",
+        "Sr_No_Size": "17 - 150mm",
+        "latitude": 22.327073838068873,
+        "longitude": 73.21478734951324
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21409038678073,
+          22.327197099623678
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Sr_No": 27,
+        "Location": "Airport circle near KGN auto garage (RTU)\n",
+        "FM_Size": "500mm",
+        "Sr_No_Size": "27 - 500mm",
+        "latitude": 22.327197099623678,
+        "longitude": 73.21409038678073
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2140418236222,
+          22.327484677834455
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Sr_No": 20,
+        "Location": "Near Airport circle,  Toward Airport Road\n",
+        "FM_Size": "300mm",
+        "Sr_No_Size": "20 - 300mm",
+        "latitude": 22.327484677834455,
+        "longitude": 73.2140418236222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21397094880747,
+          22.32752942006056
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Sr_No": 19,
+        "Location": "Near Airport circle,  Toward Airport Road\n",
+        "FM_Size": "400mm",
+        "Sr_No_Size": "19 - 400mm",
+        "latitude": 22.32752942006056,
+        "longitude": 73.21397094880747
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21456894694133,
+          22.329376923182842
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Sr_No": 21,
+        "Location": "Airport colony\n",
+        "FM_Size": "200mm",
+        "Sr_No_Size": "21 - 200mm",
+        "latitude": 22.329376923182842,
+        "longitude": 73.21456894694133
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2158965186479,
+          22.332997642890884
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Sr_No": 22,
+        "Location": "Harkashi society\n",
+        "FM_Size": "150mm",
+        "Sr_No_Size": "22 - 150mm",
+        "latitude": 22.332997642890884,
+        "longitude": 73.2158965186479
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21626946800706,
+          22.33312504462755
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Sr_No": 23,
+        "Location": "Main line nearby Airport main gate near sree Ravechi super store\n",
+        "FM_Size": "400mm",
+        "Sr_No_Size": "23 - 400mm",
+        "latitude": 22.33312504462755,
+        "longitude": 73.21626946800706
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21780222389978,
+          22.33705098896084
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Sr_No": 26,
+        "Location": "Opposite laxmi niwas\n",
+        "FM_Size": "150mm",
+        "Sr_No_Size": "26 - 150mm",
+        "latitude": 22.33705098896084,
+        "longitude": 73.21780222389978
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21347934108562,
+          22.32737283839587
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Sr_No": 28,
+        "Location": "Near Airport circle Near house Parisharam\n",
+        "FM_Size": "200mm",
+        "Sr_No_Size": "28 - 200mm",
+        "latitude": 22.32737283839587,
+        "longitude": 73.21347934108562
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21391302139254,
+          22.327549363889652
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Sr_No": 18,
+        "Location": "Near Airport circle,  Toward Airport Road\n",
+        "FM_Size": "400mm",
+        "Sr_No_Size": "18 - 400mm",
+        "latitude": 22.327549363889652,
+        "longitude": 73.21391302139254
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21654278114815,
+          22.32381424281193
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Sr_No": 8,
+        "Location": "Dadashyam society  opposite ashish general store\n",
+        "FM_Size": "150mm",
+        "Sr_No_Size": "8 - 150mm",
+        "latitude": 22.32381424281193,
+        "longitude": 73.21654278114815
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21755581524975,
+          22.324865452705684
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Sr_No": 24,
+        "Location": "Unknown Location\n",
+        "FM_Size": "150mm",
+        "Sr_No_Size": "24 - 150mm",
+        "latitude": 22.324865452705684,
+        "longitude": 73.21755581524975
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21766815716778,
+          22.325123166576017
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Sr_No": 25,
+        "Location": "Unknown Location\n",
+        "FM_Size": "150mm",
+        "Sr_No_Size": "25 - 150mm",
+        "latitude": 22.325123166576017,
+        "longitude": 73.21766815716778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21598349771153,
+          22.3239771771559
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Sr_No": 16,
+        "Location": "Unknown Location\n",
+        "FM_Size": "150mm",
+        "Sr_No_Size": "16 - 150mm",
+        "latitude": 22.3239771771559,
+        "longitude": 73.21598349771153
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22017936380915,
+          22.321342752289805
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Sr_No": 29,
+        "Location": "Near Airport Bosster Opp Nari Adalata",
+        "FM_Size": "200mm",
+        "Sr_No_Size": "29 - 200mm",
+        "latitude": 22.321342752289805,
+        "longitude": 73.22017936380915
+      }
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2157306,
+          22.31169447
+        ]
+      },
+      "properties": {
+        "latitude_dms": "22°18'42.1001N",
+        "longitude_dms": "73°12'56.63015E",
+        "latitude": 22.31169447,
+        "longitude": 73.2157306
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2157306,
+          22.31169447
+        ]
+      },
+      "properties": {
+        "latitude_dms": "22°18'42.1001N",
+        "longitude_dms": "73°12'56.63015E",
+        "latitude": 22.31169447,
+        "longitude": 73.2157306
+      }
+    }
+  ]
+}

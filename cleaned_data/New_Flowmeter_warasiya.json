@@ -1,0 +1,2259 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2159903222222,
+          22.3114528305556
+        ]
+      },
+      "properties": {
+        "Sr_No": 1,
+        "Location": "Toward Hari Sewa Marg",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "i21412138",
+        "FM_Tag_No": 2015,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?41.23019?N+073�12?57.56516?E\n",
+        "latitude": 22.3114528305556,
+        "longitude": 73.2159903222222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2203963833333,
+          22.30931145
+        ]
+      },
+      "properties": {
+        "Sr_No": 2,
+        "Location": "Ambika Niketan Society",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "i21409942",
+        "FM_Tag_No": 1398,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?33.52122?N+073�13?13.42698?E\n",
+        "latitude": 22.30931145,
+        "longitude": 73.2203963833333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2205537777778,
+          22.3091667472222
+        ]
+      },
+      "properties": {
+        "Sr_No": 3,
+        "Location": "Ambika Niketan Society-2 Behind Rahul Rash",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "i21412085",
+        "FM_Tag_No": 1962,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?33.00029?N+073�13?13.99360?E\n",
+        "latitude": 22.3091667472222,
+        "longitude": 73.2205537777778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2206633333333,
+          22.3105091388889
+        ]
+      },
+      "properties": {
+        "Sr_No": 4,
+        "Location": "Hari Om Nagar & Laxmi Society",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "i21412102",
+        "FM_Tag_No": 1979,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?37.83290?N+073�13?14.38800?E\n",
+        "latitude": 22.3105091388889,
+        "longitude": 73.2206633333333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2200735805555,
+          22.3100015055556
+        ]
+      },
+      "properties": {
+        "Sr_No": 5,
+        "Location": "Hari Om Park",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "i21407393",
+        "FM_Tag_No": 1131,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?36.00542?N+073�13?12.26489?E\n",
+        "latitude": 22.3100015055556,
+        "longitude": 73.2200735805555
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2202562388889,
+          22.3101663972222
+        ]
+      },
+      "properties": {
+        "Sr_No": 6,
+        "Location": "Hariom Nagar",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "i21409943",
+        "FM_Tag_No": 1399,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?36.59903?N+073�13?12.92246?E\n",
+        "latitude": 22.3101663972222,
+        "longitude": 73.2202562388889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2213920555556,
+          22.3081795611111
+        ]
+      },
+      "properties": {
+        "Sr_No": 7,
+        "Location": "Jagdish Park Behind Mahakali Bhavana",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "i21409941",
+        "FM_Tag_No": 1337,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?29.44642?N+073�13?17.01140?E\n",
+        "latitude": 22.3081795611111,
+        "longitude": 73.2213920555556
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2215052694444,
+          22.3082591777778
+        ]
+      },
+      "properties": {
+        "Sr_No": 8,
+        "Location": "Jagdish Park Opp, Mahakali Bhavan",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "i21409821",
+        "FM_Tag_No": 1277,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?29.73304?N+073�13?17.41897?E\n",
+        "latitude": 22.3082591777778,
+        "longitude": 73.2215052694444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2186613222222,
+          22.3120641166667
+        ]
+      },
+      "properties": {
+        "Sr_No": 9,
+        "Location": "Jeevan Dhara Society",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "i21412556",
+        "FM_Tag_No": 1835,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?43.43082?N+073�13?07.18076?E\n",
+        "latitude": 22.3120641166667,
+        "longitude": 73.2186613222222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2210935305555,
+          22.3108204638889
+        ]
+      },
+      "properties": {
+        "Sr_No": 10,
+        "Location": "Laxmi Park Co Op Housing Society \n(House No A-1)",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "i21412323",
+        "FM_Tag_No": 2200,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?38.95367?N+073�13?15.93671?E\n",
+        "latitude": 22.3108204638889,
+        "longitude": 73.2210935305555
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2126807638889,
+          22.3079147833333
+        ]
+      },
+      "properties": {
+        "Sr_No": 11,
+        "Location": "Lok Manya Society",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "i21412322",
+        "FM_Tag_No": 2199,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?28.49322?N+073�12?45.65075?E\n",
+        "latitude": 22.3079147833333,
+        "longitude": 73.2126807638889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.212778775,
+          22.3080323055556
+        ]
+      },
+      "properties": {
+        "Sr_No": 12,
+        "Location": "Imampura",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "i21412381",
+        "FM_Tag_No": 1660,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?28.91630?N+073�12?46.00359?E\n",
+        "latitude": 22.3080323055556,
+        "longitude": 73.212778775
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2176198638889,
+          22.3117331138889
+        ]
+      },
+      "properties": {
+        "Sr_No": 13,
+        "Location": "Mahadev Society (Near Dilip Farsan)",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "i21412086",
+        "FM_Tag_No": 1963,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?42.23921?N+073�13?03.43151?E\n",
+        "latitude": 22.3117331138889,
+        "longitude": 73.2176198638889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2169295361111,
+          22.3117926638889
+        ]
+      },
+      "properties": {
+        "Sr_No": 14,
+        "Location": "Mahadev Society Opposite Dev Store 100mm",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "i21412257",
+        "FM_Tag_No": 2134,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?42.45359?N+073�13?00.94633?E\n",
+        "latitude": 22.3117926638889,
+        "longitude": 73.2169295361111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2168475111111,
+          22.3117855888889
+        ]
+      },
+      "properties": {
+        "Sr_No": 15,
+        "Location": "Mahadev Society Opposite Dev Store 200mm",
+        "OHT": "Warasiya",
+        "FM_Size": "200mm",
+        "FM_Sr_No": "i21409949",
+        "FM_Tag_No": 1405,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?42.42812?N+073�13?00.65104?E\n",
+        "latitude": 22.3117855888889,
+        "longitude": 73.2168475111111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2119934638889,
+          22.3072941388889
+        ]
+      },
+      "properties": {
+        "Sr_No": 16,
+        "Location": "Maheshwari Society",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "i21412294",
+        "FM_Tag_No": 2171,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?26.25890?N+073�12?43.17647?E\n",
+        "latitude": 22.3072941388889,
+        "longitude": 73.2119934638889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2205410083333,
+          22.3127461083333
+        ]
+      },
+      "properties": {
+        "Sr_No": 17,
+        "Location": "Main Line Near Lilashah Ghat Opposite \nSignature Punjabi Khana",
+        "OHT": "Warasiya",
+        "FM_Size": "200mm",
+        "FM_Sr_No": "i21409850",
+        "FM_Tag_No": 1306,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?45.88599?N+073�13?13.94763?E\n",
+        "latitude": 22.3127461083333,
+        "longitude": 73.2205410083333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2204642805556,
+          22.3128138333333
+        ]
+      },
+      "properties": {
+        "Sr_No": 18,
+        "Location": "Toward Inderlok Township Behind \nLilashah Ghat",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "i21412321",
+        "FM_Tag_No": 2198,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?46.12980?N+073�13?13.67141?E\n",
+        "latitude": 22.3128138333333,
+        "longitude": 73.2204642805556
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2196652916667,
+          22.3089540555556
+        ]
+      },
+      "properties": {
+        "Sr_No": 19,
+        "Location": "Main Line Toward Kailash Dham & Anjali Park",
+        "OHT": "Warasiya",
+        "FM_Size": "200mm",
+        "FM_Sr_No": "i21409751",
+        "FM_Tag_No": 1618,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?32.23460?N+073�13?10.79505?E\n",
+        "latitude": 22.3089540555556,
+        "longitude": 73.2196652916667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2196902194444,
+          22.3089487888889
+        ]
+      },
+      "properties": {
+        "Sr_No": 20,
+        "Location": "At Main Line Toward Kailash Dham & \nAnjali Park",
+        "OHT": "Warasiya",
+        "FM_Size": "200mm",
+        "FM_Sr_No": "I22429600",
+        "FM_Tag_No": 2776,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?32.21564?N+073�13?10.88479?E\n",
+        "latitude": 22.3089487888889,
+        "longitude": 73.2196902194444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2202530944444,
+          22.3096772027778
+        ]
+      },
+      "properties": {
+        "Sr_No": 21,
+        "Location": "Main Line Toward Paras Nagar, \nNear Govind Travel",
+        "OHT": "Warasiya",
+        "FM_Size": "300mm",
+        "FM_Sr_No": "i21407631",
+        "FM_Tag_No": 857,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?34.83793?N+073�13?12.91114?E\n",
+        "latitude": 22.3096772027778,
+        "longitude": 73.2202530944444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2204973666667,
+          22.3094298972222
+        ]
+      },
+      "properties": {
+        "Sr_No": 22,
+        "Location": "Sai Baba Nagar Society",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "i21409934",
+        "FM_Tag_No": 1390,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?33.94763?N+073�13?13.79052?E\n",
+        "latitude": 22.3094298972222,
+        "longitude": 73.2204973666667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2166047861111,
+          22.3116790416667
+        ]
+      },
+      "properties": {
+        "Sr_No": 23,
+        "Location": "Near Warasiya Grounda",
+        "OHT": "Warasiya",
+        "FM_Size": "300mm",
+        "FM_Sr_No": "I21401436",
+        "FM_Tag_No": 1086,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?42.04455?N+073�12?59.77723?E\n",
+        "latitude": 22.3116790416667,
+        "longitude": 73.2166047861111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2167856083333,
+          22.3116770722222
+        ]
+      },
+      "properties": {
+        "Sr_No": 24,
+        "Location": "Opposite Dev Store, Mahadev Nagar",
+        "OHT": "Warasiya",
+        "FM_Size": "300mm",
+        "FM_Sr_No": "i21401432",
+        "FM_Tag_No": 1056,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?42.03746?N+073�13?00.42819?E\n",
+        "latitude": 22.3116770722222,
+        "longitude": 73.2167856083333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2219248055556,
+          22.3077488138889
+        ]
+      },
+      "properties": {
+        "Sr_No": 25,
+        "Location": "Paras Co Op Housing Society",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "i21412083",
+        "FM_Tag_No": 1960,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?27.89573?N+073�13?18.92930?E\n",
+        "latitude": 22.3077488138889,
+        "longitude": 73.2219248055556
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2222642138889,
+          22.3073754888889
+        ]
+      },
+      "properties": {
+        "Sr_No": 26,
+        "Location": "Paras Co Op Housing Society \nOpposite Jamana Kirana Store",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "i21412258",
+        "FM_Tag_No": 2135,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?26.55176?N+073�13?20.15117?E\n",
+        "latitude": 22.3073754888889,
+        "longitude": 73.2222642138889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2231268527778,
+          22.3122997638889
+        ]
+      },
+      "properties": {
+        "Sr_No": 27,
+        "Location": "Prem Das Nagar Behind Govindam",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "i21412589",
+        "FM_Tag_No": 1868,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?44.27915?N+073�13?23.25667?E\n",
+        "latitude": 22.3122997638889,
+        "longitude": 73.2231268527778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2215386555556,
+          22.3111448472222
+        ]
+      },
+      "properties": {
+        "Sr_No": 28,
+        "Location": "Ravi Park Society",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "i21412420",
+        "FM_Tag_No": 1699,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?40.12145?N+073�13?17.53916?E\n",
+        "latitude": 22.3111448472222,
+        "longitude": 73.2215386555556
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2205151,
+          22.3123942638889
+        ]
+      },
+      "properties": {
+        "Sr_No": 29,
+        "Location": "Ravi Park, (Near House C-3) \nOpposite Lilashah Ghat",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "i21412090",
+        "FM_Tag_No": 1967,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?44.61935?N+073�13?13.85436?E\n",
+        "latitude": 22.3123942638889,
+        "longitude": 73.2205151
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2219682416667,
+          22.3114399611111
+        ]
+      },
+      "properties": {
+        "Sr_No": 30,
+        "Location": "Ravi Park, Near Glory Spot School",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "i21412075",
+        "FM_Tag_No": 1952,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?41.18386?N+073�13?19.08567?E\n",
+        "latitude": 22.3114399611111,
+        "longitude": 73.2219682416667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2223091333333,
+          22.3116645888889
+        ]
+      },
+      "properties": {
+        "Sr_No": 31,
+        "Location": "Prem Das Nagar & Guru Ashirvaad Society",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "i21412157",
+        "FM_Tag_No": 2034,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?41.99252?N+073�13?20.31288?E\n",
+        "latitude": 22.3116645888889,
+        "longitude": 73.2223091333333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2146676972222,
+          22.3110370833333
+        ]
+      },
+      "properties": {
+        "Sr_No": 32,
+        "Location": "Sant Conver Colony",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "i21412554",
+        "FM_Tag_No": 1833,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?39.73350?N+073�12?52.80371?E\n",
+        "latitude": 22.3110370833333,
+        "longitude": 73.2146676972222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2146740166667,
+          22.3112529444444
+        ]
+      },
+      "properties": {
+        "Sr_No": 33,
+        "Location": "Baba Paramnand Dham",
+        "OHT": "Warasiya",
+        "FM_Size": "200mm",
+        "FM_Sr_No": "i21409958",
+        "FM_Tag_No": 1414,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?40.51060?N+073�12?52.82646?E\n",
+        "latitude": 22.3112529444444,
+        "longitude": 73.2146740166667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2146510361111,
+          22.3102267638889
+        ]
+      },
+      "properties": {
+        "Sr_No": 34,
+        "Location": "Sant Kanver Colony Behind \nNaresh Provision Store",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "i21412558",
+        "FM_Tag_No": 1837,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?36.81635?N+073�12?52.74373?E\n",
+        "latitude": 22.3102267638889,
+        "longitude": 73.2146510361111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2146735611111,
+          22.3100722222222
+        ]
+      },
+      "properties": {
+        "Sr_No": 35,
+        "Location": "At Sant Kanver Colony Near Mata Mandir",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "I22429611",
+        "FM_Tag_No": 2787,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?36.26000?N+073�12?52.82482?E\n",
+        "latitude": 22.3100722222222,
+        "longitude": 73.2146735611111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2146582111111,
+          22.3095007305556
+        ]
+      },
+      "properties": {
+        "Sr_No": 36,
+        "Location": "Sant Kanver Colony Behind \nPremdas Vridhaashram",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "i21412559",
+        "FM_Tag_No": 1838,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?34.20263?N+073�12?52.76956?E\n",
+        "latitude": 22.3095007305556,
+        "longitude": 73.2146582111111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2146250305556,
+          22.3106962722222
+        ]
+      },
+      "properties": {
+        "Sr_No": 37,
+        "Location": "Sant Kanver Colony Near Aradhya Traders",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "i21412555",
+        "FM_Tag_No": 1834,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?38.50658?N+073�12?52.65011?E\n",
+        "latitude": 22.3106962722222,
+        "longitude": 73.2146250305556
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2146400388889,
+          22.3105328416667
+        ]
+      },
+      "properties": {
+        "Sr_No": 38,
+        "Location": "Sant Kanver Colony Near Shakti \nKrupa Provision Store",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "i21412621",
+        "FM_Tag_No": 1900,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?37.91823?N+073�12?52.70414?E\n",
+        "latitude": 22.3105328416667,
+        "longitude": 73.2146400388889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21467155,
+          22.3108869861111
+        ]
+      },
+      "properties": {
+        "Sr_No": 39,
+        "Location": "Sant Kanver Colony T-6 Near Sanjay Traders",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "i21412385",
+        "FM_Tag_No": 1664,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?39.19315?N+073�12?52.81758?E\n",
+        "latitude": 22.3108869861111,
+        "longitude": 73.21467155
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2208536194444,
+          22.3090602222222
+        ]
+      },
+      "properties": {
+        "Sr_No": 40,
+        "Location": "Sarvoday Nagar",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "i21412077",
+        "FM_Tag_No": 1954,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?32.61680?N+073�13?15.07303?E\n",
+        "latitude": 22.3090602222222,
+        "longitude": 73.2208536194444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2221235277778,
+          22.3113385138889
+        ]
+      },
+      "properties": {
+        "Sr_No": 41,
+        "Location": "Sharada Co Op Society, \nNear House No A-1 150Mm",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "i21412149",
+        "FM_Tag_No": 2026,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?40.81865?N+073�13?19.64470?E\n",
+        "latitude": 22.3113385138889,
+        "longitude": 73.2221235277778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2221267472222,
+          22.3113403833333
+        ]
+      },
+      "properties": {
+        "Sr_No": 42,
+        "Location": "Sharada Co Op Society, \nNear House No A-1 250Mm",
+        "OHT": "Warasiya",
+        "FM_Size": "250mm",
+        "FM_Sr_No": "i21409872",
+        "FM_Tag_No": 1328,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?40.82538?N+073�13?19.65629?E\n",
+        "latitude": 22.3113403833333,
+        "longitude": 73.2221267472222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22115995,
+          22.310632175
+        ]
+      },
+      "properties": {
+        "Sr_No": 43,
+        "Location": "Sharadha Society Near Shree Sainath Mandir",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "i21412324",
+        "FM_Tag_No": 2201,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?38.27583?N+073�13?16.17582?E\n",
+        "latitude": 22.310632175,
+        "longitude": 73.22115995
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2176572472222,
+          22.3116107361111
+        ]
+      },
+      "properties": {
+        "Sr_No": 44,
+        "Location": "Sindhu Park Opposite House No -24",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "i21412084",
+        "FM_Tag_No": 1961,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?41.79865?N+073�13?03.56609?E\n",
+        "latitude": 22.3116107361111,
+        "longitude": 73.2176572472222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2153917388889,
+          22.3117425333333
+        ]
+      },
+      "properties": {
+        "Sr_No": 45,
+        "Location": "Sk Colony, Behind Bhavesh Agency",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "i21412557",
+        "FM_Tag_No": 1836,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?42.27312?N+073�12?55.41026?E\n",
+        "latitude": 22.3117425333333,
+        "longitude": 73.2153917388889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2157305972222,
+          22.3116694472222
+        ]
+      },
+      "properties": {
+        "Sr_No": 46,
+        "Location": "Sk Colony, Behind Sai Ice-Cream Parlour",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "i21412272",
+        "FM_Tag_No": 2149,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?42.01001?N+073�12?56.63015?E\n",
+        "latitude": 22.3116694472222,
+        "longitude": 73.2157305972222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2217261277778,
+          22.3077883277778
+        ]
+      },
+      "properties": {
+        "Sr_No": 47,
+        "Location": "Sukhamani Society",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "i21409816",
+        "FM_Tag_No": 1272,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?28.03798?N+073�13?18.21406?E\n",
+        "latitude": 22.3077883277778,
+        "longitude": 73.2217261277778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2219566972222,
+          22.3075297638889
+        ]
+      },
+      "properties": {
+        "Sr_No": 48,
+        "Location": "Sukhmani Society B-5 To B-17",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "i21412261",
+        "FM_Tag_No": 2138,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?27.10715?N+073�13?19.04411?E\n",
+        "latitude": 22.3075297638889,
+        "longitude": 73.2219566972222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22215725,
+          22.3073281805556
+        ]
+      },
+      "properties": {
+        "Sr_No": 49,
+        "Location": "Bilipatra Society & Sukhmani Society, \nBehind Jamana Kirana",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "i21412082",
+        "FM_Tag_No": 1959,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?26.38145?N+073�13?19.76610?E\n",
+        "latitude": 22.3073281805556,
+        "longitude": 73.22215725
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2227373638889,
+          22.3119857972222
+        ]
+      },
+      "properties": {
+        "Sr_No": 50,
+        "Location": "Swami Prem Das Nagar",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "i21412387",
+        "FM_Tag_No": 1666,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?43.14887?N+073�13?21.85451?E\n",
+        "latitude": 22.3119857972222,
+        "longitude": 73.2227373638889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2181359416667,
+          22.3116097666667
+        ]
+      },
+      "properties": {
+        "Sr_No": 51,
+        "Location": "Toward Dharam Dwar",
+        "OHT": "Warasiya",
+        "FM_Size": "250mm",
+        "FM_Sr_No": "i21409964",
+        "FM_Tag_No": 1420,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?41.79516?N+073�13?05.28939?E\n",
+        "latitude": 22.3116097666667,
+        "longitude": 73.2181359416667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21823825,
+          22.3116511111111
+        ]
+      },
+      "properties": {
+        "Sr_No": 52,
+        "Location": "Toward Sindhu Sagar Near Swami \nTeu Ram Ghat",
+        "OHT": "Warasiya",
+        "FM_Size": "250mm",
+        "FM_Sr_No": "i21412645",
+        "FM_Tag_No": 1924,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?41.94400?N+073�13?05.65770?E\n",
+        "latitude": 22.3116511111111,
+        "longitude": 73.21823825
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2205151,
+          22.3123942638889
+        ]
+      },
+      "properties": {
+        "Sr_No": 53,
+        "Location": "Toward Sanjay Nagar Slum Swami \nDharamprakash Road",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "i21412098",
+        "FM_Tag_No": 1975,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?44.61935?N+073�13?13.85436?E\n",
+        "latitude": 22.3123942638889,
+        "longitude": 73.2205151
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2182487888889,
+          22.3117454694444
+        ]
+      },
+      "properties": {
+        "Sr_No": 54,
+        "Location": "Toward Sindhu Sagar Near Sai Ram\nIce-Cream Parlour",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "i21412167",
+        "FM_Tag_No": 2044,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?42.28369?N+073�13?05.69564?E\n",
+        "latitude": 22.3117454694444,
+        "longitude": 73.2182487888889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2184622666667,
+          22.3092404416667
+        ]
+      },
+      "properties": {
+        "Sr_No": 55,
+        "Location": "Toward Swami Dharam Prakash Road \nBehind Satram Dharamshala",
+        "OHT": "Warasiya",
+        "FM_Size": "250mm",
+        "FM_Sr_No": "i21409873",
+        "FM_Tag_No": 1329,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?33.26559?N+073�13?06.46416?E\n",
+        "latitude": 22.3092404416667,
+        "longitude": 73.2184622666667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2206605638889,
+          22.3067152666667
+        ]
+      },
+      "properties": {
+        "Sr_No": 56,
+        "Location": "Towards Anjali Park",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "i21412133",
+        "FM_Tag_No": 2010,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?24.17496?N+073�13?14.37803?E\n",
+        "latitude": 22.3067152666667,
+        "longitude": 73.2206605638889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2207186472222,
+          22.3089271527778
+        ]
+      },
+      "properties": {
+        "Sr_No": 57,
+        "Location": "Vrundavan Duplex",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "i21409801",
+        "FM_Tag_No": 1257,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?32.13775?N+073�13?14.58713?E\n",
+        "latitude": 22.3089271527778,
+        "longitude": 73.2207186472222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2209168527778,
+          22.3087831555556
+        ]
+      },
+      "properties": {
+        "Sr_No": 58,
+        "Location": "Vrundavan Duplex-2,8To 14",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "i21412262",
+        "FM_Tag_No": 2139,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?31.61936?N+073�13?15.30067?E\n",
+        "latitude": 22.3087831555556,
+        "longitude": 73.2209168527778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2210215055556,
+          22.3085507722222
+        ]
+      },
+      "properties": {
+        "Sr_No": 59,
+        "Location": "Vrundavan Duplex-3,1To 7",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "i21409802",
+        "FM_Tag_No": 1258,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?30.78278?N+073�13?15.67742?E\n",
+        "latitude": 22.3085507722222,
+        "longitude": 73.2210215055556
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2127012972222,
+          22.3075496833333
+        ]
+      },
+      "properties": {
+        "Sr_No": 60,
+        "Location": "Warasiya Ramji Mandir",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "i21412274",
+        "FM_Tag_No": 2151,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?27.17886?N+073�12?45.72467?E\n",
+        "latitude": 22.3075496833333,
+        "longitude": 73.2127012972222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2196502722222,
+          22.3092170944444
+        ]
+      },
+      "properties": {
+        "Sr_No": 61,
+        "Location": "Opp Warasia Sewage Pumping Station, \nBeside Canal",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "I22429538",
+        "FM_Tag_No": 2714,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?33.18154?N+073�13?10.74098?E\n",
+        "latitude": 22.3092170944444,
+        "longitude": 73.2196502722222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2192402055556,
+          22.3086478277778
+        ]
+      },
+      "properties": {
+        "Sr_No": 62,
+        "Location": "Mainline to Kidwai Nagar, \nOpp. Warasia Police Station",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "I22400576",
+        "FM_Tag_No": 2421,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?31.13218?N+073�13?09.26474?E\n",
+        "latitude": 22.3086478277778,
+        "longitude": 73.2192402055556
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2203585194444,
+          22.3072423222222
+        ]
+      },
+      "properties": {
+        "Sr_No": 63,
+        "Location": "Towards Kailash Dham Society",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "I22429544",
+        "FM_Tag_No": 2720,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?26.07236?N+073�13?13.29067?E\n",
+        "latitude": 22.3072423222222,
+        "longitude": 73.2203585194444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2143305611111,
+          22.3084191472222
+        ]
+      },
+      "properties": {
+        "Sr_No": 64,
+        "Location": "Narsingh Tekadi & Brahamachari",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "I22429432",
+        "FM_Tag_No": 2846,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?30.30893?N+073�12?51.59002?E\n",
+        "latitude": 22.3084191472222,
+        "longitude": 73.2143305611111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2138480333333,
+          22.3082332888889
+        ]
+      },
+      "properties": {
+        "Sr_No": 65,
+        "Location": "Gosai Mohalla , Opposite Kamal Sweets \n& Namkeen Store",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "I22402663",
+        "FM_Tag_No": 2301,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?29.63984?N+073�12?49.85292?E\n",
+        "latitude": 22.3082332888889,
+        "longitude": 73.2138480333333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.214938475,
+          22.3115119861111
+        ]
+      },
+      "properties": {
+        "Sr_No": 66,
+        "Location": "Warasiya Colony T Block",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "I22429561",
+        "FM_Tag_No": 2737,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?41.44315?N+073�12?53.77851?E\n",
+        "latitude": 22.3115119861111,
+        "longitude": 73.214938475
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2149518833333,
+          22.31164595
+        ]
+      },
+      "properties": {
+        "Sr_No": 67,
+        "Location": "At Warasiya Colony T & A Block Line-2",
+        "OHT": "Warasiya",
+        "FM_Size": "200mm",
+        "FM_Sr_No": "I22429592",
+        "FM_Tag_No": 2768,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?41.92542?N+073�12?53.82678?E\n",
+        "latitude": 22.31164595,
+        "longitude": 73.2149518833333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2149630222222,
+          22.3116825694444
+        ]
+      },
+      "properties": {
+        "Sr_No": 68,
+        "Location": "Warasiya Colony T& A Block",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "i21412402",
+        "FM_Tag_No": 1681,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?42.05725?N+073�12?53.86688?E\n",
+        "latitude": 22.3116825694444,
+        "longitude": 73.2149630222222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2134067777778,
+          22.3080665222222
+        ]
+      },
+      "properties": {
+        "Sr_No": 69,
+        "Location": "Gosai Mohalla -2",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "I22402731",
+        "FM_Tag_No": 2369,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?29.03948?N+073�12?48.26440?E\n",
+        "latitude": 22.3080665222222,
+        "longitude": 73.2134067777778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2159946861111,
+          22.30885675
+        ]
+      },
+      "properties": {
+        "Sr_No": 70,
+        "Location": "Sant Kanver Colony Opp. Mahadev Store",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "I22402667",
+        "FM_Tag_No": 2305,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?31.88430?N+073�12?57.58087?E\n",
+        "latitude": 22.30885675,
+        "longitude": 73.2159946861111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21640945,
+          22.3115901777778
+        ]
+      },
+      "properties": {
+        "Sr_No": 71,
+        "Location": "Toward Shree Guru Nanak Marg",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "I22429540",
+        "FM_Tag_No": 2716,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?41.72464?N+073�12?59.07402?E\n",
+        "latitude": 22.3115901777778,
+        "longitude": 73.21640945
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2172471111111,
+          22.3117319166667
+        ]
+      },
+      "properties": {
+        "Sr_No": 72,
+        "Location": "At Mahadev Society Opposite Keshav Kunj 25-A",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "I22402660",
+        "FM_Tag_No": 2298,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?42.23490?N+073�13?02.08960?E\n",
+        "latitude": 22.3117319166667,
+        "longitude": 73.2172471111111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2135278916667,
+          22.3083401722222
+        ]
+      },
+      "properties": {
+        "Sr_No": 73,
+        "Location": "Behind Shree Jhulelal mandir",
+        "OHT": "Warasiya",
+        "FM_Size": "200mm",
+        "FM_Sr_No": "I22429590",
+        "FM_Tag_No": 2766,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?30.02462?N+073�12?48.70041?E\n",
+        "latitude": 22.3083401722222,
+        "longitude": 73.2135278916667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2135673027778,
+          22.3083900583333
+        ]
+      },
+      "properties": {
+        "Sr_No": 74,
+        "Location": "Near Jhulelal Mandir Line 1",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "I22400604",
+        "FM_Tag_No": 2449,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?30.20421?N+073�12?48.84229?E\n",
+        "latitude": 22.3083900583333,
+        "longitude": 73.2135673027778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2135680333333,
+          22.3083963444444
+        ]
+      },
+      "properties": {
+        "Sr_No": 75,
+        "Location": "Near Jhulelal Mandir Line 2",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "I22400596",
+        "FM_Tag_No": 2441,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?30.22684?N+073�12?48.84492?E\n",
+        "latitude": 22.3083963444444,
+        "longitude": 73.2135680333333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2163019055556,
+          22.3086721527778
+        ]
+      },
+      "properties": {
+        "Sr_No": 76,
+        "Location": "Sita Mata Mohalla \n(Behind Jogani Mata Mandir)",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "I22429503",
+        "FM_Tag_No": 2917,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?31.21975?N+073�12?58.68686?E\n",
+        "latitude": 22.3086721527778,
+        "longitude": 73.2163019055556
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2148281222222,
+          22.3086053611111
+        ]
+      },
+      "properties": {
+        "Sr_No": 77,
+        "Location": "Opposite J.J Corner, Narsingh Tekadi",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "I22429490",
+        "FM_Tag_No": 2904,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?30.97930?N+073�12?53.38124?E\n",
+        "latitude": 22.3086053611111,
+        "longitude": 73.2148281222222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2168424111111,
+          22.3088557388889
+        ]
+      },
+      "properties": {
+        "Sr_No": 78,
+        "Location": "Opposite Ram Rameshwar Mandir Toward RTO Road Back Side of Warasiya Booster Line-2",
+        "OHT": "Warasiya",
+        "FM_Size": "400mm",
+        "FM_Sr_No": "I22429252",
+        "FM_Tag_No": 2693,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?31.88066?N+073�13?00.63268?E\n",
+        "latitude": 22.3088557388889,
+        "longitude": 73.2168424111111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2168935722222,
+          22.3088507166667
+        ]
+      },
+      "properties": {
+        "Sr_No": 79,
+        "Location": "Opposite Ram Rameshwar Mandir Toward RTO Road Back Side of Warasiya Booster",
+        "OHT": "Warasiya",
+        "FM_Size": "400mm",
+        "FM_Sr_No": "I22429287",
+        "FM_Tag_No": 2633,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?31.86258?N+073�13?00.81686?E\n",
+        "latitude": 22.3088507166667,
+        "longitude": 73.2168935722222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2170864916667,
+          22.3089269055556
+        ]
+      },
+      "properties": {
+        "Sr_No": 80,
+        "Location": "Near Warasiya Booster Near Sai Bhere Store",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "I22429614",
+        "FM_Tag_No": 2790,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?32.13686?N+073�13?01.51137?E\n",
+        "latitude": 22.3089269055556,
+        "longitude": 73.2170864916667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2104567805556,
+          22.3102333305556
+        ]
+      },
+      "properties": {
+        "Sr_No": 81,
+        "Location": "Mangleshwar Near MS Marketing",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "I22402709",
+        "FM_Tag_No": 2347,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?36.83999?N+073�12?37.64441?E\n",
+        "latitude": 22.3102333305556,
+        "longitude": 73.2104567805556
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2164435916667,
+          22.3088602833333
+        ]
+      },
+      "properties": {
+        "Sr_No": 82,
+        "Location": "Near Warasiya Booster, Sant Kanver Colony",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "I22429424",
+        "FM_Tag_No": 2838,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?31.89702?N+073�12?59.19693?E\n",
+        "latitude": 22.3088602833333,
+        "longitude": 73.2164435916667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2175171166667,
+          22.3089871777778
+        ]
+      },
+      "properties": {
+        "Sr_No": 83,
+        "Location": "SK Colony, Warasia Booster",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "I22429504",
+        "FM_Tag_No": 2918,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?32.35384?N+073�13?03.06162?E\n",
+        "latitude": 22.3089871777778,
+        "longitude": 73.2175171166667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2168818111111,
+          22.3099453888889
+        ]
+      },
+      "properties": {
+        "Sr_No": 84,
+        "Location": "Towards Shree Aanandpur Satsang Bhavan",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "I22400617",
+        "FM_Tag_No": 2462,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?35.80340?N+073�13?00.77452?E\n",
+        "latitude": 22.3099453888889,
+        "longitude": 73.2168818111111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2168528305556,
+          22.3099014888889
+        ]
+      },
+      "properties": {
+        "Sr_No": 85,
+        "Location": "Near Warasiya Booster Near Swami \nTeu Ram Garden",
+        "OHT": "Warasiya",
+        "FM_Size": "400mm",
+        "FM_Sr_No": "I22429250",
+        "FM_Tag_No": 2691,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?35.64536?N+073�13?00.67019?E\n",
+        "latitude": 22.3099014888889,
+        "longitude": 73.2168528305556
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2180124555556,
+          22.3089861861111
+        ]
+      },
+      "properties": {
+        "Sr_No": 86,
+        "Location": "Sant Kanwar Colony, Near SSD Plastic Shop",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "I22429500",
+        "FM_Tag_No": 2914,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?32.35027?N+073�13?04.84484?E\n",
+        "latitude": 22.3089861861111,
+        "longitude": 73.2180124555556
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2177783611111,
+          22.3087793777778
+        ]
+      },
+      "properties": {
+        "Sr_No": 87,
+        "Location": "Patel Park Society, Opp Hema General Store",
+        "OHT": "Warasiya",
+        "FM_Size": "200mm",
+        "FM_Sr_No": "I22429645",
+        "FM_Tag_No": 2821,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?31.60576?N+073�13?04.00210?E\n",
+        "latitude": 22.3087793777778,
+        "longitude": 73.2177783611111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2183529388889,
+          22.3102661611111
+        ]
+      },
+      "properties": {
+        "Sr_No": 88,
+        "Location": "At Laksh Avenue",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "I22429602",
+        "FM_Tag_No": 2778,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?36.95818?N+073�13?06.07058?E\n",
+        "latitude": 22.3102661611111,
+        "longitude": 73.2183529388889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2109753777778,
+          22.3074837972222
+        ]
+      },
+      "properties": {
+        "Sr_No": 89,
+        "Location": "At Fatehpura Post Office Wali Gali",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "I22402717",
+        "FM_Tag_No": 2355,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?26.94167?N+073�12?39.51136?E\n",
+        "latitude": 22.3074837972222,
+        "longitude": 73.2109753777778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2172143277778,
+          22.3087866361111
+        ]
+      },
+      "properties": {
+        "Sr_No": 90,
+        "Location": "Old RTO Road  Opposite Satnam Sakshi Dawakhana",
+        "OHT": "Warasiya",
+        "FM_Size": "400mm",
+        "FM_Sr_No": "I22429240",
+        "FM_Tag_No": 2681,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?31.63189?N+073�13?01.97158?E\n",
+        "latitude": 22.3087866361111,
+        "longitude": 73.2172143277778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2172149583333,
+          22.3087952972222
+        ]
+      },
+      "properties": {
+        "Sr_No": 91,
+        "Location": "Old RTO Road  Opposite Satnam \nSakshi Dawakhana Line 2",
+        "OHT": "Warasiya",
+        "FM_Size": "250mm",
+        "FM_Sr_No": "I23400890",
+        "FM_Tag_No": 3093,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?31.66307?N+073�13?01.97385?E\n",
+        "latitude": 22.3087952972222,
+        "longitude": 73.2172149583333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2169430805556,
+          22.3087490861111
+        ]
+      },
+      "properties": {
+        "Sr_No": 92,
+        "Location": "Patel Park",
+        "OHT": "Warasiya",
+        "FM_Size": "100mm",
+        "FM_Sr_No": "I22429427",
+        "FM_Tag_No": 2841,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?31.49671?N+073�13?00.99509?E\n",
+        "latitude": 22.3087490861111,
+        "longitude": 73.2169430805556
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2147249222222,
+          22.3087965027778
+        ]
+      },
+      "properties": {
+        "Sr_No": 93,
+        "Location": "Mainline Towards Sant Kanvar Colony, \nOpp. Mahesh Electronics",
+        "OHT": "Warasiya",
+        "FM_Size": "300mm",
+        "FM_Sr_No": "I21412661",
+        "FM_Tag_No": 1940,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?31.66741?N+073�12?53.00972?E\n",
+        "latitude": 22.3087965027778,
+        "longitude": 73.2147249222222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2104905972222,
+          22.3076575611111
+        ]
+      },
+      "properties": {
+        "Sr_No": 94,
+        "Location": "Fatehpur Pura Char Rasta Towards \nKumbhar Wada",
+        "OHT": "Warasiya",
+        "FM_Size": "300mm",
+        "FM_Sr_No": "I22429279",
+        "FM_Tag_No": 2625,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?27.56722?N+073�12?37.76615?E\n",
+        "latitude": 22.3076575611111,
+        "longitude": 73.2104905972222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2104674,
+          22.3093506972222
+        ]
+      },
+      "properties": {
+        "Sr_No": 95,
+        "Location": "Towards Kumbarwada",
+        "OHT": "Warasiya",
+        "FM_Size": "200mm",
+        "FM_Sr_No": "I22429467",
+        "FM_Tag_No": 2881,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?33.66251?N+073�12?37.68264?E\n",
+        "latitude": 22.3093506972222,
+        "longitude": 73.2104674
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2104664222222,
+          22.3093553805556
+        ]
+      },
+      "properties": {
+        "Sr_No": 96,
+        "Location": "Towards Kumbarwada",
+        "OHT": "Warasiya",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "I22402591",
+        "FM_Tag_No": 1982,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?33.67937?N+073�12?37.67912?E\n",
+        "latitude": 22.3093553805556,
+        "longitude": 73.2104664222222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2208536194444,
+          22.3090602222222
+        ]
+      },
+      "properties": {
+        "Sr_No": 97,
+        "Location": "At Kumbarwada Naka Towards Kumbarwada",
+        "OHT": "Karelibaug",
+        "FM_Size": "150mm",
+        "FM_Sr_No": "I22402588",
+        "FM_Tag_No": 1955,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?32.61680?N+073�13?15.07303?E\n",
+        "latitude": 22.3090602222222,
+        "longitude": 73.2208536194444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2117342972222,
+          22.3075362
+        ]
+      },
+      "properties": {
+        "Sr_No": 98,
+        "Location": "Towards Lal Akhada",
+        "OHT": "Warasiya",
+        "FM_Size": "250mm",
+        "FM_Sr_No": "I23400853",
+        "FM_Tag_No": 3056,
+        "latitude_dms": null,
+        "longitude_dms": null,
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?27.13032?N+073�12?42.24347?E\n",
+        "latitude": 22.3075362,
+        "longitude": 73.2117342972222
+      }
+    }
+  ]
+}

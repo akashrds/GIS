@@ -1,0 +1,787 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19627278544748,
+          22.281001150918378
+        ]
+      },
+      "properties": {
+        "SrNo": 1,
+        "Location": "18.19 Uman Real Estate Near Under Bridge Line-2",
+        "OHT": "Lalbaug",
+        "Line_MOC": "CI",
+        "Line_MOC_1": "CI",
+        "BFV_SrNo": "21JC308152",
+        "BFV_Size": "200mm",
+        "latitude_dms": "22°16'51.7N",
+        "longitude_dms": "73°11'46.6E",
+        "latitude": 22.281001150918378,
+        "longitude": 73.19627278544748
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19655091065015,
+          22.281126340140403
+        ]
+      },
+      "properties": {
+        "SrNo": 2,
+        "Location": "Uman Real Estate Near Under Bridge Line 1",
+        "OHT": "Lalbaug",
+        "Line_MOC": "DI",
+        "Line_MOC_1": "DI",
+        "BFV_SrNo": "21JC312102",
+        "BFV_Size": "300mm",
+        "latitude_dms": "22°16'52.4N",
+        "longitude_dms": "73°11'48.0E",
+        "latitude": 22.281126340140403,
+        "longitude": 73.19655091065015
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20269444444445,
+          22.282444444444444
+        ]
+      },
+      "properties": {
+        "SrNo": 12,
+        "Location": "High Speed Railway",
+        "OHT": "Lalbaug",
+        "Line_MOC": "DI",
+        "Line_MOC_1": "DI",
+        "BFV_SrNo": "21LC310408",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°16'56.8N",
+        "longitude_dms": "73°12'9.7E",
+        "latitude": 22.282444444444444,
+        "longitude": 73.20269444444445
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19838888888889,
+          22.26936111111111
+        ]
+      },
+      "properties": {
+        "SrNo": 15,
+        "Location": "81 Near Shree Nathji Sweet & Farshan 250Mm",
+        "OHT": "Lalbaug",
+        "Line_MOC": "CI",
+        "Line_MOC_1": "CI",
+        "BFV_SrNo": "21LC310404",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°16'9.7N",
+        "longitude_dms": "73°11'54.2E",
+        "latitude": 22.26936111111111,
+        "longitude": 73.19838888888889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21130555555555,
+          22.27761111111111
+        ]
+      },
+      "properties": {
+        "SrNo": 21,
+        "Location": "Main Line Opposite Shree Sai Ganesh Society",
+        "OHT": "Lalbaug",
+        "Line_MOC": "CI",
+        "Line_MOC_1": "CI",
+        "BFV_SrNo": "21MC310309",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°16'39.4N",
+        "longitude_dms": "73°12'40.7E",
+        "latitude": 22.27761111111111,
+        "longitude": 73.21130555555555
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19752140107285,
+          22.27846029413504
+        ]
+      },
+      "properties": {
+        "SrNo": 22,
+        "Location": "Main Line Sales Corner Line 1",
+        "OHT": "Lalbaug",
+        "Line_MOC": "CI",
+        "Line_MOC_1": "CI",
+        "BFV_SrNo": "21LC318410",
+        "BFV_Size": "450mm",
+        "latitude_dms": "22°16'42.2N",
+        "longitude_dms": "73°11'51.1E",
+        "latitude": 22.27846029413504,
+        "longitude": 73.19752140107285
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19752164894523,
+          22.278475744844535
+        ]
+      },
+      "properties": {
+        "SrNo": 23,
+        "Location": "Main Line Sales Corner Line 2",
+        "OHT": "Lalbaug",
+        "Line_MOC": "CI",
+        "Line_MOC_1": "CI",
+        "BFV_SrNo": "21MC310311",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°16'42.5N",
+        "longitude_dms": "73°11'51.0E",
+        "latitude": 22.278475744844535,
+        "longitude": 73.19752164894523
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20383333333334,
+          22.282138888888888
+        ]
+      },
+      "properties": {
+        "SrNo": 27,
+        "Location": "Main Line Towards, Baby Swimming Pool",
+        "OHT": "Lalbaug",
+        "Line_MOC": "CI",
+        "Line_MOC_1": "CI",
+        "BFV_SrNo": "21LC310419",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°16'55.7N",
+        "longitude_dms": "73°12'13.8E",
+        "latitude": 22.282138888888888,
+        "longitude": 73.20383333333334
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19778254205102,
+          22.275754992725176
+        ]
+      },
+      "properties": {
+        "SrNo": 40,
+        "Location": "Near Gayatri Pan Corner",
+        "OHT": "Lalbaug",
+        "Line_MOC": "DI",
+        "Line_MOC_1": "DI",
+        "BFV_SrNo": "21JC308135",
+        "BFV_Size": "200mm",
+        "latitude_dms": "22°16'33.0N",
+        "longitude_dms": "73°11'51.9E",
+        "latitude": 22.275754992725176,
+        "longitude": 73.19778254205102
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21211111111111,
+          22.275833333333335
+        ]
+      },
+      "properties": {
+        "SrNo": 42,
+        "Location": "Near Government School Line 3",
+        "OHT": "Lalbaug",
+        "Line_MOC": "DI",
+        "Line_MOC_1": "DI",
+        "BFV_SrNo": "21HC312104",
+        "BFV_Size": "300mm",
+        "latitude_dms": "22°16'33.0N",
+        "longitude_dms": "73°12'43.6E",
+        "latitude": 22.275833333333335,
+        "longitude": 73.21211111111111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20605555555555,
+          22.27872222222222
+        ]
+      },
+      "properties": {
+        "SrNo": 45,
+        "Location": "Opposite Notary Bharat Sarkar",
+        "OHT": "Lalbaug",
+        "Line_MOC": "DI",
+        "Line_MOC_1": "DI",
+        "BFV_SrNo": "21HC312118",
+        "BFV_Size": "300mm",
+        "latitude_dms": "22°16'43.4N",
+        "longitude_dms": "73°12'21.8E",
+        "latitude": 22.27872222222222,
+        "longitude": 73.20605555555555
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21263888888889,
+          22.274583333333332
+        ]
+      },
+      "properties": {
+        "SrNo": 52,
+        "Location": "Near Lakshmi Flour Mill Line-2",
+        "OHT": "Lalbaug",
+        "Line_MOC": "CI",
+        "Line_MOC_1": "CI",
+        "BFV_SrNo": "21LC310417",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°16'28.5N",
+        "longitude_dms": "73°12'45.5E",
+        "latitude": 22.274583333333332,
+        "longitude": 73.21263888888889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20183333333334,
+          22.268305555555557
+        ]
+      },
+      "properties": {
+        "SrNo": 54,
+        "Location": "Near Mangalam Dental Clinic",
+        "OHT": "Lalbaug",
+        "Line_MOC": "CI",
+        "Line_MOC_1": "CI",
+        "BFV_SrNo": "21JC308101",
+        "BFV_Size": "200mm",
+        "latitude_dms": "22°16'5.9N",
+        "longitude_dms": "73°12'6.6E",
+        "latitude": 22.268305555555557,
+        "longitude": 73.20183333333334
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1956388888889,
+          22.265777777777778
+        ]
+      },
+      "properties": {
+        "SrNo": 56,
+        "Location": "Near Sharanya Apartment",
+        "OHT": "Lalbaug",
+        "Line_MOC": "DI",
+        "Line_MOC_1": "DI",
+        "BFV_SrNo": "21LC310422",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°15'56.8N",
+        "longitude_dms": "73°11'44.3E",
+        "latitude": 22.265777777777778,
+        "longitude": 73.1956388888889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19713888888889,
+          22.270027777777777
+        ]
+      },
+      "properties": {
+        "SrNo": 67,
+        "Location": "Opposite Khakhi Hotel( Tulsidham Circle)",
+        "OHT": "Lalbaug",
+        "Line_MOC": "DI",
+        "Line_MOC_1": "DI",
+        "BFV_SrNo": "21MC310103",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°16'12.1N",
+        "longitude_dms": "73°11'49.7E",
+        "latitude": 22.270027777777777,
+        "longitude": 73.19713888888889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19764673961656,
+          22.27322569826617
+        ]
+      },
+      "properties": {
+        "SrNo": 70,
+        "Location": "Opposite New Mahalaxmi Store",
+        "OHT": "Lalbaug",
+        "Line_MOC": "CI",
+        "Line_MOC_1": "CI",
+        "BFV_SrNo": "21J0308142",
+        "BFV_Size": "200mm",
+        "latitude_dms": "22°16'23.6N",
+        "longitude_dms": "73°11'51.7E",
+        "latitude": 22.27322569826617,
+        "longitude": 73.19764673961656
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19722222222222,
+          22.270222222222223
+        ]
+      },
+      "properties": {
+        "SrNo": 72,
+        "Location": "Opposite Manjalpur Hospital ( Tulsidham Circle)",
+        "OHT": "Lalbaug",
+        "Line_MOC": "CI",
+        "Line_MOC_1": "CI",
+        "BFV_SrNo": "21JC308132",
+        "BFV_Size": "200mm",
+        "latitude_dms": "22°16'12.8N",
+        "longitude_dms": "73°11'50.0E",
+        "latitude": 22.270222222222223,
+        "longitude": 73.19722222222222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19619444444444,
+          22.266055555555557
+        ]
+      },
+      "properties": {
+        "SrNo": 74,
+        "Location": "Opposite Shree Vraj  Hospital",
+        "OHT": "Lalbaug",
+        "Line_MOC": "CI",
+        "Line_MOC_1": "CI",
+        "BFV_SrNo": "21LC310462",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°15'57.8N",
+        "longitude_dms": "73°11'46.3E",
+        "latitude": 22.266055555555557,
+        "longitude": 73.19619444444444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19647222222223,
+          22.27047222222222
+        ]
+      },
+      "properties": {
+        "SrNo": 76,
+        "Location": "Opposite Icici Bank( Tulsidham Circle)",
+        "OHT": "Lalbaug",
+        "Line_MOC": "DI",
+        "Line_MOC_1": "DI",
+        "BFV_SrNo": "21LC310421",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°16'13.7N",
+        "longitude_dms": "73°11'47.3E",
+        "latitude": 22.27047222222222,
+        "longitude": 73.19647222222223
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19852777777778,
+          22.277166666666666
+        ]
+      },
+      "properties": {
+        "SrNo": 78,
+        "Location": "Opposite Jigar Soni'S Clinic Near Reliance Circle",
+        "OHT": "Lalbaug",
+        "Line_MOC": "CI",
+        "Line_MOC_1": "CI",
+        "BFV_SrNo": "21HC312113",
+        "BFV_Size": "300mm",
+        "latitude_dms": "22°16'37.8N",
+        "longitude_dms": "73°11'54.7E",
+        "latitude": 22.277166666666666,
+        "longitude": 73.19852777777778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19872222222222,
+          22.277
+        ]
+      },
+      "properties": {
+        "SrNo": 79,
+        "Location": "Opposite Jigar Soni'S Clinic Near Reliance Circle Main Line -2",
+        "OHT": "Lalbaug",
+        "Line_MOC": "DI",
+        "Line_MOC_1": "DI",
+        "BFV_SrNo": "21HC312138",
+        "BFV_Size": "300mm",
+        "latitude_dms": "22°16'37.2N",
+        "longitude_dms": "73°11'55.4E",
+        "latitude": 22.277,
+        "longitude": 73.19872222222222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20733333333334,
+          22.282083333333333
+        ]
+      },
+      "properties": {
+        "SrNo": 83,
+        "Location": "Opposite Police Headquarters Sump Line 1",
+        "OHT": "Lalbaug",
+        "Line_MOC": "CI",
+        "Line_MOC_1": "CI",
+        "BFV_SrNo": "21JC312103",
+        "BFV_Size": "300mm",
+        "latitude_dms": "22°16'55.5N",
+        "longitude_dms": "73°12'26.4E",
+        "latitude": 22.282083333333333,
+        "longitude": 73.20733333333334
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19611111111111,
+          22.26597222222222
+        ]
+      },
+      "properties": {
+        "SrNo": 85,
+        "Location": "Opposite Shree Vraj Hospital",
+        "OHT": "Lalbaug",
+        "Line_MOC": "CI",
+        "Line_MOC_1": "CI",
+        "BFV_SrNo": "21JC308134",
+        "BFV_Size": "200mm",
+        "latitude_dms": "22°15'57.5N",
+        "longitude_dms": "73°11'46.0E",
+        "latitude": 22.26597222222222,
+        "longitude": 73.19611111111111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19749917518592,
+          22.278546718959294
+        ]
+      },
+      "properties": {
+        "SrNo": 90,
+        "Location": "Sales Corner Line-3",
+        "OHT": "Lalbaug",
+        "Line_MOC": "CI",
+        "Line_MOC_1": "CI",
+        "BFV_SrNo": "21HC312132",
+        "BFV_Size": "300mm",
+        "latitude_dms": "22°16'42.7N",
+        "longitude_dms": "73°11'50.4E",
+        "latitude": 22.278546718959294,
+        "longitude": 73.19749917518592
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19661111111111,
+          22.271805555555556
+        ]
+      },
+      "properties": {
+        "SrNo": 91,
+        "Location": "Saraswat Co Op Bank Ltd",
+        "OHT": "Lalbaug",
+        "Line_MOC": "DI",
+        "Line_MOC_1": "DI",
+        "BFV_SrNo": "21LC310452",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°16'18.5N",
+        "longitude_dms": "73°11'47.8E",
+        "latitude": 22.271805555555556,
+        "longitude": 73.19661111111111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20841666666666,
+          22.283
+        ]
+      },
+      "properties": {
+        "SrNo": 103,
+        "Location": "Toward Drm Office Near Railway",
+        "OHT": "Lalbaug",
+        "Line_MOC": "CI",
+        "Line_MOC_1": "CI",
+        "BFV_SrNo": "21FC316111",
+        "BFV_Size": "400mm",
+        "latitude_dms": "22°16'58.8N",
+        "longitude_dms": "73°12'30.3E",
+        "latitude": 22.283,
+        "longitude": 73.20841666666666
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20775,
+          22.282222222222224
+        ]
+      },
+      "properties": {
+        "SrNo": 104,
+        "Location": "Toward Drm Office Near Railway",
+        "OHT": "Lalbaug",
+        "Line_MOC": "CI",
+        "Line_MOC_1": "CI",
+        "BFV_SrNo": "21MC310317",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°16'56.0N",
+        "longitude_dms": "73°12'27.9E",
+        "latitude": 22.282222222222224,
+        "longitude": 73.20775
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19648652114174,
+          22.281614560587077
+        ]
+      },
+      "properties": {
+        "SrNo": 107,
+        "Location": "Toward Jagannath Puram Society",
+        "OHT": "Lalbaug",
+        "Line_MOC": "CI",
+        "Line_MOC_1": "CI",
+        "BFV_SrNo": "21LC310449",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°16'54.4N",
+        "longitude_dms": "73°11'47.5E",
+        "latitude": 22.281614560587077,
+        "longitude": 73.19648652114174
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1945,
+          22.267722222222222
+        ]
+      },
+      "properties": {
+        "SrNo": 108,
+        "Location": "Toward Kamalesh Nagar",
+        "OHT": "Lalbaug",
+        "Line_MOC": "DI",
+        "Line_MOC_1": "DI",
+        "BFV_SrNo": "21LC310427",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°16'3.8N",
+        "longitude_dms": "73°11'40.2E",
+        "latitude": 22.267722222222222,
+        "longitude": 73.1945
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1918160193541,
+          22.278230676447784
+        ]
+      },
+      "properties": {
+        "SrNo": 112,
+        "Location": "Toward Manjalpur Gham Line- 2",
+        "OHT": "Lalbaug",
+        "Line_MOC": "DI",
+        "Line_MOC_1": "DI",
+        "BFV_SrNo": "21MC310124",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°16'41.3N",
+        "longitude_dms": "73°11'30.7E",
+        "latitude": 22.278230676447784,
+        "longitude": 73.1918160193541
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19716666666666,
+          22.27311111111111
+        ]
+      },
+      "properties": {
+        "SrNo": 119,
+        "Location": "Toward Shanti Villa Duplex Line 1",
+        "OHT": "Lalbaug",
+        "Line_MOC": "DI",
+        "Line_MOC_1": "DI",
+        "BFV_SrNo": "21JC308137",
+        "BFV_Size": "200mm",
+        "latitude_dms": "22°16'23.2N",
+        "longitude_dms": "73°11'49.8E",
+        "latitude": 22.27311111111111,
+        "longitude": 73.19716666666666
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19727777777777,
+          22.27316666666667
+        ]
+      },
+      "properties": {
+        "SrNo": 120,
+        "Location": "Toward Shanti Villa Duplex Line 2",
+        "OHT": "Lalbaug",
+        "Line_MOC": "CI",
+        "Line_MOC_1": "CI",
+        "BFV_SrNo": "21LC308137",
+        "BFV_Size": "200mm",
+        "latitude_dms": "22°16'23.4N",
+        "longitude_dms": "73°11'50.2E",
+        "latitude": 22.27316666666667,
+        "longitude": 73.19727777777777
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21208333333334,
+          22.27536111111111
+        ]
+      },
+      "properties": {
+        "SrNo": 142,
+        "Location": "Towards Ranjit Nagar Line-1",
+        "OHT": "Lalbaug",
+        "Line_MOC": "CI",
+        "Line_MOC_1": "CI",
+        "BFV_SrNo": "21HC308107",
+        "BFV_Size": "200mm",
+        "latitude_dms": "22°16'31.3N",
+        "longitude_dms": "73°12'43.5E",
+        "latitude": 22.27536111111111,
+        "longitude": 73.21208333333334
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21211111111111,
+          22.27536111111111
+        ]
+      },
+      "properties": {
+        "SrNo": 143,
+        "Location": "Towards Ranjit Nagar Line-2",
+        "OHT": "Lalbaug",
+        "Line_MOC": "CI",
+        "Line_MOC_1": "CI",
+        "BFV_SrNo": "21HC308144",
+        "BFV_Size": "200mm",
+        "latitude_dms": "22°16'31.3N",
+        "longitude_dms": "73°12'43.6E",
+        "latitude": 22.27536111111111,
+        "longitude": 73.21211111111111
+      }
+    }
+  ]
+}

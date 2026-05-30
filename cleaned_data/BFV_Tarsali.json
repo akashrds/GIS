@@ -1,0 +1,621 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.1986111111111,
+          22.25761111111111
+        ]
+      },
+      "properties": {
+        "SrNo": 2,
+        "Location": "133. Near Bhagat Colony",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21LC310437",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°15'27.4N",
+        "longitude_dms": "73°11'55.0E",
+        "latitude": 22.25761111111111,
+        "longitude": 73.1986111111111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19938888888889,
+          22.25786111111111
+        ]
+      },
+      "properties": {
+        "SrNo": 5,
+        "Location": "At Susen Circle Near Brahmani Vada Pav",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21FC312117",
+        "BFV_Size": "300mm",
+        "latitude_dms": "22°15'28.3N",
+        "longitude_dms": "73°11'57.8E",
+        "latitude": 22.25786111111111,
+        "longitude": 73.19938888888889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21427777777778,
+          22.256027777777778
+        ]
+      },
+      "properties": {
+        "SrNo": 8,
+        "Location": "Beside Rajdeep Complex",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21LC310447",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°15'21.7N",
+        "longitude_dms": "73°12'51.4E",
+        "latitude": 22.256027777777778,
+        "longitude": 73.21427777777778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21583333333334,
+          22.262333333333334
+        ]
+      },
+      "properties": {
+        "SrNo": 16,
+        "Location": "Main Line Near Maatrading.( Milk Center)",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21LC310446",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°15'44.4N",
+        "longitude_dms": "73°12'57.0E",
+        "latitude": 22.262333333333334,
+        "longitude": 73.21583333333334
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21736111111112,
+          22.258277777777778
+        ]
+      },
+      "properties": {
+        "SrNo": 17,
+        "Location": "Main Line Tarsali Oht Outlet",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21HC308102",
+        "BFV_Size": "200mm",
+        "latitude_dms": "22°15'29.8N",
+        "longitude_dms": "73°13'2.5E",
+        "latitude": 22.258277777777778,
+        "longitude": 73.21736111111112
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21719444444444,
+          22.258222222222223
+        ]
+      },
+      "properties": {
+        "SrNo": 19,
+        "Location": "Main Line Tarsali Oht Outlet  Line-1",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21LC310465",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°15'29.6N",
+        "longitude_dms": "73°13'1.9E",
+        "latitude": 22.258222222222223,
+        "longitude": 73.21719444444444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21736111111112,
+          22.258277777777778
+        ]
+      },
+      "properties": {
+        "SrNo": 20,
+        "Location": "Main Line Tarsali Oht Outlet  Line-2",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "BFV_SrNo": "21LC318411",
+        "BFV_Size": "450mm",
+        "latitude_dms": "22°15'29.8N",
+        "longitude_dms": "73°13'2.5E",
+        "latitude": 22.258277777777778,
+        "longitude": 73.21736111111112
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21747222222223,
+          22.25825
+        ]
+      },
+      "properties": {
+        "SrNo": 21,
+        "Location": "Main Line Tarsali Outlet Line Size(actual line size 500 mm)",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21LC318408",
+        "BFV_Size": "450mm",
+        "latitude_dms": "22°15'29.7N",
+        "longitude_dms": "73°13'2.9E",
+        "latitude": 22.25825,
+        "longitude": 73.21747222222223
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21755555555555,
+          22.25825
+        ]
+      },
+      "properties": {
+        "SrNo": 22,
+        "Location": "Main line tarsali tank line -5",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21JC324001",
+        "BFV_Size": "600mm",
+        "latitude_dms": "22°15'29.7N",
+        "longitude_dms": "73°13'3.2E",
+        "latitude": 22.25825,
+        "longitude": 73.21755555555555
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21744444444444,
+          22.258194444444445
+        ]
+      },
+      "properties": {
+        "SrNo": 25,
+        "Location": "Mainline Tarsali Oht Outlet Line-2",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21LC318407",
+        "BFV_Size": "450mm",
+        "latitude_dms": "22°15'29.5N",
+        "longitude_dms": "73°13'2.8E",
+        "latitude": 22.258194444444445,
+        "longitude": 73.21744444444444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2165,
+          22.257277777777777
+        ]
+      },
+      "properties": {
+        "SrNo": 26,
+        "Location": "Mainline Towards Vishal Nagar 200Mm",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "BFV_SrNo": "21HC308119",
+        "BFV_Size": "200mm",
+        "latitude_dms": "22°15'26.2N",
+        "longitude_dms": "73°12'59.4E",
+        "latitude": 22.257277777777777,
+        "longitude": 73.2165
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21658333333333,
+          22.25686111111111
+        ]
+      },
+      "properties": {
+        "SrNo": 23,
+        "Location": "Main Line Towards Vishal Nagar Line-2",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "BFV_SrNo": "21FC316104",
+        "BFV_Size": "400mm",
+        "latitude_dms": "22°15'24.7N",
+        "longitude_dms": "73°12'59.7E",
+        "latitude": 22.25686111111111,
+        "longitude": 73.21658333333333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2165,
+          22.256944444444443
+        ]
+      },
+      "properties": {
+        "SrNo": 27,
+        "Location": "Mainline Towards Vishal Nagar 300Mm",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "BFV_SrNo": "21HC312115",
+        "BFV_Size": "300mm",
+        "latitude_dms": "22°15'25.0N",
+        "longitude_dms": "73°12'59.4E",
+        "latitude": 22.256944444444443,
+        "longitude": 73.2165
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2166388888889,
+          22.250888888888888
+        ]
+      },
+      "properties": {
+        "SrNo": 36,
+        "Location": "Near Goverment School",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21HC308142",
+        "BFV_Size": "200mm",
+        "latitude_dms": "22°15'3.2N",
+        "longitude_dms": "73°12'59.9E",
+        "latitude": 22.250888888888888,
+        "longitude": 73.2166388888889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20383333333334,
+          22.25663888888889
+        ]
+      },
+      "properties": {
+        "SrNo": 41,
+        "Location": "Near Manisha Hospital",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "BFV_SrNo": "21JC308147",
+        "BFV_Size": "200mm",
+        "latitude_dms": "22°15'23.9N",
+        "longitude_dms": "73°12'13.8E",
+        "latitude": 22.25663888888889,
+        "longitude": 73.20383333333334
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.19491666666667,
+          22.245
+        ]
+      },
+      "properties": {
+        "SrNo": 60,
+        "Location": "Opposite Airforce Station Makkarpura",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "BFV_SrNo": "21HC312121",
+        "BFV_Size": "300mm",
+        "latitude_dms": "22°14'42.0N",
+        "longitude_dms": "73°11'41.7E",
+        "latitude": 22.245,
+        "longitude": 73.19491666666667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22302777777777,
+          22.266472222222223
+        ]
+      },
+      "properties": {
+        "SrNo": 65,
+        "Location": "Opposite Sidharth Magnum Plus",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21HC308130",
+        "BFV_Size": "200mm",
+        "latitude_dms": "22°15'59.3N",
+        "longitude_dms": "73°13'22.9E",
+        "latitude": 22.266472222222223,
+        "longitude": 73.22302777777777
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22277777777778,
+          22.266416666666668
+        ]
+      },
+      "properties": {
+        "SrNo": 66,
+        "Location": "Opposite Sidharth Magnum Plus",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21HC312102",
+        "BFV_Size": "300mm",
+        "latitude_dms": "22°15'59.1N",
+        "longitude_dms": "73°13'22.0E",
+        "latitude": 22.266416666666668,
+        "longitude": 73.22277777777778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21133333333333,
+          22.26238888888889
+        ]
+      },
+      "properties": {
+        "SrNo": 72,
+        "Location": "Shanti Nagar Near Ganesh Pan",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21LC310459",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°15'44.6N",
+        "longitude_dms": "73°12'40.8E",
+        "latitude": 22.26238888888889,
+        "longitude": 73.21133333333333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21683333333333,
+          22.25627777777778
+        ]
+      },
+      "properties": {
+        "SrNo": 78,
+        "Location": "Tarsali Crossing",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21JC308136",
+        "BFV_Size": "200mm",
+        "latitude_dms": "22°15'22.6N",
+        "longitude_dms": "73°13'0.6E",
+        "latitude": 22.25627777777778,
+        "longitude": 73.21683333333333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20283333333333,
+          22.256722222222223
+        ]
+      },
+      "properties": {
+        "SrNo": 80,
+        "Location": "Toward Anand Baug Society-2",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "BFV_SrNo": "21HC308105",
+        "BFV_Size": "200mm",
+        "latitude_dms": "22°15'24.2N",
+        "longitude_dms": "73°12'10.2E",
+        "latitude": 22.256722222222223,
+        "longitude": 73.20283333333333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21941666666666,
+          22.26072222222222
+        ]
+      },
+      "properties": {
+        "SrNo": 104,
+        "Location": "Towards Kamla Park Line 1",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21JC308138",
+        "BFV_Size": "200mm",
+        "latitude_dms": "22°15'38.6N",
+        "longitude_dms": "73°13'9.9E",
+        "latitude": 22.26072222222222,
+        "longitude": 73.21941666666666
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21147222222223,
+          22.248666666666665
+        ]
+      },
+      "properties": {
+        "SrNo": 105,
+        "Location": "Towards Madhav Park Tarsal",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21MC310304",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°14'55.2N",
+        "longitude_dms": "73°12'41.3E",
+        "latitude": 22.248666666666665,
+        "longitude": 73.21147222222223
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22525,
+          22.274583333333332
+        ]
+      },
+      "properties": {
+        "SrNo": 118,
+        "Location": "Towards Samruddhi Residency",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21LC310436",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°16'28.5N",
+        "longitude_dms": "73°13'30.9E",
+        "latitude": 22.274583333333332,
+        "longitude": 73.22525
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22525,
+          22.274638888888887
+        ]
+      },
+      "properties": {
+        "SrNo": 119,
+        "Location": "Towards Samruddhi Residency",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21hc308146",
+        "BFV_Size": "200mm",
+        "latitude_dms": "22°16'28.7N",
+        "longitude_dms": "73°13'30.9E",
+        "latitude": 22.274638888888887,
+        "longitude": 73.22525
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22530555555555,
+          22.27466666666667
+        ]
+      },
+      "properties": {
+        "SrNo": 120,
+        "Location": "Towards Samruddhi Residency(additional line)",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21hc308146",
+        "BFV_Size": "200mm",
+        "latitude_dms": "22°16'28.8N",
+        "longitude_dms": "73°13'31.1E",
+        "latitude": 22.27466666666667,
+        "longitude": 73.22530555555555
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21758333333334,
+          22.257055555555556
+        ]
+      },
+      "properties": {
+        "SrNo": 136,
+        "Location": "Towards Vijay Nagar",
+        "OHT": "Tarsali",
+        "Line_MOC": "CI",
+        "BFV_SrNo": "21MC310102",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°15'25.4N",
+        "longitude_dms": "73°13'3.3E",
+        "latitude": 22.257055555555556,
+        "longitude": 73.21758333333334
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22083333333333,
+          22.263472222222223
+        ]
+      },
+      "properties": {
+        "SrNo": 137,
+        "Location": "Towars Kapileshwar Road",
+        "OHT": "Tarsali",
+        "Line_MOC": "DI",
+        "BFV_SrNo": "21MC310108",
+        "BFV_Size": "250mm",
+        "latitude_dms": "22°15'48.5N",
+        "longitude_dms": "73°13'15.0E",
+        "latitude": 22.263472222222223,
+        "longitude": 73.22083333333333
+      }
+    }
+  ]
+}

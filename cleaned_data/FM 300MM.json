@@ -1,0 +1,107 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21740763213269,
+          22.33715340856612
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "FM 300mm",
+        "A": 22,
+        "latitude": 22.33715340856612,
+        "longitude": 73.21740763213269
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22413285008881,
+          22.32188239474146
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "FM 300mm",
+        "A": 22,
+        "latitude": 22.32188239474146,
+        "longitude": 73.22413285008881
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22416300801686,
+          22.32183182954287
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "FM 300mm",
+        "A": 22,
+        "latitude": 22.32183182954287,
+        "longitude": 73.22416300801686
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21657263449966,
+          22.320371242967646
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "FM 300mm",
+        "A": 22,
+        "latitude": 22.320371242967646,
+        "longitude": 73.21657263449966
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22089527085417,
+          22.319239030839306
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "FM 300mm",
+        "A": 22,
+        "latitude": 22.319239030839306,
+        "longitude": 73.22089527085417
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21404685566773,
+          22.3274949210229
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "FM 300mm",
+        "A": 22,
+        "latitude": 22.3274949210229,
+        "longitude": 73.21404685566773
+      }
+    }
+  ]
+}

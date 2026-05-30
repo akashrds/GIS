@@ -1,0 +1,1365 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21600823888889,
+          22.311375322222222
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 4631,
+        "Northing": "022�18?40.95116?N",
+        "Easting": "073�12?57.62966?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?40.95116?N+073�12?57.62966?E",
+        "Remarks": "",
+        "latitude": 22.311375322222222,
+        "longitude": 73.21600823888889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.220423325,
+          22.30932663888889
+        ]
+      },
+      "properties": {
+        "DLP_Type": "2DL",
+        "DLP_Sr_No": 4756,
+        "Northing": "022�18?33.57590?N",
+        "Easting": "073�13?13.52397?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?33.57590?N+073�13?13.52397?E",
+        "Remarks": "",
+        "latitude": 22.30932663888889,
+        "longitude": 73.220423325
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2206626611111,
+          22.31049
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 4394,
+        "Northing": "022�18?37.76400?N",
+        "Easting": "073�13?14.38558?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?37.76400?N+073�13?14.38558?E",
+        "Remarks": "",
+        "latitude": 22.31049,
+        "longitude": 73.2206626611111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22024868055556,
+          22.310152391666666
+        ]
+      },
+      "properties": {
+        "DLP_Type": "2DL",
+        "DLP_Sr_No": 4748,
+        "Northing": "022�18?36.54861?N",
+        "Easting": "073�13?12.89525?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?36.54861?N+073�13?12.89525?E",
+        "Remarks": "",
+        "latitude": 22.310152391666666,
+        "longitude": 73.22024868055556
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2213942,
+          22.308192752777778
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 4770,
+        "Northing": "022�18?29.49391?N",
+        "Easting": "073�13?17.01912?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?29.49391?N+073�13?17.01912?E",
+        "Remarks": "",
+        "latitude": 22.308192752777778,
+        "longitude": 73.2213942
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2214953138889,
+          22.30826014722222
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 4755,
+        "Northing": "022�18?29.73653?N",
+        "Easting": "073�13?17.38313?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?29.73653?N+073�13?17.38313?E",
+        "Remarks": "",
+        "latitude": 22.30826014722222,
+        "longitude": 73.2214953138889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21867647777778,
+          22.312020955555557
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 4648,
+        "Northing": "022�18?43.27544?N",
+        "Easting": "073�13?07.23532?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?43.27544?N+073�13?07.23532?E",
+        "Remarks": "",
+        "latitude": 22.312020955555557,
+        "longitude": 73.21867647777778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22110067222222,
+          22.310803786111112
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 4416,
+        "Northing": "022�18?38.89363?N",
+        "Easting": "073�13?15.96242?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?38.89363?N+073�13?15.96242?E",
+        "Remarks": "",
+        "latitude": 22.310803786111112,
+        "longitude": 73.22110067222222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21274628611111,
+          22.307903536111112
+        ]
+      },
+      "properties": {
+        "DLP_Type": "2DL",
+        "DLP_Sr_No": 4409,
+        "Northing": "022�18?28.45273?N",
+        "Easting": "073�12?45.88663?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?28.45273?N+073�12?45.88663?E",
+        "Remarks": "",
+        "latitude": 22.307903536111112,
+        "longitude": 73.21274628611111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.217627525,
+          22.311721619444445
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 4682,
+        "Northing": "022�18?42.19783?N",
+        "Easting": "073�13?03.45909?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?42.19783?N+073�13?03.45909?E",
+        "Remarks": "",
+        "latitude": 22.311721619444445,
+        "longitude": 73.217627525
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.216927275,
+          22.311816486111113
+        ]
+      },
+      "properties": {
+        "DLP_Type": "2DL",
+        "DLP_Sr_No": 4733,
+        "Northing": "022�18?42.53935?N",
+        "Easting": "073�13?00.93819?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?42.53935?N+073�13?00.93819?E",
+        "Remarks": "",
+        "latitude": 22.311816486111113,
+        "longitude": 73.216927275
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.211987975,
+          22.307268875
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 4344,
+        "Northing": "022�18?26.16795?N",
+        "Easting": "073�12?43.15671?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?26.16795?N+073�12?43.15671?E",
+        "Remarks": "",
+        "latitude": 22.307268875,
+        "longitude": 73.211987975
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22053238055555,
+          22.312764394444443
+        ]
+      },
+      "properties": {
+        "DLP_Type": "2DL",
+        "DLP_Sr_No": 4959,
+        "Northing": "022�18?45.95182?N",
+        "Easting": "073�13?13.91657?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?45.95182?N+073�13?13.91657?E",
+        "Remarks": "",
+        "latitude": 22.312764394444443,
+        "longitude": 73.22053238055555
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21978998611111,
+          22.308918855555554
+        ]
+      },
+      "properties": {
+        "DLP_Type": "2DL",
+        "DLP_Sr_No": 4647,
+        "Northing": "022�18?32.10788?N",
+        "Easting": "073�13?11.24395?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?32.10788?N+073�13?11.24395?E",
+        "Remarks": "",
+        "latitude": 22.308918855555554,
+        "longitude": 73.21978998611111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22033394166667,
+          22.309599475
+        ]
+      },
+      "properties": {
+        "DLP_Type": "2DL",
+        "DLP_Sr_No": 4753,
+        "Northing": "022�18?34.55811?N",
+        "Easting": "073�13?13.20219?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?34.55811?N+073�13?13.20219?E",
+        "Remarks": "",
+        "latitude": 22.309599475,
+        "longitude": 73.22033394166667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2166880861111,
+          22.311696438888887
+        ]
+      },
+      "properties": {
+        "DLP_Type": "2DL",
+        "DLP_Sr_No": 4679,
+        "Northing": "022�18?42.10718?N",
+        "Easting": "073�13?00.07711?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?42.10718?N+073�13?00.07711?E",
+        "Remarks": "",
+        "latitude": 22.311696438888887,
+        "longitude": 73.2166880861111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22193643888889,
+          22.307753858333335
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 4629,
+        "Northing": "022�18?27.91389?N",
+        "Easting": "073�13?18.97118?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?27.91389?N+073�13?18.97118?E",
+        "Remarks": "",
+        "latitude": 22.307753858333335,
+        "longitude": 73.22193643888889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22229813055556,
+          22.307395316666668
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 4764,
+        "Northing": "022�18?26.62314?N",
+        "Easting": "073�13?20.27327?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?26.62314?N+073�13?20.27327?E",
+        "Remarks": "",
+        "latitude": 22.307395316666668,
+        "longitude": 73.22229813055556
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22310220555555,
+          22.312279172222222
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 4354,
+        "Northing": "022�18?44.20502?N",
+        "Easting": "073�13?23.16794?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?44.20502?N+073�13?23.16794?E",
+        "Remarks": "",
+        "latitude": 22.312279172222222,
+        "longitude": 73.22310220555555
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22148440277778,
+          22.311127258333332
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 4334,
+        "Northing": "022�18?40.05813?N",
+        "Easting": "073�13?17.34385?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?40.05813?N+073�13?17.34385?E",
+        "Remarks": "",
+        "latitude": 22.311127258333332,
+        "longitude": 73.22148440277778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22053913333333,
+          22.312365208333333
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 4688,
+        "Northing": "022�18?44.51475?N",
+        "Easting": "073�13?13.94088?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?44.51475?N+073�13?13.94088?E",
+        "Remarks": "",
+        "latitude": 22.312365208333333,
+        "longitude": 73.22053913333333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.222223075,
+          22.311595152777777
+        ]
+      },
+      "properties": {
+        "DLP_Type": "2DL",
+        "DLP_Sr_No": 4752,
+        "Northing": "022�18?41.74255?N",
+        "Easting": "073�13?20.00307?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?41.74255?N+073�13?20.00307?E",
+        "Remarks": "",
+        "latitude": 22.311595152777777,
+        "longitude": 73.222223075
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21466116111111,
+          22.31125246111111
+        ]
+      },
+      "properties": {
+        "DLP_Type": "2DL",
+        "DLP_Sr_No": 4975,
+        "Northing": "022�18?40.50886?N",
+        "Easting": "073�12?52.78018?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?40.50886?N+073�12?52.78018?E",
+        "Remarks": "",
+        "latitude": 22.31125246111111,
+        "longitude": 73.21466116111111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21467149166666,
+          22.310030152777777
+        ]
+      },
+      "properties": {
+        "DLP_Type": "2DL",
+        "DLP_Sr_No": 4747,
+        "Northing": "022�18?36.10855?N",
+        "Easting": "073�12?52.81737?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?36.10855?N+073�12?52.81737?E",
+        "Remarks": "",
+        "latitude": 22.310030152777777,
+        "longitude": 73.21467149166666
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21466446944444,
+          22.309459641666667
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 5002,
+        "Northing": "022�18?34.05471?N",
+        "Easting": "073�12?52.79209?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?34.05471?N+073�12?52.79209?E",
+        "Remarks": "",
+        "latitude": 22.309459641666667,
+        "longitude": 73.21466446944444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21466044166667,
+          22.310729991666665
+        ]
+      },
+      "properties": {
+        "DLP_Type": "3DL",
+        "DLP_Sr_No": 4787,
+        "Northing": "022�18?38.62797?N",
+        "Easting": "073�12?52.77759?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?38.62797?N+073�12?52.77759?E",
+        "Remarks": "",
+        "latitude": 22.310729991666665,
+        "longitude": 73.21466044166667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22085358333334,
+          22.30903913888889
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 4772,
+        "Northing": "022�18?32.54090?N",
+        "Easting": "073�13?15.07290?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?32.54090?N+073�13?15.07290?E",
+        "Remarks": "",
+        "latitude": 22.30903913888889,
+        "longitude": 73.22085358333334
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22213894444444,
+          22.31134151111111
+        ]
+      },
+      "properties": {
+        "DLP_Type": "2DL",
+        "DLP_Sr_No": 4442,
+        "Northing": "022�18?40.82944?N",
+        "Easting": "073�13?19.70020?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?40.82944?N+073�13?19.70020?E",
+        "Remarks": "",
+        "latitude": 22.31134151111111,
+        "longitude": 73.22213894444444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22117456111111,
+          22.31063667777778
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 4395,
+        "Northing": "022�18?38.29204?N",
+        "Easting": "073�13?16.22842?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?38.29204?N+073�13?16.22842?E",
+        "Remarks": "",
+        "latitude": 22.31063667777778,
+        "longitude": 73.22117456111111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21769715,
+          22.311629572222223
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 4634,
+        "Northing": "022�18?41.86646?N",
+        "Easting": "073�13?03.70974?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?41.86646?N+073�13?03.70974?E",
+        "Remarks": "",
+        "latitude": 22.311629572222223,
+        "longitude": 73.21769715
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21536902777778,
+          22.311844430555556
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 4708,
+        "Northing": "022�18?42.63995?N",
+        "Easting": "073�12?55.32850?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?42.63995?N+073�12?55.32850?E",
+        "Remarks": "",
+        "latitude": 22.311844430555556,
+        "longitude": 73.21536902777778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21577692222222,
+          22.311665394444443
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 4649,
+        "Northing": "022�18?41.99542?N",
+        "Easting": "073�12?56.79692?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?41.99542?N+073�12?56.79692?E",
+        "Remarks": "",
+        "latitude": 22.311665394444443,
+        "longitude": 73.21577692222222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22194853333333,
+          22.307510116666666
+        ]
+      },
+      "properties": {
+        "DLP_Type": "3DL",
+        "DLP_Sr_No": 4806,
+        "Northing": "022�18?27.03642?N",
+        "Easting": "073�13?19.01472?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?27.03642?N+073�13?19.01472?E",
+        "Remarks": "",
+        "latitude": 22.307510116666666,
+        "longitude": 73.22194853333333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22272340277777,
+          22.311950855555555
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 4377,
+        "Northing": "022�18?43.02308?N",
+        "Easting": "073�13?21.80425?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?43.02308?N+073�13?21.80425?E",
+        "Remarks": "",
+        "latitude": 22.311950855555555,
+        "longitude": 73.22272340277777
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21819545277778,
+          22.311585008333335
+        ]
+      },
+      "properties": {
+        "DLP_Type": "2DL",
+        "DLP_Sr_No": 4754,
+        "Northing": "022�18?41.70603?N",
+        "Easting": "073�13?05.50363?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?41.70603?N+073�13?05.50363?E",
+        "Remarks": "",
+        "latitude": 22.311585008333335,
+        "longitude": 73.21819545277778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21817873055555,
+          22.31178585
+        ]
+      },
+      "properties": {
+        "DLP_Type": "2DL",
+        "DLP_Sr_No": 5391,
+        "Northing": "022�18?42.42906?N",
+        "Easting": "073�13?05.44343?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?42.42906?N+073�13?05.44343?E",
+        "Remarks": "",
+        "latitude": 22.31178585,
+        "longitude": 73.21817873055555
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.218537725,
+          22.309212725
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 4982,
+        "Northing": "022�18?33.16581?N",
+        "Easting": "073�13?06.73581?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?33.16581?N+073�13?06.73581?E",
+        "Remarks": "",
+        "latitude": 22.309212725,
+        "longitude": 73.218537725
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2206525,
+          22.306721633333332
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 4248,
+        "Northing": "022�18?24.19788?N",
+        "Easting": "073�13?14.34900?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?24.19788?N+073�13?14.34900?E",
+        "Remarks": "",
+        "latitude": 22.306721633333332,
+        "longitude": 73.2206525
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22213894444444,
+          22.31134151111111
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 4628,
+        "Northing": "022�18?40.82944?N",
+        "Easting": "073�13?19.70020?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?40.82944?N+073�13?19.70020?E",
+        "Remarks": "",
+        "latitude": 22.31134151111111,
+        "longitude": 73.22213894444444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2210451,
+          22.308562241666667
+        ]
+      },
+      "properties": {
+        "DLP_Type": "2DL",
+        "DLP_Sr_No": 4771,
+        "Northing": "022�18?30.82407?N",
+        "Easting": "073�13?15.76236?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?30.82407?N+073�13?15.76236?E",
+        "Remarks": "",
+        "latitude": 22.308562241666667,
+        "longitude": 73.2210451
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21273928055555,
+          22.307590655555554
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 4983,
+        "Northing": "022�18?27.32636?N",
+        "Easting": "073�12?45.86141?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?27.32636?N+073�12?45.86141?E",
+        "Remarks": "",
+        "latitude": 22.307590655555554,
+        "longitude": 73.21273928055555
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.219626825,
+          22.309186894444444
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 5651,
+        "Northing": "022�18?33.07282?N",
+        "Easting": "073�13?10.65657?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?33.07282?N+073�13?10.65657?E",
+        "Remarks": "",
+        "latitude": 22.309186894444444,
+        "longitude": 73.219626825
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21924414444445,
+          22.308659147222222
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 5655,
+        "Northing": "022�18?31.17293?N",
+        "Easting": "073�13?09.27892?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?31.17293?N+073�13?09.27892?E",
+        "Remarks": "",
+        "latitude": 22.308659147222222,
+        "longitude": 73.21924414444445
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22040848888889,
+          22.307233316666668
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 5635,
+        "Northing": "022�18?26.03994?N",
+        "Easting": "073�13?13.47056?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?26.03994?N+073�13?13.47056?E",
+        "Remarks": "",
+        "latitude": 22.307233316666668,
+        "longitude": 73.22040848888889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21433810833334,
+          22.308444683333335
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 5632,
+        "Northing": "022�18?30.40086?N",
+        "Easting": "073�12?51.61719?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?30.40086?N+073�12?51.61719?E",
+        "Remarks": "",
+        "latitude": 22.308444683333335,
+        "longitude": 73.21433810833334
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21380439722222,
+          22.30823642777778
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 5662,
+        "Northing": "022�18?29.65114?N",
+        "Easting": "073�12?49.69583?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?29.65114?N+073�12?49.69583?E",
+        "Remarks": "",
+        "latitude": 22.30823642777778,
+        "longitude": 73.21380439722222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21497680833333,
+          22.311705630555554
+        ]
+      },
+      "properties": {
+        "DLP_Type": "3DL",
+        "DLP_Sr_No": 5900,
+        "Northing": "022�18?42.14027?N",
+        "Easting": "073�12?53.91651?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?42.14027?N+073�12?53.91651?E",
+        "Remarks": "",
+        "latitude": 22.311705630555554,
+        "longitude": 73.21497680833333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21338683333333,
+          22.308059911111112
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 5689,
+        "Northing": "022�18?29.01568?N",
+        "Easting": "073�12?48.19260?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?29.01568?N+073�12?48.19260?E",
+        "Remarks": "",
+        "latitude": 22.308059911111112,
+        "longitude": 73.21338683333333
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21601396111112,
+          22.308830113888888
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 5682,
+        "Northing": "022�18?31.78841?N",
+        "Easting": "073�12?57.65026?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?31.78841?N+073�12?57.65026?E",
+        "Remarks": "",
+        "latitude": 22.308830113888888,
+        "longitude": 73.21601396111112
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21635722777778,
+          22.311601008333334
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 5686,
+        "Northing": "022�18?41.76363?N",
+        "Easting": "073�12?58.88602?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?41.76363?N+073�12?58.88602?E",
+        "Remarks": "",
+        "latitude": 22.311601008333334,
+        "longitude": 73.21635722777778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.217242125,
+          22.311757283333332
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 5647,
+        "Northing": "022�18?42.32622?N",
+        "Easting": "073�13?02.07165?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?42.32622?N+073�13?02.07165?E",
+        "Remarks": "",
+        "latitude": 22.311757283333332,
+        "longitude": 73.217242125
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.213598025,
+          22.308326444444443
+        ]
+      },
+      "properties": {
+        "DLP_Type": "3DL",
+        "DLP_Sr_No": 5883,
+        "Northing": "022�18?29.97520?N",
+        "Easting": "073�12?48.95289?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?29.97520?N+073�12?48.95289?E",
+        "Remarks": "",
+        "latitude": 22.308326444444443,
+        "longitude": 73.213598025
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21624705277777,
+          22.30867365
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 5683,
+        "Northing": "022�18?31.22514?N",
+        "Easting": "073�12?58.48939?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?31.22514?N+073�12?58.48939?E",
+        "Remarks": "",
+        "latitude": 22.30867365,
+        "longitude": 73.21624705277777
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21483081111111,
+          22.30858287222222
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 5659,
+        "Northing": "022�18?30.89834?N",
+        "Easting": "073�12?53.39092?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?30.89834?N+073�12?53.39092?E",
+        "Remarks": "",
+        "latitude": 22.30858287222222,
+        "longitude": 73.21483081111111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21699806944444,
+          22.308901244444446
+        ]
+      },
+      "properties": {
+        "DLP_Type": "3DL",
+        "DLP_Sr_No": 5915,
+        "Northing": "022�18?32.04448?N",
+        "Easting": "073�13?01.19305?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?32.04448?N+073�13?01.19305?E",
+        "Remarks": "",
+        "latitude": 22.308901244444446,
+        "longitude": 73.21699806944444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21049061944444,
+          22.310232075
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 5634,
+        "Northing": "022�18?36.83547?N",
+        "Easting": "073�12?37.76623?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?36.83547?N+073�12?37.76623?E",
+        "Remarks": "",
+        "latitude": 22.310232075,
+        "longitude": 73.21049061944444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21651515833334,
+          22.30884985277778
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 5674,
+        "Northing": "022�18?31.85947?N",
+        "Easting": "073�12?59.45457?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?31.85947?N+073�12?59.45457?E",
+        "Remarks": "",
+        "latitude": 22.30884985277778,
+        "longitude": 73.21651515833334
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21755251388889,
+          22.30897323888889
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 5769,
+        "Northing": "022�18?32.30366?N",
+        "Easting": "073�13?03.18905?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?32.30366?N+073�13?03.18905?E",
+        "Remarks": "",
+        "latitude": 22.30897323888889,
+        "longitude": 73.21755251388889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21690081388888,
+          22.309965958333333
+        ]
+      },
+      "properties": {
+        "DLP_Type": "2DL",
+        "DLP_Sr_No": 5489,
+        "Northing": "022�18?35.87745?N",
+        "Easting": "073�13?00.84293?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?35.87745?N+073�13?00.84293?E",
+        "Remarks": "",
+        "latitude": 22.309965958333333,
+        "longitude": 73.21690081388888
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21803039444444,
+          22.308997430555557
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 5618,
+        "Northing": "022�18?32.39075?N",
+        "Easting": "073�13?04.90942?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?32.39075?N+073�13?04.90942?E",
+        "Remarks": "",
+        "latitude": 22.308997430555557,
+        "longitude": 73.21803039444444
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21777586666667,
+          22.308807375
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 5767,
+        "Northing": "022�18?31.70655?N",
+        "Easting": "073�13?03.99312?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?31.70655?N+073�13?03.99312?E",
+        "Remarks": "",
+        "latitude": 22.308807375,
+        "longitude": 73.21777586666667
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21838064722222,
+          22.310275594444445
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 5752,
+        "Northing": "022�18?36.99214?N",
+        "Easting": "073�13?06.17033?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?36.99214?N+073�13?06.17033?E",
+        "Remarks": "",
+        "latitude": 22.310275594444445,
+        "longitude": 73.21838064722222
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.210999525,
+          22.307466766666668
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 5742,
+        "Northing": "022�18?26.88036?N",
+        "Easting": "073�12?39.59829?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?26.88036?N+073�12?39.59829?E",
+        "Remarks": "",
+        "latitude": 22.307466766666668,
+        "longitude": 73.210999525
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21697128333334,
+          22.308763552777776
+        ]
+      },
+      "properties": {
+        "DLP_Type": "3DL",
+        "DLP_Sr_No": 5899,
+        "Northing": "022�18?31.54879?N",
+        "Easting": "073�13?01.09662?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?31.54879?N+073�13?01.09662?E",
+        "Remarks": "",
+        "latitude": 22.308763552777776,
+        "longitude": 73.21697128333334
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.214756925,
+          22.30870788611111
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 5714,
+        "Northing": "022�18?31.34839?N",
+        "Easting": "073�12?53.12493?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?31.34839?N+073�12?53.12493?E",
+        "Remarks": "",
+        "latitude": 22.30870788611111,
+        "longitude": 73.214756925
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21050171388889,
+          22.30757270277778
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 5531,
+        "Northing": "022�18?27.26173?N",
+        "Easting": "073�12?37.80617?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?27.26173?N+073�12?37.80617?E",
+        "Remarks": "",
+        "latitude": 22.30757270277778,
+        "longitude": 73.21050171388889
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2104960111111,
+          22.30936064722222
+        ]
+      },
+      "properties": {
+        "DLP_Type": "3DL",
+        "DLP_Sr_No": 5454,
+        "Northing": "022�18?33.69833?N",
+        "Easting": "073�12?37.78564?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?33.69833?N+073�12?37.78564?E",
+        "Remarks": "",
+        "latitude": 22.30936064722222,
+        "longitude": 73.2104960111111
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21172664166667,
+          22.307529922222223
+        ]
+      },
+      "properties": {
+        "DLP_Type": "1DL",
+        "DLP_Sr_No": 6121,
+        "Northing": "022�18?27.10772?N",
+        "Easting": "073�12?42.21591?E",
+        "Actual_Co_": "https://www.google.com/maps/place/022�18?27.10772?N+073�12?42.21591?E",
+        "Remarks": "",
+        "latitude": 22.307529922222223,
+        "longitude": 73.21172664166667
+      }
+    }
+  ]
+}

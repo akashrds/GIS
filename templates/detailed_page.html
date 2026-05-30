@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{ location_name | title }} - Operations & Health Analyzer</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Inter', 'sans-serif'] },
+                    colors: { 
+                        primary: '#3b82f6',
+                        slateBg: '#f8fafc',
+                        brand: { blue: '#3b82f6', purple: '#a855f7', green: '#22c55e', orange: '#f97316', pink: '#ec4899', teal: '#14b8a6' }
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    
+    <style>
+        html, body { background-color: #f8fafc; overflow-y: auto !important; overflow-x: hidden; margin: 0; padding: 0; }
+        .custom-scrollbar::-webkit-scrollbar { width: 5px; height: 5px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: transparent; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 10px; }
+        .custom-scrollbar::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
+        
+        .log-table th { padding: 12px 16px; font-size: 10px; text-transform: uppercase; font-weight: 700; color: #64748b; border-bottom: 1px solid #e2e8f0; cursor: pointer; transition: background 0.2s; }
+        .log-table th:hover { background-color: #f1f5f9; color: #0f172a; }
+        .log-table td { padding: 12px 16px; font-size: 12px; color: #334155; border-bottom: 1px solid #f1f5f9; }
+        .log-table tr:hover td { background-color: #f8fafc; }
+        
+        button:disabled { opacity: 0.5; cursor: not-allowed; }
+    </style>
+</head>
+<body class="text-slate-800 font-sans min-h-screen flex flex-col custom-scrollbar">
+
+    <!-- Premium Header & Alerts -->
+    <header class="bg-white px-6 py-4 flex items-center justify-between sticky top-0 z-50 border-b border-slate-200 shadow-sm shrink-0">
+        <div class="flex items-center gap-4">
+            <a href="/" class="text-slate-400 hover:text-slate-700 transition-colors bg-slate-50 p-2 rounded-full border border-slate-100 hover:border-slate-300">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 19l-7-7 7-7"></path></svg>
+            </a>
+            <div class="flex items-center gap-3">
+                <div class="p-1.5 bg-blue-600 text-white rounded shadow-sm">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                </div>
+                <div>
+                    <h2 class="text-lg font-extrabold text-slate-800 tracking-tight leading-none">{{ location_name | upper }}</h2>
+                    <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Operations & Health Analyzer</span>
+                </div>
+            </div>
+        </div>
+        
+        <div class="flex items-center gap-4">
+            <!-- Auto Refresh Toggle -->
+            <div class="hidden md:flex items-center gap-2 mr-2">
+                <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest">Auto-Refresh</span>
+                <label class="relative inline-flex items-center cursor-pointer">
+                  <input type="checkbox" id="auto-refresh-toggle" class="sr-only peer">
+                  <div class="w-9 h-5 bg-slate-200 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-slate-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-blue-500"></div>
+                </label>
+            </div>
+
+            <!-- Alerts Dropdown -->
+            <div class="relative">
+                <button onclick="document.getElementById('alerts-dropdown').classList.toggle('hidden')" class="relative p-2 text-slate-400 hover:text-slate-600 bg-slate-50 border border-slate-200 rounded-full hover:bg-slate-100 transition-colors focus:outline-none">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"></path></svg>
+                    <span id="alert-badge" class="absolute top-0 right-0 inline-flex items-center justify-center px-1.5 py-0.5 text-[9px] font-bold leading-none text-white transform translate-x-1/4 -translate-y-1/4 bg-red-500 rounded-full hidden">0</span>
+                </button>
+                <div id="alerts-dropdown" class="hidden absolute right-0 mt-2 w-80 bg-white border border-slate-200 rounded-xl shadow-xl overflow-hidden z-50">
+                    <div class="px-4 py-3 bg-slate-50 border-b border-slate-100 flex justify-between items-center">
+                        <h3 class="text-xs font-bold text-slate-700 uppercase tracking-widest">System Alerts</h3>
+                        <span class="text-[9px] text-slate-400 cursor-pointer hover:text-primary" onclick="this.parentElement.parentElement.classList.add('hidden')">Close</span>
+                    </div>
+                    <div id="alerts-list" class="max-h-64 overflow-y-auto custom-scrollbar p-2">
+                        <div class="text-center p-4 text-xs text-slate-400">No active alerts.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-2 text-[10px] font-bold text-emerald-600 bg-emerald-50 px-3 py-1.5 rounded-full border border-emerald-200 shadow-sm">
+                <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+                <span id="extraction-time">Syncing...</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="w-full flex-grow p-4 md:p-6 lg:p-8 max-w-[1920px] mx-auto flex flex-col gap-6">
+        
+        <!-- Skeleton Loader -->
+        <div id="skeleton-loader" class="w-full flex flex-col gap-6 animate-pulse">
+            <div class="h-24 bg-slate-200 rounded-2xl w-full"></div>
+            <div class="grid grid-cols-1 xl:grid-cols-12 gap-6">
+                <div class="col-span-8 flex flex-col gap-6">
+                    <div class="grid grid-cols-3 gap-4"><div class="h-64 bg-slate-200 rounded-xl"></div><div class="h-64 bg-slate-200 rounded-xl"></div><div class="h-64 bg-slate-200 rounded-xl"></div></div>
+                </div>
+                <div class="col-span-4 flex flex-col gap-6">
+                    <div class="h-48 bg-slate-200 rounded-xl"></div>
+                    <div class="h-64 bg-slate-200 rounded-xl"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dashboard Content -->
+        <div id="dashboard-content" class="hidden flex-col gap-6">
+            
+            <!-- TOP KPI STRIP -->
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-4 lg:p-6">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-6 divide-x-0 md:divide-x divide-slate-100">
+                    <div class="flex flex-col gap-1 px-4">
+                        <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest flex items-center gap-1.5"><svg class="w-3.5 h-3.5 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg> Total Energy Today</span>
+                        <div class="text-3xl font-extrabold text-slate-900 tracking-tight" id="kpi-energy">0.00 <span class="text-sm text-slate-400 font-semibold tracking-normal">kWh</span></div>
+                    </div>
+                    <div class="flex flex-col gap-1 px-4">
+                        <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest flex items-center gap-1.5"><svg class="w-3.5 h-3.5 text-emerald-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg> Total Running Hrs</span>
+                        <div class="text-3xl font-extrabold text-slate-900 tracking-tight" id="kpi-runhrs">0h 0m</div>
+                    </div>
+                    <div class="flex flex-col gap-1 px-4">
+                        <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest flex items-center gap-1.5"><svg class="w-3.5 h-3.5 text-purple-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg> Pumps Active</span>
+                        <div class="text-3xl font-extrabold text-slate-900 tracking-tight" id="kpi-active">0 <span class="text-sm text-slate-400 font-semibold tracking-normal" id="kpi-total-pumps">/ 0</span></div>
+                    </div>
+                    <div class="flex flex-col gap-1 px-4">
+                        <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest flex items-center gap-1.5"><svg class="w-3.5 h-3.5 text-orange-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg> Estimated Cost</span>
+                        <div class="text-3xl font-extrabold text-slate-900 tracking-tight"><span class="text-xl text-slate-400 font-semibold tracking-normal pr-1">₹</span><span id="kpi-cost">0.00</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start pb-10">
+                <div class="col-span-1 xl:col-span-8 flex flex-col gap-6">
+                    <div id="pump-cards-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5"></div>
+
+                    <div class="bg-white rounded-2xl border border-slate-200 shadow-sm flex flex-col overflow-hidden mt-2 h-[420px]">
+                        <div class="p-4 border-b border-slate-200 flex justify-between items-center bg-white shrink-0">
+                            <div class="flex items-center gap-2">
+                                <svg class="w-4 h-4 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+                                <h3 class="text-[11px] font-bold text-slate-800 uppercase tracking-widest">Detailed Pump Cycle Log</h3>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <button onclick="exportToCSV()" class="text-[10px] font-bold text-slate-500 hover:text-primary uppercase tracking-widest flex items-center gap-1 bg-slate-50 border border-slate-200 px-2.5 py-1.5 rounded transition-colors">
+                                    <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg> Export
+                                </button>
+                                <div class="relative">
+                                    <svg class="w-3.5 h-3.5 absolute left-2.5 top-2 text-slate-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path></svg>
+                                    <input type="text" id="search-log" placeholder="Search..." class="pl-8 pr-3 py-1.5 border border-slate-200 rounded-md text-xs focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary/50 transition-shadow w-40 bg-slate-50">
+                                </div>
+                            </div>
+                        </div>
+                        <div class="overflow-y-auto custom-scrollbar flex-grow bg-white relative">
+                            <table class="w-full text-left log-table">
+                                <thead class="bg-slate-50 sticky top-0 z-10 shadow-sm">
+                                    <tr>
+                                        <th onclick="sortTable('startTs')">Date <span class="text-[8px] opacity-50">↕</span></th>
+                                        <th onclick="sortTable('pumpNum')">Pump <span class="text-[8px] opacity-50">↕</span></th>
+                                        <th>Start Time</th>
+                                        <th>End Time</th>
+                                        <th onclick="sortTable('durationMs')">Duration <span class="text-[8px] opacity-50">↕</span></th>
+                                        <th onclick="sortTable('energy')">Energy (kWh) <span class="text-[8px] opacity-50">↕</span></th>
+                                    </tr>
+                                </thead>
+                                <tbody id="cycle-log-body"></tbody>
+                            </table>
+                        </div>
+                        <div class="p-3 border-t border-slate-100 flex justify-between items-center text-xs text-slate-500 bg-white shrink-0">
+                            <span id="table-entry-info">Showing 0 to 0 of 0 entries</span>
+                            <div class="flex gap-1.5">
+                                <button id="btn-prev" class="px-3 py-1 border border-slate-200 bg-white rounded text-slate-600 hover:bg-slate-50 shadow-sm transition-colors" disabled>&lt; Prev</button>
+                                <button id="btn-next" class="px-3 py-1 border border-slate-200 bg-white rounded text-slate-600 hover:bg-slate-50 shadow-sm transition-colors" disabled>Next &gt;</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-span-1 xl:col-span-4 flex flex-col gap-5">
+                    <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5">
+                        <div class="flex justify-between items-center mb-6">
+                            <h3 class="text-[11px] font-bold text-slate-600 uppercase tracking-widest">Pump Operating State Timeline</h3>
+                        </div>
+                        <div class="relative w-full h-48">
+                            <canvas id="timeline-chart"></canvas>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl border border-slate-200 shadow-sm p-5">
+                        <div class="flex justify-between items-center mb-6">
+                            <h3 class="text-[11px] font-bold text-slate-600 uppercase tracking-widest">Daily Energy Consumption (kWh)</h3>
+                        </div>
+                        <div class="relative w-full h-56">
+                            <canvas id="bar-chart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        const deviceId = "{{ device_id }}";
+        const chartColors = ['#3b82f6', '#a855f7', '#22c55e', '#f97316', '#ec4899', '#14b8a6'];
+        
+        let dashboardCharts = [];
+        let barChartInstance = null;
+        let globalAllCycles = [];
+        let filteredCycles = [];
+        let globalSortedPumps = [];
+        let currentSortCol = 'startTs';
+        let currentSortAsc = false;
+        let currentPage = 1;
+        const rowsPerPage = 6;
+        let autoRefreshInterval = null;
+
+        function formatDuration(ms) {
+            if(ms <= 0) return `00h 00m`;
+            let totalMins = Math.floor(ms / 60000);
+            let hrs = Math.floor(totalMins / 60);
+            let mins = totalMins % 60;
+            return `${hrs.toString().padStart(2, '0')}h ${mins.toString().padStart(2, '0')}m`;
+        }
+        function formatTime(ts) { return new Date(ts).toLocaleTimeString([], {hour: '2-digit', minute:'2-digit', hour12: false}); }
+        function formatDate(ts) { let dt = new Date(ts); return `${dt.getDate().toString().padStart(2,'0')}-${(dt.getMonth()+1).toString().padStart(2,'0')}-${dt.getFullYear().toString().substr(-2)}`; }
+
+        document.getElementById('auto-refresh-toggle').addEventListener('change', (e) => {
+            if(e.target.checked) autoRefreshInterval = setInterval(() => fetchData(true), 30000); 
+            else clearInterval(autoRefreshInterval);
+        });
+
+        // 🚀 SAFE Caching Fetch Pipeline
+        function fetchData(forceRefresh = false) {
+            document.getElementById('extraction-time').innerText = `Syncing...`;
+            const cacheKey = `telemetry_cache_${deviceId}`;
+
+            // Instantly load from sessionStorage if available and fresh (< 2 mins)
+            if (!forceRefresh) {
+                const cachedStr = sessionStorage.getItem(cacheKey);
+                if (cachedStr) {
+                    try {
+                        const parsedCache = JSON.parse(cachedStr);
+                        if (Date.now() - parsedCache.timestamp < 120000) {
+                            console.log("⚡ Loaded instantly from browser cache!");
+                            processAndRender(parsedCache.data);
+                            return;
+                        }
+                    } catch(e) { console.error("Cache parsing error", e); }
+                }
+            }
+
+            // Fallback: Fetch from API
+            fetch(`/api/telemetry/${deviceId}`)
+                .then(res => res.json())
+                .then(data => {
+                    if(data.error) throw new Error(data.error);
+                    
+                    // SAFELY CACHE DATA
+                    try {
+                        sessionStorage.setItem(cacheKey, JSON.stringify({ timestamp: Date.now(), data: data }));
+                    } catch (e) {
+                        console.warn("⚠️ Data payload too large for browser cache. Bypassing safely.");
+                    }
+                    
+                    processAndRender(data);
+                })
+                .catch(err => {
+                    document.getElementById('skeleton-loader').classList.add('hidden');
+                    document.getElementById('dashboard-content').classList.remove('hidden');
+                    document.getElementById('dashboard-content').innerHTML = `<div class="bg-red-50 text-red-600 p-6 rounded-2xl border border-red-100 shadow-sm font-medium text-center">Error Loading Telemetry: ${err.message}</div>`;
+                });
+        }
+
+        fetchData();
+
+        function processAndRender(data) {
+            document.getElementById('skeleton-loader').classList.add('hidden');
+            document.getElementById('dashboard-content').classList.remove('hidden');
+            document.getElementById('dashboard-content').classList.add('flex');
+            
+            let timeStr = new Date().toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'});
+            document.getElementById('extraction-time').innerText = `Extracted: ${timeStr}`;
+
+            if (!data || Object.keys(data).length === 0) return;
+
+            dashboardCharts.forEach(c => c.destroy());
+            dashboardCharts = [];
+            document.getElementById('alerts-list').innerHTML = '';
+            let activeAlerts = 0;
+
+            let pumpNumbers = new Set();
+            for (let k in data) { let match = k.match(/^EM(\d+)_ENERGY$/); if (match) pumpNumbers.add(match[1]); }
+            globalSortedPumps = Array.from(pumpNumbers).sort((a, b) => parseInt(a) - parseInt(b));
+            
+            let cardsContainer = document.getElementById('pump-cards-container');
+            cardsContainer.innerHTML = '';
+            
+            let allCycles = [];
+            let pumpEnergies = [];
+            let pumpLabels = [];
+            let timelineDatasets = [];
+
+            let totalDashboardEnergy = 0;
+            let totalDashboardRunningMs = 0;
+            let activePumpsCount = 0;
+            
+            const startOfToday = new Date().setHours(0, 0, 0, 0);
+
+            globalSortedPumps.forEach((num, index) => {
+                let energyKey = `EM${num}_ENERGY`;
+                let statusKey = `PUMP${num}_STATUS`;
+                let currentKey = `EM${num}_AVG_CURRENT`;
+                
+                let themeColor = chartColors[index % chartColors.length];
+                let pumpLabel = `PUMP ${num}`;
+                pumpLabels.push(pumpLabel);
+
+                if (data[energyKey] && data[energyKey].length > 0) {
+                    let sArr = data[statusKey] || [];
+                    let eArr = data[energyKey] || [];
+                    let sortedStatus = [...sArr].sort((a,b) => a.ts - b.ts);
+                    let sortedEnergy = [...eArr].sort((a,b) => a.ts - b.ts);
+
+                    let totalStarts = 0; let runningMs = 0; let idleMs = 0;
+                    let currentState = false; let lastTs = startOfToday;
+                    let currentCycle = null;
+                    let lastSeenEnergy = sortedEnergy.length > 0 ? parseFloat(sortedEnergy[0].value) : 0;
+                    let consumptionInWindow = 0;
+                    let timelineData = [];
+
+                    let beforeWindow = sortedStatus.filter(e => e.ts < startOfToday);
+                    if(beforeWindow.length > 0) {
+                        let lastEvent = beforeWindow[beforeWindow.length - 1];
+                        currentState = (lastEvent.value === 'ON' || lastEvent.value === 'true' || lastEvent.value === '1');
+                    }
+
+                    let timeline = [];
+                    sortedStatus.filter(e => e.ts >= startOfToday).forEach(d => timeline.push({ ts: d.ts, type: 'status', val: d.value }));
+                    sortedEnergy.filter(e => e.ts >= startOfToday).forEach(d => timeline.push({ ts: d.ts, type: 'energy', val: parseFloat(d.value) }));
+                    timeline.sort((a, b) => a.ts - b.ts);
+
+                    timeline.forEach(event => {
+                        if (event.type === 'status') {
+                            let isNowOn = (event.val === 'ON' || event.val === 'true' || event.val === '1');
+                            let duration = event.ts - lastTs;
+                            if (currentState) runningMs += duration; else idleMs += duration;
+
+                            if (isNowOn && !currentState) {
+                                totalStarts++;
+                                currentCycle = { pumpNum: num, pumpColor: themeColor, startTs: event.ts, startEnergy: lastSeenEnergy };
+                            } else if (!isNowOn && currentState && currentCycle) {
+                                currentCycle.endTs = event.ts;
+                                currentCycle.durationMs = currentCycle.endTs - currentCycle.startTs;
+                                currentCycle.energy = lastSeenEnergy - currentCycle.startEnergy;
+                                if (currentCycle.durationMs > 60000 && currentCycle.energy >= 0) allCycles.push(currentCycle);
+                                currentCycle = null;
+                            }
+                            currentState = isNowOn; lastTs = event.ts;
+                            timelineData.push({ x: event.ts, y: isNowOn ? 1 : 0 });
+                        } else if (event.type === 'energy') {
+                            let currentEnergy = event.val;
+                            if (currentState && lastSeenEnergy !== null) {
+                                let diff = currentEnergy - lastSeenEnergy;
+                                if (diff > 0 && diff < 50000) consumptionInWindow += diff;
+                            }
+                            lastSeenEnergy = currentEnergy;
+                        }
+                    });
+
+                    let finalDuration = Date.now() - lastTs;
+                    if (finalDuration > 0) {
+                        if (currentState) { 
+                            runningMs += finalDuration; activePumpsCount++; 
+                            timelineData.push({ x: Date.now(), y: 1 });
+                            if(currentCycle) {
+                                currentCycle.endTs = Date.now();
+                                currentCycle.durationMs = currentCycle.endTs - currentCycle.startTs;
+                                currentCycle.energy = lastSeenEnergy - currentCycle.startEnergy;
+                                if(currentCycle.energy >= 0) allCycles.push(currentCycle);
+                            }
+                        } else {
+                            idleMs += finalDuration;
+                            timelineData.push({ x: Date.now(), y: 0 });
+                        }
+                    }
+
+                    pumpEnergies.push(consumptionInWindow);
+                    totalDashboardEnergy += consumptionInWindow;
+                    totalDashboardRunningMs += runningMs;
+                    
+                    timelineDatasets.push({ label: pumpLabel, data: timelineData, borderColor: themeColor, backgroundColor: themeColor + '20', borderWidth: 2, stepped: 'before', fill: true, pointRadius: 0 });
+
+                    let avgCurrentArr = data[currentKey];
+                    let avgCurrent = avgCurrentArr && avgCurrentArr.length > 0 ? parseFloat(avgCurrentArr[0].value).toFixed(2) : "0.00";
+                    let maxCurrent = "0.00";
+                    if (avgCurrentArr) {
+                        let todayCurrents = avgCurrentArr.filter(e => e.ts >= startOfToday).map(e => parseFloat(e.value));
+                        if (todayCurrents.length > 0) maxCurrent = Math.max(...todayCurrents).toFixed(2);
+                    }
+                    let avgPfArr = data[`EM${num}_AVG_PF`];
+                    let avgPf = avgPfArr && avgPfArr.length > 0 ? parseFloat(avgPfArr[0].value).toFixed(3) : "0.000";
+                    let cost = consumptionInWindow * 8.5; 
+
+                    let statusColor = "border-slate-200 text-slate-500 bg-slate-50"; 
+                    let dotColor = "bg-slate-400";
+                    let statusText = "Stopped";
+                    if (currentState) {
+                        statusColor = "border-slate-200 text-slate-500 bg-white";
+                        dotColor = `bg-[${themeColor}]`; 
+                        statusText = "Running";
+                    }
+
+                    let cardHtml = `
+                    <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col relative transition-shadow hover:shadow-md">
+                        <div class="absolute top-0 left-0 right-0 h-[4px]" style="background-color: ${themeColor}"></div>
+                        <div class="p-5 flex flex-col gap-4">
+                            <div class="flex justify-between items-center pt-1">
+                                <div class="flex items-baseline gap-1.5">
+                                    <h3 class="text-lg font-extrabold text-slate-900 tracking-tight uppercase leading-none">PUMP ${num}</h3>
+                                    <span class="text-[10px] text-slate-400 font-semibold uppercase">(EM${num})</span>
+                                </div>
+                                <div class="flex items-center gap-1.5 px-2.5 py-1 rounded-full border ${statusColor} text-[10px] font-bold shadow-sm">
+                                    <span class="w-1.5 h-1.5 rounded-full ${currentState ? '' : dotColor}" style="${currentState ? `background-color: ${themeColor}` : ''}"></span>
+                                    ${statusText}
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-2.5 mt-1">
+                                <div class="flex items-center gap-1.5">
+                                    <div class="w-1 h-3 bg-slate-300 rounded-full"></div>
+                                    <h4 class="text-[10px] font-bold text-slate-400 uppercase tracking-widest leading-none">Operations Profile</h4>
+                                </div>
+                                <div class="grid grid-cols-3 gap-2">
+                                    <div class="flex flex-col gap-1">
+                                        <span class="text-[9px] font-bold text-slate-400 uppercase tracking-wide">Running Hrs</span>
+                                        <span class="text-[15px] font-extrabold" style="color: ${themeColor}">${formatDuration(runningMs)}</span>
+                                    </div>
+                                    <div class="flex flex-col gap-1">
+                                        <span class="text-[9px] font-bold text-slate-400 uppercase tracking-wide">Idle Hrs</span>
+                                        <span class="text-[15px] font-extrabold text-slate-800">${formatDuration(idleMs)}</span>
+                                    </div>
+                                    <div class="flex flex-col gap-1">
+                                        <span class="text-[9px] font-bold text-slate-400 uppercase tracking-wide">Total Starts</span>
+                                        <span class="text-[15px] font-extrabold text-slate-800">${totalStarts}</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-2.5 mt-2">
+                                <div class="flex items-center gap-1.5">
+                                    <div class="w-1 h-3 bg-slate-300 rounded-full"></div>
+                                    <h4 class="text-[10px] font-bold text-slate-400 uppercase tracking-widest leading-none">Power & Health Metrics</h4>
+                                </div>
+                                <div class="grid grid-cols-3 gap-y-4 gap-x-2">
+                                    <div class="flex flex-col gap-1">
+                                        <span class="text-[9px] font-bold text-slate-400 uppercase tracking-wide">Energy (KWH)</span>
+                                        <span class="text-[15px] font-extrabold text-[#10b981]">${consumptionInWindow.toFixed(2)}</span>
+                                    </div>
+                                    <div class="flex flex-col gap-1">
+                                        <span class="text-[9px] font-bold text-slate-400 uppercase tracking-wide">Cost (₹)</span>
+                                        <span class="text-[15px] font-extrabold text-[#10b981]">${cost.toFixed(2)}</span>
+                                    </div>
+                                    <div class="flex flex-col gap-1">
+                                        <span class="text-[9px] font-bold text-slate-400 uppercase tracking-wide">Efficiency</span>
+                                        <span class="text-[15px] font-extrabold" style="color: ${themeColor}">0.000</span>
+                                    </div>
+                                    <div class="flex flex-col gap-1">
+                                        <span class="text-[9px] font-bold text-slate-400 uppercase tracking-wide truncate">Avg Current (A)</span>
+                                        <span class="text-[15px] font-extrabold text-slate-800">${avgCurrent}</span>
+                                    </div>
+                                    <div class="flex flex-col gap-1">
+                                        <span class="text-[9px] font-bold text-slate-400 uppercase tracking-wide truncate">Max Current (A)</span>
+                                        <span class="text-[15px] font-extrabold text-[#f97316]">${maxCurrent}</span>
+                                    </div>
+                                    <div class="flex flex-col gap-1">
+                                        <span class="text-[9px] font-bold text-slate-400 uppercase tracking-wide">Avg PF</span>
+                                        <span class="text-[15px] font-extrabold text-slate-800">${avgPf}</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>`;
+                    cardsContainer.innerHTML += cardHtml;
+                }
+            });
+
+            document.getElementById('kpi-energy').innerHTML = `${totalDashboardEnergy.toFixed(2)} <span class="text-sm text-slate-400 font-semibold tracking-normal">kWh</span>`;
+            document.getElementById('kpi-runhrs').innerText = formatDuration(totalDashboardRunningMs);
+            document.getElementById('kpi-active').innerHTML = `${activePumpsCount} <span class="text-sm text-slate-400 font-semibold tracking-normal" id="kpi-total-pumps">/ ${globalSortedPumps.length}</span>`;
+            document.getElementById('kpi-cost').innerText = (totalDashboardEnergy * 8.5).toFixed(2);
+
+            let badge = document.getElementById('alert-badge');
+            if (activeAlerts > 0) { badge.innerText = activeAlerts; badge.classList.remove('hidden'); } 
+            else { badge.classList.add('hidden'); document.getElementById('alerts-list').innerHTML = `<div class="text-center p-4 text-xs text-slate-400">No active alerts.</div>`; }
+
+            globalAllCycles = allCycles;
+            filteredCycles = [...globalAllCycles];
+            sortTable('startTs', true);
+
+            // ================= CHARTS ================= //
+            let ctxTimeline = document.getElementById('timeline-chart').getContext('2d');
+            dashboardCharts.push(new Chart(ctxTimeline, {
+                type: 'line', data: { datasets: timelineDatasets },
+                options: {
+                    responsive: true, maintainAspectRatio: false,
+                    plugins: { 
+                        legend: { position: 'top', labels: { boxWidth: 10, usePointStyle: true, font: {size: 10, family: 'Inter'} } },
+                        tooltip: { callbacks: { title: (ctx) => new Date(ctx[0].raw.x).toLocaleString(), label: (ctx) => `${ctx.dataset.label}: ${ctx.raw.y === 1 ? 'ON' : 'OFF'}` } }
+                    },
+                    scales: {
+                        x: { type: 'linear', display: true, ticks: { callback: function(val) { return formatTime(val); }, maxTicksLimit: 8, font: {size: 10} }, grid: { display: false } }, 
+                        y: { display: true, min: -0.2, max: 1.2, ticks: { stepSize: 1, callback: function(val) { if(val===0) return 'OFF'; if(val===1) return 'ON'; return ''; }, font: {size: 10} }, grid: { drawBorder: false, color: '#f1f5f9' } } 
+                    }
+                }
+            }));
+
+            let ctxBar = document.getElementById('bar-chart').getContext('2d');
+            dashboardCharts.push(new Chart(ctxBar, {
+                type: 'bar', 
+                data: { labels: pumpLabels, datasets: [{ data: pumpEnergies, backgroundColor: chartColors, borderRadius: 4 }] }, 
+                options: {
+                    responsive: true, maintainAspectRatio: false,
+                    plugins: { legend: { display: false } },
+                    scales: { x: { grid: {display: false}, ticks: {font: {size: 10, family: 'Inter'}} }, y: { border: {display: false}, grid: {color: '#f1f5f9', drawBorder: false}, ticks: {font: {size: 10, family: 'Inter'}} } }
+                }
+            }));
+        }
+
+        // -----------------------------------------------------
+        // TABLE LOGIC
+        // -----------------------------------------------------
+        function renderTablePage(page) {
+            let tableBody = document.getElementById('cycle-log-body');
+            let start = (page - 1) * rowsPerPage;
+            let end = start + rowsPerPage;
+            let pageData = filteredCycles.slice(start, end);
+            
+            tableBody.innerHTML = '';
+            if(pageData.length > 0) {
+                pageData.forEach(c => {
+                    tableBody.innerHTML += `
+                        <tr class="cursor-pointer transition-colors" onclick="alert('Drill-down modal for Pump ${c.pumpNum} at ${formatTime(c.startTs)} would open here.')">
+                            <td class="font-medium whitespace-nowrap">${formatDate(c.startTs)}</td>
+                            <td class="font-bold whitespace-nowrap" style="color: ${c.pumpColor}">Pump ${c.pumpNum}</td>
+                            <td class="whitespace-nowrap">${formatTime(c.startTs)}</td>
+                            <td class="whitespace-nowrap">${formatTime(c.endTs)}</td>
+                            <td class="whitespace-nowrap">${formatDuration(c.durationMs)}</td>
+                            <td class="font-mono text-emerald-600 font-bold whitespace-nowrap">${c.energy.toFixed(3)}</td>
+                        </tr>
+                    `;
+                });
+                document.getElementById('table-entry-info').innerText = `Showing ${start + 1} to ${Math.min(end, filteredCycles.length)} of ${filteredCycles.length} entries`;
+            } else {
+                tableBody.innerHTML = `<tr><td colspan="6" class="text-center py-8 text-slate-400 text-xs">No complete cycles found.</td></tr>`;
+                document.getElementById('table-entry-info').innerText = `Showing 0 to 0 of 0 entries`;
+            }
+            document.getElementById('btn-prev').disabled = page === 1;
+            document.getElementById('btn-next').disabled = end >= filteredCycles.length;
+        }
+
+        document.getElementById('btn-prev').addEventListener('click', () => { if(currentPage > 1) { currentPage--; renderTablePage(currentPage); }});
+        document.getElementById('btn-next').addEventListener('click', () => { if(currentPage * rowsPerPage < filteredCycles.length) { currentPage++; renderTablePage(currentPage); }});
+        document.getElementById('search-log').addEventListener('keyup', (e) => {
+            let term = e.target.value.toLowerCase();
+            filteredCycles = globalAllCycles.filter(c => c.pumpNum.toString().includes(term) || formatDate(c.startTs).includes(term) || formatTime(c.startTs).includes(term));
+            currentPage = 1; renderTablePage(1);
+        });
+
+        function sortTable(column, forceDesc = false) {
+            if(forceDesc) { currentSortAsc = false; currentSortCol = column; }
+            else { currentSortAsc = (currentSortCol === column) ? !currentSortAsc : true; currentSortCol = column; }
+            filteredCycles.sort((a, b) => {
+                let valA = a[column]; let valB = b[column];
+                if (valA < valB) return currentSortAsc ? -1 : 1;
+                if (valA > valB) return currentSortAsc ? 1 : -1;
+                return 0;
+            });
+            currentPage = 1; renderTablePage(1);
+        }
+
+        function exportToCSV() {
+            let csvContent = "data:text/csv;charset=utf-8,Date,Pump,Start Time,End Time,Duration (ms),Energy Consumed (kWh)\n";
+            filteredCycles.forEach(c => {
+                let row = `${formatDate(c.startTs)},Pump ${c.pumpNum},${formatTime(c.startTs)},${formatTime(c.endTs)},${c.durationMs},${c.energy.toFixed(3)}`;
+                csvContent += row + "\n";
+            });
+            let encodedUri = encodeURI(csvContent);
+            let link = document.createElement("a");
+            link.setAttribute("href", encodedUri);
+            link.setAttribute("download", "pump_cycles.csv");
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }
+    </script>
+</body>
+</html>

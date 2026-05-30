@@ -1,0 +1,29 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22344909,
+            22.32204736
+          ],
+          [
+            73.22348147,
+            22.3220259
+          ],
+          [
+            73.22374367,
+            22.32184766
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Delials": "200mm Tapping from Gravity Feeder line"
+      }
+    }
+  ]
+}

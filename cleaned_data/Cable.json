@@ -1,0 +1,1373 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21199656,
+            22.30736194
+          ],
+          [
+            73.21201274,
+            22.3073697
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21271365,
+            22.3075382
+          ],
+          [
+            73.21272384,
+            22.30755725
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21264759,
+            22.30786861
+          ],
+          [
+            73.21269931,
+            22.30787871
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21279296,
+            22.30798049
+          ],
+          [
+            73.21276582,
+            22.30798239
+          ],
+          [
+            73.21276582,
+            22.30787588
+          ],
+          [
+            73.21273045,
+            22.30787432
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21464604,
+            22.30947195
+          ],
+          [
+            73.21464415,
+            22.30943325
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21467931,
+            22.31021298
+          ],
+          [
+            73.21469107,
+            22.31016904
+          ],
+          [
+            73.21469276,
+            22.31006046
+          ],
+          [
+            73.21468531,
+            22.31000668
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21469501,
+            22.31068206
+          ],
+          [
+            73.21469499,
+            22.3107098
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.2146845,
+            22.31083825
+          ],
+          [
+            73.21470483,
+            22.31082516
+          ],
+          [
+            73.21469702,
+            22.31072534
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21468293,
+            22.31046825
+          ],
+          [
+            73.21469753,
+            22.31046816
+          ],
+          [
+            73.21469753,
+            22.31066046
+          ],
+          [
+            73.21469501,
+            22.31068206
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21470779,
+            22.31122056
+          ],
+          [
+            73.21470287,
+            22.31123326
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21468977,
+            22.31101624
+          ],
+          [
+            73.21470779,
+            22.31122056
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21496192,
+            22.31163401
+          ],
+          [
+            73.21497723,
+            22.31164325
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": "1DL"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21538156,
+            22.31165632
+          ],
+          [
+            73.21537312,
+            22.31177181
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21574131,
+            22.31165328
+          ],
+          [
+            73.2157595,
+            22.31165727
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21599934,
+            22.31148092
+          ],
+          [
+            73.21601192,
+            22.3114814
+          ],
+          [
+            73.21601501,
+            22.3114814
+          ],
+          [
+            73.21601416,
+            22.3114575
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21662435,
+            22.31163805
+          ],
+          [
+            73.21666715,
+            22.31164077
+          ],
+          [
+            73.21667024,
+            22.31164839
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.2168107,
+            22.31164233
+          ],
+          [
+            73.21678705,
+            22.31164597
+          ],
+          [
+            73.21672022,
+            22.31164363
+          ],
+          [
+            73.21670054,
+            22.31164958
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21690204,
+            22.31170454
+          ],
+          [
+            73.21695051,
+            22.31171092
+          ],
+          [
+            73.21696004,
+            22.3116888
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21762152,
+            22.31170116
+          ],
+          [
+            73.21762928,
+            22.31169701
+          ],
+          [
+            73.2176356,
+            22.3116926
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21768062,
+            22.31157496
+          ],
+          [
+            73.2176867,
+            22.31159505
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21818019,
+            22.31169917
+          ],
+          [
+            73.2181773,
+            22.31172183
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21813739,
+            22.31174514
+          ],
+          [
+            73.21814638,
+            22.31173621
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21812446,
+            22.31162867
+          ],
+          [
+            73.218126,
+            22.31164727
+          ],
+          [
+            73.21816284,
+            22.3116513
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21818629,
+            22.3116793
+          ],
+          [
+            73.21819089,
+            22.31165809
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21868116,
+            22.31196091
+          ],
+          [
+            73.21869222,
+            22.31196185
+          ],
+          [
+            73.218695,
+            22.3118879
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22047803,
+            22.31241479
+          ],
+          [
+            73.22049018,
+            22.31241567
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22050378,
+            22.31273548
+          ],
+          [
+            73.22052755,
+            22.31271846
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22057831,
+            22.31273018
+          ],
+          [
+            73.2205611,
+            22.31272452
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22227778,
+            22.31166667
+          ],
+          [
+            73.2222653,
+            22.31165922
+          ],
+          [
+            73.22228046,
+            22.31164103
+          ],
+          [
+            73.22221548,
+            22.31159503
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22197294,
+            22.31142949
+          ],
+          [
+            73.22198787,
+            22.3114275
+          ],
+          [
+            73.2221914,
+            22.31157659
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22213928,
+            22.31129616
+          ],
+          [
+            73.22215519,
+            22.31130772
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22215519,
+            22.31130772
+          ],
+          [
+            73.22215466,
+            22.31131658
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22153291,
+            22.31113453
+          ],
+          [
+            73.221499,
+            22.31110365
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22107223,
+            22.31080912
+          ],
+          [
+            73.22106147,
+            22.31080145
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22118088,
+            22.31060448
+          ],
+          [
+            73.22117835,
+            22.31062403
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22066796,
+            22.31048622
+          ],
+          [
+            73.22066001,
+            22.31046833
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22007508,
+            22.30998413
+          ],
+          [
+            73.22010797,
+            22.30998213
+          ],
+          [
+            73.22019895,
+            22.31009799
+          ],
+          [
+            73.220204,
+            22.3101141
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22020171,
+            22.31018311
+          ],
+          [
+            73.22018884,
+            22.31017489
+          ],
+          [
+            73.2202186,
+            22.31014491
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22050167,
+            22.30940725
+          ],
+          [
+            73.22047497,
+            22.30939998
+          ],
+          [
+            73.22038259,
+            22.30950207
+          ],
+          [
+            73.2203677,
+            22.30952415
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.2202651,
+            22.30960696
+          ],
+          [
+            73.22027476,
+            22.30961728
+          ],
+          [
+            73.22030635,
+            22.3095878
+          ],
+          [
+            73.22032853,
+            22.30956351
+          ],
+          [
+            73.22035563,
+            22.30953325
+          ],
+          [
+            73.22035997,
+            22.30953425
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22038889,
+            22.30927778
+          ],
+          [
+            73.22039957,
+            22.30926945
+          ],
+          [
+            73.22043334,
+            22.30929491
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22056987,
+            22.30914965
+          ],
+          [
+            73.22056552,
+            22.30915618
+          ],
+          [
+            73.2205877,
+            22.30917333
+          ],
+          [
+            73.22053126,
+            22.30923567
+          ],
+          [
+            73.22047146,
+            22.30930374
+          ],
+          [
+            73.22046689,
+            22.30930097
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.2207792,
+            22.30894489
+          ],
+          [
+            73.22077367,
+            22.30895502
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22084925,
+            22.30899607
+          ],
+          [
+            73.22084339,
+            22.30900569
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22105901,
+            22.30854998
+          ],
+          [
+            73.22106477,
+            22.30854273
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22090885,
+            22.30874934
+          ],
+          [
+            73.2209415,
+            22.30876133
+          ],
+          [
+            73.22106673,
+            22.30861273
+          ],
+          [
+            73.22110268,
+            22.30857185
+          ],
+          [
+            73.22108885,
+            22.30856116
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22140793,
+            22.30817772
+          ],
+          [
+            73.22140524,
+            22.30818057
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22154348,
+            22.30827058
+          ],
+          [
+            73.22153818,
+            22.30827652
+          ],
+          [
+            73.22150238,
+            22.30824918
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22174539,
+            22.30778529
+          ],
+          [
+            73.2217645,
+            22.30778684
+          ],
+          [
+            73.2219487,
+            22.30756291
+          ],
+          [
+            73.22199363,
+            22.30750228
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22197548,
+            22.30750463
+          ],
+          [
+            73.22198349,
+            22.30749452
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22216599,
+            22.30731423
+          ],
+          [
+            73.22210946,
+            22.30737068
+          ],
+          [
+            73.22201118,
+            22.30749122
+          ],
+          [
+            73.22200311,
+            22.30748991
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22226306,
+            22.30734506
+          ],
+          [
+            73.22226937,
+            22.30733665
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22066511,
+            22.30669371
+          ],
+          [
+            73.22066287,
+            22.30670774
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21970399,
+            22.30892486
+          ],
+          [
+            73.21980928,
+            22.30892722
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21846383,
+            22.30918163
+          ],
+          [
+            73.2185197,
+            22.30918602
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22315146,
+            22.3123092
+          ],
+          [
+            73.22313466,
+            22.31229831
+          ],
+          [
+            73.22315428,
+            22.31227451
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22194727,
+            22.30773369
+          ],
+          [
+            73.22195265,
+            22.30772866
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21920395,
+            22.30873072
+          ],
+          [
+            73.21923185,
+            22.30872368
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.21954815,
+            22.3092054
+          ],
+          [
+            73.21951925,
+            22.30916901
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            73.22037567,
+            22.30721241
+          ],
+          [
+            73.22042834,
+            22.30721756
+          ]
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Cable_Type": ""
+      }
+    }
+  ]
+}

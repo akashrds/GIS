@@ -1,0 +1,37 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21402894939797,
+          22.32721333626924
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "A_500mm",
+        "latitude": 22.32721333626924,
+        "longitude": 73.21402894939797
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22114999752253,
+          22.323614734013443
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Details": "A_500mm",
+        "latitude": 22.323614734013443,
+        "longitude": 73.22114999752253
+      }
+    }
+  ]
+}

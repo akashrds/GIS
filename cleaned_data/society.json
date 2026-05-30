@@ -1,0 +1,1781 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21131670127238,
+          22.328263425828766
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Amar Park Society",
+        "latitude": 22.328263425828766,
+        "longitude": 73.21131670127238
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21180140156187,
+          22.328181906052826
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Shukan 2 Flats",
+        "latitude": 22.328181906052826,
+        "longitude": 73.21180140156187
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21313686949233,
+          22.327830743396515
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Manek park society",
+        "latitude": 22.327830743396515,
+        "longitude": 73.21313686949233
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20903423482328,
+          22.33522740504407
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "metero hosiptail",
+        "latitude": 22.33522740504407,
+        "longitude": 73.20903423482328
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21155184156598,
+          22.334786955134163
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Shivam park",
+        "latitude": 22.334786955134163,
+        "longitude": 73.21155184156598
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21502903452061,
+          22.335428936454143
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Rutu Duplex",
+        "latitude": 22.335428936454143,
+        "longitude": 73.21502903452061
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21610017363531,
+          22.335541606056474
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Kailashdham Society",
+        "latitude": 22.335541606056474,
+        "longitude": 73.21610017363531
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21636078212879,
+          22.33575587799989
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Shyam nagar society",
+        "latitude": 22.33575587799989,
+        "longitude": 73.21636078212879
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21358718036787,
+          22.329574463104606
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "P & T",
+        "latitude": 22.329574463104606,
+        "longitude": 73.21358718036787
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21400220904398,
+          22.33085640119985
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Laxman bari (P & T)",
+        "latitude": 22.33085640119985,
+        "longitude": 73.21400220904398
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.214415305107,
+          22.331257287253873
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Shayam Gokul",
+        "latitude": 22.331257287253873,
+        "longitude": 73.214415305107
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21449067702025,
+          22.331474489250066
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Vishvanath Society",
+        "latitude": 22.331474489250066,
+        "longitude": 73.21449067702025
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21453995865583,
+          22.331646105402925
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Radhe Park",
+        "latitude": 22.331646105402925,
+        "longitude": 73.21453995865583
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21449357593998,
+          22.33193034419162
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Vraj vihar",
+        "latitude": 22.33193034419162,
+        "longitude": 73.21449357593998
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21490096475472,
+          22.332715265927856
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Sandeep park",
+        "latitude": 22.332715265927856,
+        "longitude": 73.21490096475472
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21526188026239,
+          22.333049109811224
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Suman Park",
+        "latitude": 22.333049109811224,
+        "longitude": 73.21526188026239
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2152640544522,
+          22.33327435342565
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Har Kashi",
+        "latitude": 22.33327435342565,
+        "longitude": 73.2152640544522
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21635114935485,
+          22.334764572102646
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Tulsi dham",
+        "latitude": 22.334764572102646,
+        "longitude": 73.21635114935485
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21670771648292,
+          22.335506658865008
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Shiv Om Duplex",
+        "latitude": 22.335506658865008,
+        "longitude": 73.21670771648292
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21761783550778,
+          22.334894363527205
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Krishna Darshan Society",
+        "latitude": 22.334894363527205,
+        "longitude": 73.21761783550778
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21782741666732,
+          22.335115234416183
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Marutidham Society",
+        "latitude": 22.335115234416183,
+        "longitude": 73.21782741666732
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2178755172613,
+          22.3353027360474
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Shakuntal Bunglows",
+        "latitude": 22.3353027360474,
+        "longitude": 73.2178755172613
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21816412082526,
+          22.33555538615178
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Sugam Park",
+        "latitude": 22.33555538615178,
+        "longitude": 73.21816412082526
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21808609995749,
+          22.337499444929694
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "vraj bunglows",
+        "latitude": 22.337499444929694,
+        "longitude": 73.21808609995749
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21955548989422,
+          22.336559321925197
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Madhuvan",
+        "latitude": 22.336559321925197,
+        "longitude": 73.21955548989422
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21989756242205,
+          22.336411844502816
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Rajlaxmi society",
+        "latitude": 22.336411844502816,
+        "longitude": 73.21989756242205
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22025412954854,
+          22.336422570138797
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Pushtidham",
+        "latitude": 22.336422570138797,
+        "longitude": 73.22025412954854
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21916806323954,
+          22.335807421112136
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Trisha Duplex 1",
+        "latitude": 22.335807421112136,
+        "longitude": 73.21916806323954
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21948332075961,
+          22.335175945103497
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Trisha Duplex  2",
+        "latitude": 22.335175945103497,
+        "longitude": 73.21948332075961
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22004643591616,
+          22.335236277329788
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Abhaynand society",
+        "latitude": 22.335236277329788,
+        "longitude": 73.22004643591616
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2237462892249,
+          22.321424681633218
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Krishna Kunj-2",
+        "latitude": 22.321424681633218,
+        "longitude": 73.2237462892249
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22165561205782,
+          22.320773085405083
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "ashish park",
+        "latitude": 22.320773085405083,
+        "longitude": 73.22165561205782
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22059215781876,
+          22.320157666636426
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Fourth class employment Society",
+        "latitude": 22.320157666636426,
+        "longitude": 73.22059215781876
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22078805585184,
+          22.32004651795717
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Ashish Co H Society",
+        "latitude": 22.32004651795717,
+        "longitude": 73.22078805585184
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22039625978567,
+          22.321366402807573
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "vijay nagar society",
+        "latitude": 22.321366402807573,
+        "longitude": 73.22039625978567
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22285429035597,
+          22.321994627367562
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "mitul park",
+        "latitude": 22.321994627367562,
+        "longitude": 73.22285429035597
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22121393001342,
+          22.32199028568111
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "shree society",
+        "latitude": 22.32199028568111,
+        "longitude": 73.22121393001342
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2192216572199,
+          22.32145993822401
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "tarang park society",
+        "latitude": 22.32145993822401,
+        "longitude": 73.2192216572199
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21866557080793,
+          22.32298489055442
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Nathiba nagar society 2",
+        "latitude": 22.32298489055442,
+        "longitude": 73.21866557080793
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2196137172859,
+          22.32272756227831
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Govardhan park society 1",
+        "latitude": 22.32272756227831,
+        "longitude": 73.2196137172859
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22681727438551,
+          22.320594477214843
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Rajiv nagar 2",
+        "latitude": 22.320594477214843,
+        "longitude": 73.22681727438551
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22535391608169,
+          22.319746364883752
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Rajiv nagar 1",
+        "latitude": 22.319746364883752,
+        "longitude": 73.22535391608169
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22430488211688,
+          22.320999503400692
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "krishna kunj",
+        "latitude": 22.320999503400692,
+        "longitude": 73.22430488211688
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22480197708546,
+          22.3233826737006
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "vaikunth bunglows",
+        "latitude": 22.3233826737006,
+        "longitude": 73.22480197708546
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2230623133959,
+          22.320824474683796
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "shiv bunglows society",
+        "latitude": 22.320824474683796,
+        "longitude": 73.2230623133959
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22340782644733,
+          22.321408614533542
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Natwar nagar",
+        "latitude": 22.321408614533542,
+        "longitude": 73.22340782644733
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22194162989939,
+          22.32116476399734
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Pragati Nagar",
+        "latitude": 22.32116476399734,
+        "longitude": 73.22194162989939
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22195056558175,
+          22.32152020700968
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Shanti nagar",
+        "latitude": 22.32152020700968,
+        "longitude": 73.22195056558175
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22225959126352,
+          22.321801254332005
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Shanti nagar society",
+        "latitude": 22.321801254332005,
+        "longitude": 73.22225959126352
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2227719037191,
+          22.32011082881335
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Pramukh preet park Society",
+        "latitude": 22.32011082881335,
+        "longitude": 73.2227719037191
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22178525545803,
+          22.31969682987424
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Nilesh park",
+        "latitude": 22.31969682987424,
+        "longitude": 73.22178525545803
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22168645101195,
+          22.31933574223451
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Mahalaxmi park Society",
+        "latitude": 22.31933574223451,
+        "longitude": 73.22168645101195
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21979990507288,
+          22.31893586252297
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Zaver Nagar society",
+        "latitude": 22.31893586252297,
+        "longitude": 73.21979990507288
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22064242473331,
+          22.31817181268537
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Panchsheel Appartment",
+        "latitude": 22.31817181268537,
+        "longitude": 73.22064242473331
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22123217976946,
+          22.31891784466024
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Panchsheel Society 1",
+        "latitude": 22.31891784466024,
+        "longitude": 73.22123217976946
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22107580532804,
+          22.318645057807796
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Panchsheel Society 2",
+        "latitude": 22.318645057807796,
+        "longitude": 73.22107580532804
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22091943088664,
+          22.318426001313043
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Panchsheel Society 3",
+        "latitude": 22.318426001313043,
+        "longitude": 73.22091943088664
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22137868772828,
+          22.321739280174672
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "geet gunjan society",
+        "latitude": 22.321739280174672,
+        "longitude": 73.22137868772828
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22112406150274,
+          22.32024297297454
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Ashish society",
+        "latitude": 22.32024297297454,
+        "longitude": 73.22112406150274
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21973332182785,
+          22.320452841985254
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Parsottam nagar 1",
+        "latitude": 22.320452841985254,
+        "longitude": 73.21973332182785
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22003514932109,
+          22.320342626351568
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Parsottam nagar 2",
+        "latitude": 22.320342626351568,
+        "longitude": 73.22003514932109
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2202674770626,
+          22.32025629071105
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Parsottam nagar 3",
+        "latitude": 22.32025629071105,
+        "longitude": 73.2202674770626
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21889077178679,
+          22.319588249666015
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "ashirwad society",
+        "latitude": 22.319588249666015,
+        "longitude": 73.21889077178679
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21879744354871,
+          22.31930903482847
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "ashirwad society",
+        "latitude": 22.31930903482847,
+        "longitude": 73.21879744354871
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21796245367405,
+          22.320075037356105
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "aviskar society",
+        "latitude": 22.320075037356105,
+        "longitude": 73.21796245367405
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21714214975883,
+          22.31996241044954
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Rudarksh Park",
+        "latitude": 22.31996241044954,
+        "longitude": 73.21714214975883
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21758827197486,
+          22.31978973864463
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Pravati nagar Society",
+        "latitude": 22.31978973864463,
+        "longitude": 73.21758827197486
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21712576767449,
+          22.320802651670938
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Akshardham Society",
+        "latitude": 22.320802651670938,
+        "longitude": 73.21712576767449
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21811351738302,
+          22.320521689041605
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Avishkar society",
+        "latitude": 22.320521689041605,
+        "longitude": 73.21811351738302
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21860994418103,
+          22.320687012247348
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Aavishkar Society",
+        "latitude": 22.320687012247348,
+        "longitude": 73.21860994418103
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2179918785959,
+          22.322530719867384
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "nathiba nagar 1",
+        "latitude": 22.322530719867384,
+        "longitude": 73.2179918785959
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2221637580567,
+          22.32247545821195
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Gopal krishan society",
+        "latitude": 22.32247545821195,
+        "longitude": 73.2221637580567
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22110934753616,
+          22.321601320742914
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "shrevijay society",
+        "latitude": 22.321601320742914,
+        "longitude": 73.22110934753616
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2205352299434,
+          22.321729445253425
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "sai smruti appartment",
+        "latitude": 22.321729445253425,
+        "longitude": 73.2205352299434
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22121434180407,
+          22.322756503610837
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Deep darshan",
+        "latitude": 22.322756503610837,
+        "longitude": 73.22121434180407
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2216333488578,
+          22.32099806366808
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "vrundavan park",
+        "latitude": 22.32099806366808,
+        "longitude": 73.2216333488578
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21788631938634,
+          22.32094157838738
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Avishkar society",
+        "latitude": 22.32094157838738,
+        "longitude": 73.21788631938634
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2182675751672,
+          22.320980153703506
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Avishkar society",
+        "latitude": 22.320980153703506,
+        "longitude": 73.2182675751672
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21740677109943,
+          22.321002196736508
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Avishkar society",
+        "latitude": 22.321002196736508,
+        "longitude": 73.21740677109943
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21957292943257,
+          22.32117578549972
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Dadashyam society",
+        "latitude": 22.32117578549972,
+        "longitude": 73.21957292943257
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21908072226233,
+          22.32052964845386
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Aavishkar society",
+        "latitude": 22.32052964845386,
+        "longitude": 73.21908072226233
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2155712330137,
+          22.323653534903272
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "sawninarayan nagar",
+        "latitude": 22.323653534903272,
+        "longitude": 73.2155712330137
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21481467857352,
+          22.32374721597475
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "swami narayan nagar 2",
+        "latitude": 22.32374721597475,
+        "longitude": 73.21481467857352
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2143678944553,
+          22.32387671617587
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Hardwar nagar",
+        "latitude": 22.32387671617587,
+        "longitude": 73.2143678944553
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21545209058218,
+          22.32469779976064
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Nar narayan nagar society",
+        "latitude": 22.32469779976064,
+        "longitude": 73.21545209058218
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2137746023783,
+          22.325164823335133
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Raja ranchod nagar society",
+        "latitude": 22.325164823335133,
+        "longitude": 73.2137746023783
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21689664602432,
+          22.324658794955447
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Dadashayam society",
+        "latitude": 22.324658794955447,
+        "longitude": 73.21689664602432
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21617620663369,
+          22.324215534285013
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Pravati",
+        "latitude": 22.324215534285013,
+        "longitude": 73.21617620663369
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2178885067668,
+          22.324240332121942
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Sejal park",
+        "latitude": 22.324240332121942,
+        "longitude": 73.2178885067668
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21673287172113,
+          22.32531705339555
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Darshan park",
+        "latitude": 22.32531705339555,
+        "longitude": 73.21673287172113
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21488169619124,
+          22.325146225081113
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Prabhuli society",
+        "latitude": 22.325146225081113,
+        "longitude": 73.21488169619124
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21446469768091,
+          22.325465839176417
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Hira nagar",
+        "latitude": 22.325465839176417,
+        "longitude": 73.21446469768091
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21550421539595,
+          22.326118841560614
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "kalpana nagar",
+        "latitude": 22.326118841560614,
+        "longitude": 73.21550421539595
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21672542531907,
+          22.325727591553957
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "kalpana nagar",
+        "latitude": 22.325727591553957,
+        "longitude": 73.21672542531907
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21982780585905,
+          22.31920502946036
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Zaver nagar society",
+        "latitude": 22.31920502946036,
+        "longitude": 73.21982780585905
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21491813705799,
+          22.32754330472365
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Bharwaad samaj",
+        "latitude": 22.32754330472365,
+        "longitude": 73.21491813705799
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2108634198291,
+          22.334587922535082
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "CISF Unit Line",
+        "latitude": 22.334587922535082,
+        "longitude": 73.2108634198291
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.20976925250186,
+          22.335311677987956
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Shivam Park",
+        "latitude": 22.335311677987956,
+        "longitude": 73.20976925250186
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21005551720957,
+          22.335291083372518
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Shivam park",
+        "latitude": 22.335291083372518,
+        "longitude": 73.21005551720957
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22002548083515,
+          22.336217838056264
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Shreenath bunglows",
+        "latitude": 22.336217838056264,
+        "longitude": 73.22002548083515
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22029743230746,
+          22.336197243574645
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Shreenath bunlows",
+        "latitude": 22.336197243574645,
+        "longitude": 73.22029743230746
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21755863447545,
+          22.334424451842942
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Airport Avenue",
+        "latitude": 22.334424451842942,
+        "longitude": 73.21755863447545
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2170624423154,
+          22.333462379725347
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Krishna Darshan Society",
+        "latitude": 22.333462379725347,
+        "longitude": 73.2170624423154
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21699809902117,
+          22.336475636577756
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Bright School",
+        "latitude": 22.336475636577756,
+        "longitude": 73.21699809902117
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21672932826782,
+          22.335968129761554
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Shiv sai flats",
+        "latitude": 22.335968129761554,
+        "longitude": 73.21672932826782
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.2188581569715,
+          22.337091629688413
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "madhuvan bunglows",
+        "latitude": 22.337091629688413,
+        "longitude": 73.2188581569715
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.21306924843788,
+          22.337294631000987
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "346 Army",
+        "latitude": 22.337294631000987,
+        "longitude": 73.21306924843788
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22338948874052,
+          22.323099640645307
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "nilnnadan society",
+        "latitude": 22.323099640645307,
+        "longitude": 73.22338948874052
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22541242600833,
+          22.32431923743012
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Sai Deep Society",
+        "latitude": 22.32431923743012,
+        "longitude": 73.22541242600833
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22835459105976,
+          22.32328500827422
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Krishan Vatika Society",
+        "latitude": 22.32328500827422,
+        "longitude": 73.22835459105976
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          73.22951356553615,
+          22.325870199004775
+        ]
+      },
+      "properties": {
+        "id": null,
+        "Detials": "Siddhrath Park",
+        "latitude": 22.325870199004775,
+        "longitude": 73.22951356553615
+      }
+    }
+  ]
+}
